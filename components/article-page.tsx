@@ -40,6 +40,9 @@ export async function ArticlePage({ post }: { post: Post }) {
             />
             <div className="article-content" dangerouslySetInnerHTML={{ __html: html }} />
             <div className="article-cta"><a href="https://lumara.id/contact">Talk to Lumara ↗</a></div>
+            <p className="article-markdown">
+              <a href={`/blog${post.routePath}/markdown`} rel="alternate" type="text/markdown">Read this article as Markdown</a>
+            </p>
             <Link className="article-back" href={category?.routePath ?? "/posts"}><ArrowLeft size={15} aria-hidden="true" />&nbsp; Back to {category?.title ?? "all notes"}</Link>
           </article>
         </PageContainer>

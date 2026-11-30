@@ -163,6 +163,8 @@ h1 em, h2 em { color: var(--copper); font-weight: 390; }
 .article-content th { background: var(--cream); color: var(--plum); }
 .article-cta { display: flex; justify-content: center; padding: 48px 0 20px; }
 .article-cta a { display: inline-flex; padding: 14px 24px; border-radius: 3px; background: var(--plum); color: white; font-size: .8rem; font-weight: 800; }
+.article-markdown { margin: 8px 0 0; text-align: center; color: var(--muted); font-size: .82rem; font-weight: 700; }
+.article-markdown a { text-decoration: underline; text-underline-offset: 3px; }
 .article-back { display: flex; justify-content: center; margin: 28px 0 0; color: var(--muted); font-size: .76rem; font-weight: 800; }
 
 @media (max-width: 860px) {
