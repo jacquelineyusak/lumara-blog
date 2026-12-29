@@ -14,6 +14,8 @@ This guide follows a property held to earn rent. It covers the records to keep f
 
 ## Define which business is on each agreement
 
+Before you sign or pay a deposit, use the [Bali commercial lease checklist](https://lumara.id/checklist/bali-commercial-lease) to review the property, the lessor and the proposed terms.
+
 Make a register with one entry per property and a consistent property code. Record the name shown on the acquisition or head lease paperwork, the party that signs the tenant agreement, the name on recurring supplier contracts, and the bank accounts used to collect or pay. Save the signed contracts together with amendments, receipts and the dates when access or control changes. A property code is useful for analysing results, while the legal entity determines which set of books you are keeping.
 
 Add the cash obligations to the same register. For a lease, record the commencement and end dates, options, rent increases, deposit return terms and who bears repairs, insurance and renewal costs. Make a payment schedule with both the due date and the period it covers. If you collect a maintenance contribution or charge utilities under a tenant agreement, record each component and whether the charge is fixed or reconciled to actual costs. A reminder on a calendar can then point to the agreement and amount behind it.

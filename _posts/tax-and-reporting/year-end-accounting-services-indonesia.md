@@ -37,6 +37,8 @@ Collect last year's approved financial statements and final trial balance. A tri
 
 If several months are behind, start with the earliest incomplete month. Get statements for every bank account, payment gateway and wallet the company used, even accounts that closed during the year. Export the full ledger and identify gaps in invoice sequences or missing statements. Record which months have been reconciled, which can be completed with existing documents, and which depend on another person finding a record. Closing December alone leaves earlier errors in the year-end numbers.
 
+For a foreign-owned company, use the [PT PMA month-end close checklist](/blog/foundations/pt-pma-month-end-close-checklist) to work through each open month.
+
 ### Follow the money from the sale to the bank
 
 Reconcile each account by matching the ledger to independent records. For cash, compare the amount in the books with a count. For a bank account, match transactions and explain differences such as deposits in transit and bank fees. For a booking platform or card processor, match sales and refunds to its settlement report, then match the payout to the bank. Where one payout covers multiple sales, keep the settlement breakdown so another person can trace it.
@@ -164,6 +166,8 @@ Check any separate reporting rules before relying on one threshold. The governme
 An audit provides an independent opinion on the financial statements based on audit evidence. The public accountant may ask for bank or loan confirmations, inventory count records, invoices from before and after year-end, and evidence of subsequent payments. If inventory is significant, contact the auditor before you schedule the count so they can plan their work. Work back from the annual tax filing deadline as well as the shareholder meeting, since the audited statements go with the tax return. The company and its bookkeeper prepare the records. The appointed public accountant conducts the audit, and DJP runs any tax examination. [IAPI auditing standard SA 200](https://spap.iapi.or.id/1/files/SA%20200/SA%20200.pdf) · [Ministry of Finance register of public accountants](https://find-profkeu.kemenkeu.go.id/Ap/PeriksaAp) · [General Tax Provisions Law, Article 4](https://www.pajak.go.id/sites/default/files/2021-11/SDSN%20UU%20KUP%20stdtd%20UU%20HPP.pdf)
 
 ## A year-end calendar and document checklist
+
+The [December 2026 year-end checklist](https://lumara.id/checklist/year-end) covers the last payroll of the year and the first filings in January 2027.
 
 For a 31 December close, set an internal calendar that starts before the year ends. Work backwards from the tax deadline, the shareholders' timetable and any group or audit deadlines. The following phases are working targets. Your official dates depend on the obligation, the entity and its reporting periods. [Working tax calendar template](/blog/tax-and-reporting/tax-calendar)
 

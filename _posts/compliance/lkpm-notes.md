@@ -38,6 +38,8 @@ Compare the working schedule with the supporting records. Flag unexplained diffe
 
 For example, if a purchase is recorded in two files, identify which entry is the source record and reference it once in the working schedule. If a figure includes earlier periods, label it clearly so the preparer can determine how it belongs in the report.
 
+The [PT PMA month-end close checklist](/blog/foundations/pt-pma-month-end-close-checklist) shows how to trace one fit-out invoice to two project locations.
+
 ## Agree who approves and follows up
 
 Assign one person to provide missing information, one to review the completed working figures and one to monitor the submission status. Save the final version separately from drafts. After submission, check whether further action or correction is requested; a sent report and a completed follow-up process are different stages of work.

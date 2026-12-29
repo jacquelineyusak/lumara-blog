@@ -16,6 +16,8 @@ function htmlFiles(directory) {
 
 let pages = 0;
 let articles = 0;
+const builtPaths = new Set();
+const blogLinks = new Map();
 for (const filename of outputRoots.flatMap((directory) => htmlFiles(directory))) {
   if (path.basename(filename).startsWith("_")) continue;
   const html = fs.readFileSync(filename, "utf8");
@@ -26,6 +28,18 @@ for (const filename of outputRoots.flatMap((directory) => htmlFiles(directory)))
   assert.match(canonical[1], /^https:\/\/lumara\.id\/blog(?:\/|$)/, filename);
   assert.ok(!/localhost|127\.0\.0\.1|\[::1\]/i.test(canonical[1]), filename);
   assert.ok(!canonical[1].includes("/blog/blog"), filename);
+  const page = new URL(canonical[1]);
+  builtPaths.add(page.pathname);
+  for (const [, href] of html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)) {
+    const link = new URL(href, page);
+    if (link.origin !== page.origin) continue;
+    assert.doesNotMatch(link.pathname, /^\/(?:foundations|tax-and-reporting|compliance|posts)(?:\/|$)/,
+      `Missing /blog prefix on ${href} in ${page.pathname}`);
+    // Markdown alternates point at route handlers, not generated HTML pages.
+    if (link.pathname.startsWith("/blog/") && !link.pathname.endsWith("/markdown")) {
+      blogLinks.set(link.pathname, page.pathname);
+    }
+  }
   for (const match of html.matchAll(/<meta (?:property|name)="(?:og:url|og:image|twitter:image)" content="([^"]+)"/g)) {
     assert.match(match[1], /^https:\/\/lumara\.id\//, `Invalid social URL: ${filename}`);
     assert.ok(!match[1].includes("localhost"), filename);
@@ -42,6 +56,9 @@ for (const filename of outputRoots.flatMap((directory) => htmlFiles(directory)))
     articles++;
   }
   pages++;
+}
+for (const [target, source] of blogLinks) {
+  assert.ok(builtPaths.has(target), `Broken or unpublished blog link from ${source} to ${target}`);
 }
 assert.ok(pages > 0 && articles >= 7, `Expected generated blog archives and articles, found ${pages} pages and ${articles} articles`);
 console.log(`SEO build check passed: ${pages} pages, ${articles} articles, public canonicals and linked author schemas.`);

@@ -8,7 +8,7 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-A foreign-owned company in Bali can have reporting work before it makes its first sale. A founder pays for the fit-out, the company signs a lease, or the first employee joins. Each event creates records the company may need for a different purpose. The fit-out can feed into the books and an investment report. The lease can trigger withholding tax. Hiring can bring payroll, employee tax and social security obligations.
+A foreign-owned company in Bali can have reporting work before it makes its first sale. A founder pays for the fit-out, the company [signs a commercial lease](https://lumara.id/checklist/bali-commercial-lease), or the first employee joins. Each event creates records the company may need for a different purpose. The fit-out can feed into the books and an investment report. The lease can trigger withholding tax. Hiring can bring payroll, employee tax and social security obligations.
 
 In Indonesia, a PT PMA is an Indonesian limited liability company with foreign investment. Its bookkeeping, tax and corporate obligations belong to the Indonesian entity. A shareholder’s personal tax position depends on their own facts, including where they live, what they earn and how they receive it. For founders managing a company from abroad or living and working in Bali, it helps to establish both positions early. [Investment Law No. 25 of 2007, Article 5](https://peraturan.bpk.go.id/Download/29494/UU%20Nomor%2025%20Tahun%202007.pdf)
 
@@ -22,7 +22,7 @@ Indonesian corporate taxpayers are generally required to keep books. The records
 
 The early transactions are often the most revealing. If a founder pays a company supplier from a personal account, keep the invoice and proof of payment, identify who owes whom, and record any reimbursement. If money arrives from a shareholder overseas, keep the documents that establish whether it was an equity contribution, a loan or something else. An amount on a bank statement shows the payment. The supporting record explains what it was for.
 
-Bali businesses often collect through several channels. A villa operator may receive a booking platform transfer after fees. A restaurant may see card settlements arrive days after the sale. A coworking business may collect a deposit before the service begins. Record gross sales, fees, deposits, refunds and settlement timing so you can reconcile the bank balance and explain what the business earned. At month-end, review outstanding supplier invoices and balances owed to or by shareholders. These checks make missing records easier to resolve while the transactions are still recent.
+Bali businesses often collect through several channels. A villa operator may receive a booking platform transfer after fees. A restaurant may see card settlements arrive days after the sale. A coworking business may collect a deposit before the service begins. Record gross sales, fees, deposits, refunds and settlement timing so you can reconcile the bank balance and explain what the business earned. Use the [PT PMA month-end close checklist](/blog/foundations/pt-pma-month-end-close-checklist) to review outstanding supplier invoices and balances owed to or by shareholders. These checks make missing records easier to resolve while the transactions are still recent.
 
 ### Monthly tax in Coretax
 
@@ -177,6 +177,6 @@ You can start with a short description of your company, the Bali locations or pr
 - **People.** Headcount by location, pay cycle, hiring plans and the current BPJS registration position.
 - **Outstanding work.** The last LKPM receipt, upcoming renewals, previous-provider handover items and any tax or compliance correspondence you need to address.
 
-If you’ve just incorporated, we can discuss setting up the monthly routine. If you already have a team or provider, we can agree on a specific handover or a single service.
+If you’ve just incorporated, use the [PT PMA handover checklist](https://lumara.id/checklist/pt-pma-handover) to gather the records for our first conversation. If you already have a team or provider, we can agree on a specific handover or a single service.
 
 If you’re comparing providers, see [what Lumara’s monthly PT PMA support can cover](https://lumara.id/pt-pma-accounting-bali).

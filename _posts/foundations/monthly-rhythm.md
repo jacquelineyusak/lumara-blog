@@ -11,7 +11,7 @@ updated: "2026-11-09"
 
 A monthly bookkeeping close turns a month of transactions into records that can be checked and used. The practical goal is to know which accounts have been reconciled, which documents are missing, and which questions still need a decision.
 
-For a small business, consistency matters more than an elaborate process. Choose a cut-off, agree who supplies the documents and use the same handover checklist each month.
+For a small business, consistency matters more than an elaborate process. Choose a cut-off, agree who supplies the documents and use the same [monthly handover checklist](https://lumara.id/checklist/monthly-accountant).
 
 ## A five-step monthly close
 
@@ -20,6 +20,8 @@ For a small business, consistency matters more than an elaborate process. Choose
 3. **Reconcile.** Match the ledger with bank and cash records, and investigate differences. Keep a note of unresolved items rather than hiding them in an unexplained adjustment.
 4. **Review the open items.** Check unpaid customer invoices, supplier balances, unusual transactions and missing information. Give each follow-up an owner.
 5. **Save the close pack.** Store the final working files, reconciliation notes and a short summary of what changed. Make clear which items are complete and which remain open.
+
+The records you match depend on how customers pay. A café can [trace a delivery payout back to individual orders](/blog/foundations/restaurant-bookkeeping-bali). A hotel can [check a restaurant bill charged to a guest’s room](/blog/foundations/hotel-revenue-reconciliation-bali) to make sure the sale appears only once.
 
 ## Use a one-page close summary
 

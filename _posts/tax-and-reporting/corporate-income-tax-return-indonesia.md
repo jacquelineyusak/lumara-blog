@@ -34,6 +34,8 @@ If the financial statements or their audit are unfinished, a company may be elig
 
 ## Prepare the calculation, payment and return
 
+Use the company section of the [annual tax return checklist](https://lumara.id/checklist/annual-tax-return) to spot missing records before you start the calculation.
+
 ### Reconcile the accounts to the tax calculation
 
 Start with the company’s final financial statements and the trial balance behind them. Prepare a *rekonsiliasi fiskal*, or fiscal reconciliation, showing how the amounts reported in the accounts are treated for tax. For example, compare book and tax depreciation, identify costs that may need to be added back and check which income is subject to ordinary income tax, final tax or an exclusion. Use the reconciliation and any eligible tax losses carried forward to determine taxable income and calculate the tax due. Select the return schedule that applies to the company’s sector. [Indonesian Income Tax Law, Articles 4, 6, 9, 11 and 16](https://www.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf) · [DJP Regulation PER-11/PJ/2025, Articles 84–85](https://pajak.go.id/id/peraturan/ketentuan-pelaporan-pajak-penghasilan-pajak-pertambahan-nilai-pajak-penjualan-atas-0)

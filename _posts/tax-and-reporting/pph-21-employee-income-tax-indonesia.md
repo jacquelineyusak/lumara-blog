@@ -28,6 +28,8 @@ For permanent employees, review base salary, overtime, allowances, bonuses and *
 
 ## How to organise the payroll calculation
 
+If you’re setting up payroll, use the [first payday checklist for Bali employers](https://lumara.id/checklist/first-payday) to review contracts and registrations before you calculate pay.
+
 1. **Confirm who's being paid.** Record each person's employment category, start or end date, relevant tax identification details and tax residence. Update the marital and dependant information used to determine the permanent employee's non-taxable income category, known as *Penghasilan Tidak Kena Pajak* (PTKP). [PMK 168/2023, Articles 8–9 and 13](https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf) · [DJP rules on withholding records, PER-11/PJ/2025](https://pajak.go.id/index.php/id/peraturan/ketentuan-pelaporan-pajak-penghasilan-pajak-pertambahan-nilai-pajak-penjualan-atas-0)
 2. **Collect everything that makes up the month's pay.** Compare the payroll register with approved salaries, attendance and overtime, allowances, bonus instructions and any separately recorded benefits. Ask whoever approves compensation changes to send the backup before payroll closes.
 3. **Work out the withholding and reconcile payroll.** Use the rules for the employee category and tax period. Check the payroll register against the ledger and bank transfers so the team can trace gross pay, net pay and any amount withheld. Keep employee-level calculations with the tax records. [PMK 168/2023, Articles 15–20](https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf)

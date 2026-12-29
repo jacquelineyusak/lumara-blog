@@ -35,6 +35,8 @@ BPA1 gives the employee withholding figures to check when preparing their own re
 
 ## What to prepare before filing season
 
+Use the [annual tax return checklist](https://lumara.id/checklist/annual-tax-return) to gather the company’s records separately from each director’s personal documents.
+
 1. **Confirm the taxpayer and period.** Identify the company that earned the revenue, the employer that ran payroll and the individuals who may need to file. Check each taxpayer's applicable period and deadline. An individual working across borders may need to establish Indonesian tax residence before deciding what income to report. [DJP tax residence regulation PER-23/PJ/2025](https://pajak.go.id/id/peraturan/penentuan-subjek-pajak-dalam-negeri-dan-subjek-pajak-luar-negeri-0)
 2. **Reconcile the company figures.** Start with closed accounts and the supporting schedules. Match tax instalments and withholding evidence to the right taxpayer and period. Document what still needs review before the corporate tax calculation. [Year-end accounting guide](/blog/tax-and-reporting/year-end-accounting-services-indonesia) · [PPh 25 instalment guide](/blog/tax-and-reporting/pph-25-corporate-income-tax-instalments-indonesia)
 3. **Prepare the payroll handover.** Reconcile employment income and withholding with payroll records. Confirm the employee's identity and final period, then prepare the applicable certificate and check the employer's periodic filing. [Monthly PPh 21 guide](/blog/tax-and-reporting/pph-21-employee-income-tax-indonesia)

@@ -10,7 +10,7 @@ author:
 
 An orderly switch starts with an agreed cut-off date and a clear record of what the outgoing provider has completed. Before a new provider begins, identify the last reconciled period, the work still outstanding and the person responsible for each upcoming obligation.
 
-This is a practical handover checklist. The exact documents depend on the company, existing agreement and services being transferred.
+This is a practical handover checklist. The exact documents depend on the company, existing agreement and services being transferred. If you’re still choosing an accountant, use the [scope worksheet](/blog/foundations/choosing-accounting-services-bali) to check which handover tasks each quote covers.
 
 ## Agree the cut-off and responsibilities
 

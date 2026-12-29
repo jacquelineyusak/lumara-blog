@@ -22,6 +22,8 @@ Track at least two types of advance cash separately. A booking advance is applie
 
 An export that only shows confirmed bookings can miss later changes. Save a regular record of cancellations, no-shows, shortened stays, discounts and refunds too. Preserve the original booking reference when a later adjustment is made, and add the date and reason for the change. Ask the person who approved a refund to attach the platform message, payment reference or other supporting record while it is still easy to find.
 
+If guests can charge meals or spa visits to their room, the [hotel reconciliation guide](/blog/foundations/hotel-revenue-reconciliation-bali) shows how to trace each charge back to the outlet that made the sale.
+
 ## Match bookings to settlements, then settlements to the bank
 
 A reservation report and a bank statement serve different purposes. Use a payout or processor report between them. Start with the amounts attributable to the operation for each booking as shown in the reservation records. Identify discounts, operator-borne refunds, platform fees and any tax amounts shown separately. A platform may charge the guest a separate fee, so check which amount belongs to the business before building your reconciliation. Airbnb’s earnings reports, for example, show gross earnings, adjustments, host service fees, taxes withheld and net pay, and can be filtered by listing and payout method. [Airbnb’s guide to earnings reports](https://www.airbnb.com/help/article/3632)
@@ -72,6 +74,8 @@ Select a small set of measures that help you make decisions. Compare room revenu
 Indonesia’s framework for **PBJT**, the tax on certain goods and services, includes villa accommodation within the hospitality category. Local rules determine how the framework applies in the relevant regency or city. Check which entity supplies the stay, the property’s location, the nature of each charge and who is responsible for local reporting. Review management fees and other separately supplied services according to their own facts and applicable rules. [Indonesia’s Regional Financial Relations Law, Articles 50, 53 and 57–59](https://peraturan.bpk.go.id/Download/189520/UU%20Nomor%201%20Tahun%202022.pdf)
 
 Set up your reconciliation to preserve enough detail for that review. Save guest invoices, booking reports, fee invoices, refund approvals and evidence of any tax shown as collected, withheld or remitted. Record the property and entity on each file. When a platform report shows a tax line, identify the tax and what the line represents before treating it as settled. For several villas across different jurisdictions, keep the amounts attributable to each property visible in the reporting file. A useful handoff shows your tax preparer how to move from transactions to totals, including the treatment of cancellations and month-end timing.
+
+For properties in Badung or Denpasar, use the [local tax checklist for Bali villas](https://lumara.id/checklist/bali-local-tax) to review each location separately.
 
 ## Use the same close each month
 

@@ -43,7 +43,7 @@ For example, a company with two current accounts but several months of unresolve
 4. Which tax filings, payroll tasks or compliance work are separate?
 5. How will additional work be agreed and priced?
 
-A useful comparison puts the answers side by side. A lower monthly amount is difficult to assess if one quote omits reconciliation or assumes that the records are already organized.
+Use the [scope worksheet for comparing accounting providers](/blog/foundations/choosing-accounting-services-bali) to put the answers side by side. A lower monthly amount is difficult to assess if one quote omits reconciliation or assumes that the records are already organized.
 
 ## Prepare for a useful pricing conversation
 

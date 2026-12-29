@@ -24,7 +24,7 @@ Start with a complete list of accounts and sources used by the business. A bank 
 - **Prior reporting:** working balances, earlier submissions and unresolved questions that affect the current handover.
 - **Changes:** new accounts, unusual transactions, corrections and changes in business activity.
 
-Agree the exact list with the preparer. Different services and company circumstances require different inputs.
+The [monthly handover checklist](https://lumara.id/checklist/monthly-accountant) gives you a starting point. Agree the exact list with the preparer. Different services and company circumstances require different inputs.
 
 ## Make each transaction traceable
 
@@ -44,6 +44,8 @@ For an unexplained transfer, retain the original entry and request the missing c
 ## Reconcile and record exceptions
 
 Check that statement balances, cash records and the ledger can be reconciled. Flag duplicates, missing documents and items from other periods. If the business and preparer agree an adjustment, keep the explanation and approval alongside it.
+
+The [Bali restaurant bookkeeping guide](/blog/foundations/restaurant-bookkeeping-bali) shows how to match a shift’s sales to cash, card and delivery payments.
 
 The handover is easier to use when it includes a short cover note: the period, the accounts included, what has been reconciled, what is missing and who is following up. This reduces repeated questions and makes the remaining work visible.
 

@@ -9,7 +9,7 @@ author:
 updated: "2026-11-09"
 ---
 
-Organized business records let someone follow a transaction without relying on memory. A practical starting system needs a consistent folder structure, a way to connect documents to transactions, and a visible list of missing information.
+Organized business records let someone follow a transaction without relying on memory. A practical starting system needs a consistent folder structure, a way to connect documents to transactions, and a visible list of missing information. If you’re starting a business, use the [plan for your first 30 days](/blog/posts/first-30-days) to set up these records a week at a time.
 
 ## Collect before you reorganize
 
