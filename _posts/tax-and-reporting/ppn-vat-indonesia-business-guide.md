@@ -91,7 +91,7 @@ Yes. PKP monthly VAT reporting continues during months without transactions. A m
 
 ### What should I send my accountant for the monthly VAT return?
 
-Send the sales and purchase ledgers, commercial invoices, VAT tax invoices, and details of any sales returns, cancellations or corrected invoices. Include import or overseas purchase records if they are relevant. Your accountant can then trace the figures to supporting documents and flag missing items before the return is prepared.
+Send the sales and purchase ledgers, commercial invoices, VAT tax invoices, and details of any sales returns, cancellations or corrected invoices. Include import or overseas purchase records if they are relevant. For [software billed from abroad](/blog/tax-and-reporting/foreign-software-invoices-indonesia), check the payment provider’s records as well as the supplier’s invoice for evidence of PPN collection. Your accountant can then trace the figures to supporting documents and flag missing items before the return is prepared.
 
 ## Discuss your VAT obligations with Lumara
 

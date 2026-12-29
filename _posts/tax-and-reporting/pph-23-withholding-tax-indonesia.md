@@ -72,6 +72,8 @@ Management services are a category expressly listed in Article 23. When an Indon
 
 For a covered payment made by an Indonesian company, the payer generally withholds the tax, remits it and handles the relevant monthly reporting. It also provides the supplier with the withholding certificate, which the supplier can use as evidence when claiming an eligible tax credit in its annual return. [Indonesian Income Tax Law, Article 23](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=231) · [DJP reporting rules PER-11/PJ/2025, Article 15](https://static.pajak.go.id/sites/default/files/lampiran/PER-11_PJ_2025_0.pdf) · [DJP guidance on tax credits](https://pajak.go.id/id/kredit-pajak)
 
+If you’re the supplier, [match the PPh 23 certificate to your customer’s payment](/blog/tax-and-reporting/pph-23-withholding-certificate-indonesia) before chasing an unpaid balance.
+
 ### How is PPh 23 different from PPh 4(2)?
 
 PPh 23 withheld on covered income can generally count as a credit against the recipient's annual income tax, subject to the credit rules. PPh 4(2) is final income tax for specified income, including qualifying land and building rent and construction services. Identify what the agreement actually covers before choosing a withholding category. [DJP guidance on tax credits](https://pajak.go.id/id/kredit-pajak) · [Government Regulation PP 34/2017](https://jdih.kemenkeu.go.id/dok/pp-34-tahun-2017/overview) · [Consolidated construction income tax rules PP 51/2008 as amended](https://jdih.kemenkeu.go.id/api/download/0de381f7-2f69-4bd2-91d2-ad1f88560e4a/PP%2051%202008.pdf)

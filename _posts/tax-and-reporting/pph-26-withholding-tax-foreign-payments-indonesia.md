@@ -27,6 +27,8 @@ Your Indonesian company hires an overseas consultant. The invoice is ready to pa
 
 Review overseas consulting and other professional service fees, software or brand licence payments, and relevant interest or dividends. Article 26(1) generally makes the Indonesian payer responsible for withholding on covered income paid or payable to a non-resident. The treatment can differ where the payment is connected to an Indonesian permanent establishment, a taxable business presence called a *bentuk usaha tetap* (BUT). Specified payments to Indonesian residents or permanent establishments can fall under PPh 23. [Indonesian Income Tax Law, Articles 2, 23 and 26](https://static.pajak.go.id/sites/default/files/2023-05/SDSN_2023_3.0.pdf.pdf)
 
+For [overseas software subscriptions](/blog/tax-and-reporting/foreign-software-invoices-indonesia), check who earns the fee each time the billing arrangement changes. A VAT line on the receipt leaves the withholding question open.
+
 ## What to check before an overseas payment
 
 1. **Confirm who earns the income.** Record the contracting party, its tax residence and applicable tax identification details. Ask about any office, personnel or other business activity in Indonesia that needs review.

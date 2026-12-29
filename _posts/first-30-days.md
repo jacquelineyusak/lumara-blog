@@ -30,7 +30,7 @@ The important part is not the folder names. It is deciding where the business ke
 
 Do not wait until month-end to understand what happened. A short weekly check-in keeps the workload small and makes missing information visible while it is still easy to recover.
 
-Review the previous week’s income, expenses, invoices, and payments. Mark anything that needs a follow-up. Then keep moving. The goal is a reliable rhythm, not a perfect spreadsheet.
+Review the previous week’s income, expenses, invoices, and payments. For [company purchases paid from a personal account](/blog/foundations/pt-pma-director-reimbursement-bali), note who paid, what the company approved and how much it has already repaid. Mark anything that needs a follow-up.
 
 ## Keep deadlines visible
 

@@ -64,7 +64,7 @@ Save the *Bukti Penerimaan Elektronik* (BPE), the electronic filing acknowledgem
 
 ### Illustrative example of a foreign-owned trading company
 
-A PT PMA that imports and sells fit-out supplies closes its books on 31 December. The finance manager reconciles the depreciation on its warehouse equipment to the tax calculation and checks which PPh 23 certificates relate to amounts customers withheld from the company’s income. The manager matches each PPh 25 instalment to a validated payment for that tax year and records those credits in the return.
+A PT PMA that imports and sells fit-out supplies closes its books on 31 December. The finance manager reconciles the depreciation on its warehouse equipment to the tax calculation and checks which [PPh 23 certificates](/blog/tax-and-reporting/pph-23-withholding-certificate-indonesia) relate to amounts customers withheld from the company’s income. The manager matches each PPh 25 instalment to a validated payment for that tax year and records those credits in the return.
 
 The calculation leaves a PPh 29 balance. The company pays it before the authorised person files the return, then keeps the BPE with the final return and the payment evidence. The directors can trace the amount paid back to the calculation, and the preparer has a clear record for next year. [DJP guide to income tax credits](https://www.pajak.go.id/id/kredit-pajak) · [DJP annual Coretax guidance](https://pajak.go.id/id/lapor-tahunan)
 

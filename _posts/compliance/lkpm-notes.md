@@ -17,7 +17,7 @@ If you run a PT PMA, an Indonesian limited liability company with foreign invest
 
 Record the company’s business identification number (NIB), the activity, its location and the reporting period. Ask your preparer to check the business classification, project stage and reporting obligation in Indonesia’s Online Single Submission system (OSS). The [OSS guide directory](https://oss.go.id/id/panduan) has instructions for different stages.
 
-For medium and large businesses, [BKPM Regulation 5/2025, Article 286](https://peraturan.go.id/filespengundangan/peraturan-bkpm-no-5-tahun-2025.pdf#page=188) distinguishes the preparation stage from the operational or commercial stage. Sales alone cannot tell you which stage applies.
+For medium and large businesses, [Article 286 of BKPM Regulation 5/2025, as amended by Regulation 7/2026](https://jdih-storage.bkpm.go.id/jdih/jdih/2026Permeninveshil007-.pdf#page=61) distinguishes the preparation stage from the operational or commercial stage. Sales alone cannot tell you which stage applies.
 
 Keep a copy of the previous submission and any follow-up comments beside the current working file. That makes changes easier to identify and helps avoid treating a cumulative figure as a new amount for the current period.
 
@@ -55,6 +55,8 @@ The café contractor’s statement shows IDR 85 million of work to date. Match t
 At the second site, check for late invoices and ask the site lead when work stopped and why. The zero in the worksheet refers only to new fit-out costs. Confirm any staffing changes at both sites and ask your preparer what to report for each one.
 
 The [PT PMA month-end close checklist](/blog/foundations/pt-pma-month-end-close-checklist) shows how to trace one fit-out invoice to two project locations.
+
+Once both sites are trading, [reconcile the quarter’s purchases by location](/blog/compliance/lkpm-quarterly-reconciliation-bali). If both managers send the same invoice, check the delivery notes to see what each site received.
 
 ## Agree who approves and follows up
 

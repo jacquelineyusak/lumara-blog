@@ -61,6 +61,8 @@ The bank confirmations cover staff transfers only. The café tracks contribution
 
 **The tax preparer checks A04’s withholding record.** A04 was a permanent employee. Does the final PPh 21 certificate agree with the pay and tax records through June? The preparer compares the figures and records where the certificate is saved. Indonesia’s tax authority explains [which certificate applies when a permanent employee leaves during the year](https://www.pajak.go.id/id/coretaxpedia/bupot-pph-21-desember).
 
+If A04 joins another company in July, the café can help the employee [find the June BPA1 alongside the new employer’s certificate](/blog/tax-and-reporting/two-employers-bpa1-indonesia) when preparing the annual return.
+
 If a question could change take-home pay, ask payroll to review it. Get fresh approval before releasing the affected payment. The [PPh 21 guide](/blog/tax-and-reporting/pph-21-employee-income-tax-indonesia) covers employee income tax calculations. Keep the reviewed figures with the records for [monthly tax reporting](/blog/tax-and-reporting/monthly-tax-reporting-indonesia).
 
 ## A blank monthly payroll change log

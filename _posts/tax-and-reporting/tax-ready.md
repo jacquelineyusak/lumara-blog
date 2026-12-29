@@ -39,6 +39,8 @@ A simple transaction register can use these fields:
 | Source document | A link to the invoice or receipt |
 | Review note | The specific question and the person who can answer it |
 
+Before you [reimburse a director for a company expense](/blog/foundations/pt-pma-director-reimbursement-bali), check whether the supplier has refunded the card that paid the bill.
+
 For an unexplained transfer, retain the original entry and request the missing context. Do not label it as a business expense simply to clear it from a working list.
 
 ## Reconcile and record exceptions

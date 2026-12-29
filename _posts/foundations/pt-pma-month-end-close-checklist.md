@@ -70,6 +70,8 @@ Keep a monthly schedule for investment costs, project locations and other data n
 
 Consider a company fitting out a workshop in one location and opening a showroom in another. Operations pays one invoice for work at both sites. Ask the vendor for a breakdown or document the basis for splitting it, then link the amounts to the underlying contract and ledger. Flag amounts whose reporting treatment needs confirmation. At the next quarter-end, the person preparing LKPM can see which project each amount relates to, what was captured in earlier submissions and whether the relevant OSS entries need review. Once the company files, retain the submission evidence with the approved schedule. [LKPM preparation checklist](/blog/compliance/lkpm-notes)
 
+When you [reconcile three monthly closes for LKPM](/blog/compliance/lkpm-quarterly-reconciliation-bali), check whether any supplier payments relate to purchases already included in the previous quarter.
+
 ## Approve the close pack and record the exceptions
 
 Put the final trial balance, reporting statements and reconciliations in a dated folder. Add schedules for open customer and supplier balances, deposits or advances, shareholder and intercompany accounts, foreign currency and significant asset purchases. Include a versioned summary of any approved journals, with the rationale and the source documents. If a management report is translated for overseas shareholders, label the currency and period clearly and preserve the bridge to the approved local figures.

@@ -36,6 +36,8 @@ For example, opening another operating location should trigger a check of what t
 
 A document folder answers “what do we hold?” The register answers “what happens next?” Link the two. If a file is missing, name the person obtaining it. If a submission needs a response, record the follow-up separately from the initial submission.
 
+If you prepare [quarterly investment activity reports (LKPM) for two locations](/blog/compliance/lkpm-quarterly-reconciliation-bali), give each site its own entry so a request for corrections at one location stays visible.
+
 Maintain a version history for significant changes. Keep the final approved document distinct from working drafts so that the wrong version is not reused later.
 
 ## Set a repeatable review
