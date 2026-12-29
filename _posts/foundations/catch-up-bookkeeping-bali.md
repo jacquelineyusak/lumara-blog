@@ -9,13 +9,11 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-The January bank statement shows IDR 7 million from an online marketplace. The shop manager has entered it as a new sale. The bookkeeper thinks the shop already counted those orders in December. The director has sent December’s sales figures to the tax preparer.
+To catch up on three months of bookkeeping, find the last reconciled balance for each account. Rebuild the oldest month first and check its closing figures against the next month’s opening balances. Keep collecting current records and flag any changes to figures already sent to your tax preparer.
 
-For a Bali business three months behind on bookkeeping, that single deposit gives you two jobs. You need to trace the money back to the orders and find out who has already used the figures.
+A Bali shop has fallen behind from November to January. Its manager entered a January deposit of IDR 7 million as a new sale. The bookkeeper thinks the shop already counted those orders in December. How can the director tell which month to correct?
 
-Start your catch-up bookkeeping with **the last month you can prove**. Save a copy of the records already shared, then work forward one month at a time. Keep someone responsible for current transactions while you clear the backlog.
-
-## Find the last balance everyone accepts
+## Where should the bookkeeper start if some accounts are further behind?
 
 In this fictional example, a Bali homeware shop sells in person and through one marketplace. The director and bookkeeper agree on 31 October as their starting point. The bank statement and reconciled ledger both show IDR 18 million. They also have the October supplier list, a signed till count and a report showing which platform orders still await payment.
 
@@ -82,10 +80,22 @@ Copy these columns into a shared file. The status below shows where the team sta
 
 For a PT PMA, an Indonesian company with foreign investment, include any balances the directors or overseas finance team have already used. The [PT PMA month-end close checklist](/blog/foundations/pt-pma-month-end-close-checklist) covers shareholder payments, transfers between accounts and other items that can carry into the next month.
 
+## How do you know the backlog is clear?
+
+Give February’s bookkeeper the final January reports and ask them to trace three items without calling the old team.
+
+- The bank account opens at IDR 21.3 million before February transactions.
+- Invoice PK-184 has a November payment reference and no balance left to pay.
+- Settlement M-47 shows the December orders, refund and fee, then the January bank credit and a zero balance.
+
+The director can accept the reconstructed books and still keep the tax preparer’s reply on the follow-up list. Record which work the director has signed off and which questions are outside the bookkeeping quote.
+
 ## Agree where catch-up work ends and monthly fees begin
 
 The shop asks for a one-off quote covering November through January. The quote covers opening balances, supplier bills and reconciliation of the bank, till and marketplace. The bookkeeper will hand over the revised ledger. The director wants a list of unresolved items with a named person and follow-up date for each. Ask separately who will deal with any tax work the preparer identifies.
 
 The regular fee starts with February’s records. While the bookkeeper finishes January, the shop manager uses the [monthly records checklist](https://lumara.id/checklist/monthly-accountant) to collect February’s statements and payout reports. Both teams agree who will carry the final January balances into February and check the first close.
 
-Use the [Bali bookkeeping cost guide](/blog/foundations/bookkeeping-costs-bali) to compare the recurring work with the cleanup quote. To discuss the backlog, [tell Lumara the last month you trust](https://lumara.id/contact). Include the number of accounts and payment channels you use and a short description of the missing records. Agree a secure way to share documents later.
+Use the [Bali bookkeeping cost guide](/blog/foundations/bookkeeping-costs-bali) to check the recurring work. In the [Excel quote comparison](/blog/worksheets/accounting-quote-comparison.xlsx), replace both sample quotes with your providers’ fees. Enter the agreed cost for all three backlog months once under **Cleanup once**. Use zero for an included service and leave an unknown fee blank. Start the month count in February. A quote covering the next six months should include six monthly fees and one clean-up charge.
+
+To discuss the backlog, [tell Lumara the last month you trust](https://lumara.id/contact). Include the number of accounts and payment channels you use and a short description of the missing records. Agree a secure way to share documents later.

@@ -11,9 +11,9 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-The reservations manager at a Bali hotel recognises two jobs on the overseas parent company’s invoice. The third job took four hours and involved a restaurant booking system. The hotel has no restaurant.
+To check an intercompany management fee in Indonesia, match the agreement to the work your company received. Remove unrelated costs from the calculation, check how the parent divided the remaining cost between companies and document the local benefit. Have a transfer pricing adviser assess the price separately.
 
-**Before approving an intercompany management fee, ask for the work behind the charge and the calculation that assigns it to your company.** A timesheet can show that someone did the work. You still need to check who received it.
+A Bali hotel receives a USD 2,400 invoice from its overseas parent. The reservations manager recognises two jobs. The third took four hours and involved a restaurant booking system. The hotel has no restaurant.
 
 ## How much of the USD 2,400 belongs to the hotel?
 
@@ -38,6 +38,12 @@ The four hours stay in the group total because another hotel used them. Bali’s
 | Correct the hotel on ticket R22 | USD 9,000 × 8 ÷ 60 | **USD 1,200** |
 
 The group uses hours here because the same team handles similar requests at the same cost per hour. The example assumes the agreement passes through that cost without a markup. The calculation checks the bill against that agreement. It leaves the question of a fair price open.
+
+### How do you explain the USD 1,200 credit?
+
+Ask the parent to identify both corrections on the credit note. The hotel’s original 20% share of USD 3,000 in parent reporting costs was USD 600. Once those costs are out, each support hour costs USD 150 (USD 9,000 divided by 60). Moving the four hours on R22 to the correct hotel removes another USD 600.
+
+If the parent sends only a USD 600 credit, ask which correction it covers. The amount alone cannot tell the hotel which problem remains open.
 
 ## What evidence does the Indonesian company need?
 
@@ -65,4 +71,4 @@ For the next invoice, add this request to your [monthly accountant checklist](ht
 
 > Could you send the costs included in this month’s charge, the total hours across all properties and the ticket numbers assigned to ours? Please identify any credit against an earlier invoice so we can match both statements.
 
-If your overseas finance team sends one bill for several services, [tell Lumara how often it arrives and who checks it locally](https://lumara.id/contact). We can agree which balances to reconcile each month and which questions to pass to your tax or transfer pricing adviser.
+If your overseas finance team sends one bill for several services, [tell Lumara how often it arrives and who checks it locally](https://lumara.id/contact). A summary of the work and how the group divides the costs will help us scope the monthly reconciliation. Keep agreements and customer records for a secure handover.

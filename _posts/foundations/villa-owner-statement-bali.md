@@ -9,9 +9,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-You paid IDR 2,500,000 into the repair fund for your Bali villa last week. Today the manager sends a statement that withholds the full cost of a new pool pump from your payout. Has the manager seen your transfer?
+To check a Bali villa owner statement after a repair, subtract approved repair payments from the opening reserve, then add any top-ups the manager received from you. Compare that balance with the reserve in your agreement. If the manager restores the reserve from rental proceeds, only the remaining shortfall should reduce your payout.
 
-On a **villa owner statement**, find the opening reserve and check every payment into and out of it. Compare the balance with the amount your agreement says the manager should keep. That tells you how much, if anything, still needs to come out of this month’s proceeds.
+Suppose you paid IDR 2,500,000 into the repair fund last week. Today the manager sends a statement that withholds the full cost of a new pool pump from your payout. Has the manager seen your transfer?
 
 ## What the manager already holds for you
 
@@ -26,7 +26,7 @@ On 23 May the manager received your IDR 2,500,000 top-up. The bank reference sho
 | Opening balance from April | IDR 6,000,000 |
 | Less pump invoice P14 paid on 12 May | IDR 1,800,000 |
 | Add owner transfer received on 23 May | IDR 4,300,000 |
-| Add amount needed from May proceeds | IDR 6,000,000 |
+| Add IDR 1,700,000 retained from May proceeds | IDR 6,000,000 |
 
 The manager needs to retain **IDR 1,700,000** from May proceeds. Ask for the transfer reference to appear next to the top-up on the revised statement. If your manager uses Hostfully, its [owner balance and reserve guidance](https://help.hostfully.com/en/articles/15360721-common-questions-about-hostfully-accounting-s-statements-module) describes where to check balances carried between statements.
 
@@ -45,9 +45,13 @@ Start with payments the manager has actually collected for the stays covered by 
 
 The first draft proposed sending you IDR 19,300,000. It withheld IDR 4,200,000, enough to cover the entire repair. Once the manager locates your transfer, ask for the revised payout and the bank confirmation. The pump invoice stays on the maintenance record. Deducting it again from the payout table would charge you twice.
 
-## Check the next opening balance
+### What if May’s proceeds cannot cover the shortfall?
 
-Suppose the manager sent IDR 19,300,000 before finding your transfer. The cash still held for you would be IDR 8,500,000. Ask the manager to show the IDR 6,000,000 reserve and the separate IDR 2,500,000 owed to you. Agree when the manager will send the difference and check that June opens with the correct balances.
+Imagine a quieter May with only IDR 1,000,000 available after fees and cleaning. Keeping all of it would bring the reserve to IDR 5,300,000. The owner transfer would be zero and the reserve would still be IDR 700,000 below target. Check the agreement for who funds that gap and when. Show any further top-up on the next statement before withholding more proceeds.
+
+## What if the manager already sent the smaller payout?
+
+Return to the original May statement with IDR 23,500,000 available. Suppose the manager sent IDR 19,300,000 before finding your transfer. The cash still held for you would be IDR 8,500,000. Ask the manager to show the IDR 6,000,000 reserve and the separate IDR 2,500,000 owed to you. Agree when the manager will send the difference and check that June opens with the correct balances.
 
 Your statement follows your property and your money. The manager’s [monthly accounting report](/blog/foundations/monthly-accounting-report-bali-villas) also covers the operating company’s own fees, expenses and other owners’ balances.
 

@@ -9,9 +9,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-The evening cashier counts IDR 840,000. The till report says IDR 800,000. The morning team handed over the correct float, and every customer payment seems to be there. Who put the extra IDR 40,000 in the drawer?
+To cash up a restaurant across two shifts, start each shift with its signed opening count. Add cash sales and other money returned to the drawer. Deduct cash refunds, advances and safe drops. Compare the result with the cash counted and pass any open advances to the next cashier.
 
-At this fictional café in Denpasar, the answer is on a market receipt from the lunch shift. **Follow cash that changes hands between shifts**, including money taken out for a purchase and change returned later. A restaurant cash-up needs to account for those movements as well as sales.
+The evening cashier at a fictional café in Denpasar counts IDR 840,000. The till expects IDR 800,000. The morning team handed over the correct float and every customer payment is there. A market receipt from the lunch shift explains the extra IDR 40,000.
 
 ## Start with the morning handover
 
@@ -57,6 +57,12 @@ The opening and closing floats are equal. That makes a second check straightforw
 
 The bookkeeper keeps the deposit open until the bank confirms it. Reconcile [QRIS receipts](/blog/foundations/qris-settlement-reconciliation-bali) separately so a digital payment cannot mask a shortage in the safe.
 
+### What if the bank credits only the first two bags?
+
+If the bank credits IDR 3,500,000, the amount matches D1 and D2. Check the deposit slip for those bag references. A matching amount alone cannot confirm which bags went to the bank.
+
+If D3 is still in the safe, have the next manager count and sign for IDR 340,000. If the slip lists all three bags, keep the difference open in the [bank reconciliation](/blog/foundations/bank-reconciliation-bali) and ask the bank to trace the remaining credit. The cashiers have already accounted for the full day’s takings.
+
 ## A cash-up sheet for the shift change
 
 Copy one column per shift. Leave a difference visible if the supporting receipt or cash is still missing.
@@ -72,4 +78,4 @@ Copy one column per shift. Leave a difference visible if the supporting receipt 
 | Float handed over and final drop | | |
 | Open advances and person following up | | |
 
-Include the signed sheet, deposit reference and unresolved differences in your [monthly handover](https://lumara.id/checklist/monthly-accountant). To discuss recurring cash checks, [tell Lumara how many tills you run and who takes each deposit to the bank](https://lumara.id/contact).
+Include the signed sheet, deposit reference and unresolved differences in your [monthly handover](https://lumara.id/checklist/monthly-accountant). To discuss recurring cash checks, [tell Lumara how many tills and shifts you run](https://lumara.id/contact). Explain how often you bank the cash and where differences first appear. Keep staff names and deposit details private.

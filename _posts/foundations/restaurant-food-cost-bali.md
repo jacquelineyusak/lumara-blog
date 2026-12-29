@@ -9,9 +9,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-The April stock sheet says your café in Renon used 15 kg of mozzarella. The chef can account for 12 kg. At IDR 100,000 a kilo, that leaves IDR 300,000 to explain. The transfer records agree with those of your other café in Sanur. Where do you start?
+To reconcile food costs across two cafés, convert purchases and transfers to the same unit before valuing them. Work out what each kitchen used from its opening stock, deliveries, returns, transfers and closing count. Compare that quantity with recipe portions, staff meals and waste.
 
-**Check the unit on the transfer slip.** A transfer error can raise one kitchen’s food cost and lower the other’s by exactly the same amount. To reconcile the two stock counts, work out how much mozzarella each kitchen used. Compare that quantity with the recipes for the dishes sold, then check staff meals and waste.
+A café in Renon reports using 15 kg of mozzarella in April. The chef can explain 12 kg. At IDR 100,000 per kilo, that leaves IDR 300,000 to investigate. The transfer records agree with those of the other café in Sanur. Both kitchens have made the same mistake.
 
 ## What did the second café receive?
 
@@ -60,6 +60,18 @@ The stock calculation already includes the cheese used for staff meals and the c
 Half a kilo is exactly one bag. **Did Sanur count the small fridge beside the sandwich station?** Before the next service, the supervisor finds a sealed 500 g bag there. The count sheet covered only the main fridge and no stock has moved since the count. She signs a correction, increasing closing stock from 5 kg to 5.5 kg.
 
 That brings Sanur’s usage to 19.5 kg. The two cafés used **31.5 kg costing IDR 3,150,000**. The transfer correction changed which café carried the cost. That matters when you [compare profit across the two cafés](/blog/foundations/profit-by-outlet-bali). The recount reduced the company total by IDR 50,000. Without evidence of a missed bag, that difference would stay open for review.
+
+## Which figure belongs in the owner’s report?
+
+The two cafés used IDR 3,150,000 of mozzarella. To see how much went into dishes sold, the owner asks the chefs to separate three uses of the same ingredient.
+
+| Use after the recount | Quantity | Cost |
+| --- | ---: | ---: |
+| Sandwiches sold | 29.5 kg | IDR 2,950,000 |
+| Staff meals | 1.4 kg | IDR 140,000 |
+| Spoilage | 0.6 kg | IDR 60,000 |
+
+Dividing the first row by 590 sandwiches sold gives **IDR 5,000 of mozzarella per sandwich**. The owner can compare this with the recipe cost. The manager can review spoilage separately without attributing it to larger portions.
 
 ## A food cost worksheet for your next count
 

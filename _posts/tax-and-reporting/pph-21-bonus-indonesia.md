@@ -1,5 +1,5 @@
 ---
-title: "Why PPh 21 went up on your bonus payslip"
+title: "Why a bonus can increase PPh 21 on your entire month’s pay"
 seoTitle: "PPh 21 on an Employee Bonus in Indonesia"
 excerpt: "See why a bonus can change PPh 21 on the whole month’s pay. Compare two payslips, verify the monthly TER bands and explain the difference to an employee."
 coverImage: "/assets/blog/lumara-editorial.png"
@@ -11,9 +11,9 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-An employee reads the bonus letter and checks the bank app. The company approved a gross bonus of IDR 5 million. The transfer went up by IDR 4.3 million. Where did the other IDR 700,000 go?
+In Indonesia, a bonus can raise PPh 21 employee income tax withholding on the whole month’s gross income. Under the ordinary rules for permanent employees, payroll includes the taxable bonus when finding the monthly effective rate. The employer uses a different calculation in the final tax period. [Ministry of Finance Regulation 168/2023, Article 15](https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf#page=15)
 
-In this example, the bonus moved the employee into a higher monthly withholding band. **Payroll applied the new rate to the whole month’s gross income.** The extra IDR 700,000 is the change in monthly PPh 21, Indonesia’s employee income tax withholding.
+A Bali employee receives a gross bonus of IDR 5 million. The bank transfer rises by only IDR 4.3 million. Comparing two payslips shows where the other IDR 700,000 went.
 
 ## Compare the two payslips
 
@@ -40,7 +40,17 @@ E17 was unmarried with no dependants at the start of the tax year. That puts E17
 - August falls above IDR 9,650,000 and up to IDR 10,050,000. At 2%, withholding is IDR 200,000.
 - September falls above IDR 13,750,000 and up to IDR 15,100,000. At 6%, withholding is IDR 900,000.
 
-Multiplying the IDR 5 million bonus alone by 6% gives IDR 300,000. That explains only part of the change. The rate on the regular IDR 10 million also rose by four percentage points, adding another IDR 400,000 to September’s withholding.
+## Why did withholding rise by IDR 700,000?
+
+To explain the extra IDR 700,000, split the change in withholding into two parts. This is a way to check the payslip after payroll has applied one rate to the September total.
+
+| Change from August | Calculation | Extra withholding |
+| --- | --- | ---: |
+| Bonus added in September | IDR 5,000,000 × 6% | IDR 300,000 |
+| Higher rate on regular pay | IDR 10,000,000 × (6% − 2%) | IDR 400,000 |
+| **Total change** | **IDR 900,000 − IDR 200,000** | **IDR 700,000** |
+
+The employee may notice that IDR 700,000 is 14% of the bonus. That percentage includes the change on regular pay. Payroll used a single 6% rate on September’s IDR 15 million.
 
 ## What to tell the employee
 

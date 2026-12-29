@@ -9,13 +9,11 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-A customer replies to your reminder with a bank receipt. They paid the invoice in full three days ago. Your accounts receivable ageing report still shows IDR 2 million overdue against it.
+An accounts receivable ageing report groups open invoices by how long they have been outstanding. Before sending a reminder, confirm the report date, check whether the software ages invoices from the issue date or the agreed due date, and match each receipt to the invoices the customer identified.
 
-Before sending a second reminder, **check which invoices the customer meant to pay**. A report can show the right total for a customer while pointing you to the wrong bill.
+A Bali studio’s customer sends a bank receipt showing full payment three days ago. The report still shows IDR 2 million overdue on that invoice. The customer’s total balance is right. Which line should the studio change?
 
-## What does the ageing report measure?
-
-An accounts receivable ageing report groups unpaid customer balances by age at a chosen date. For a collection call, use the agreed payment due date. Some reports count from the invoice date, so check the setting before calling a balance overdue.
+## How do you allocate one receipt across several invoices?
 
 Take a fictional design studio in Bali. On 23 July, its finance assistant checks three invoices for one hotel. The agreement allows the hotel to pay separately for each stage. All amounts below are in millions of rupiah. This example leaves out tax and bank charges.
 
@@ -30,7 +28,7 @@ On 20 July, the hotel transferred IDR 10 million. The assistant applied it to th
 
 The hotel sends its remittance advice, the note explaining what its payment covered. It lists **8 for D18 and 2 for D21**. The hotel is still waiting for a revised site plan before approving D14.
 
-## Rebuild the report as at 23 July
+## How many days overdue is each invoice on 23 July?
 
 Keep the single receipt against the hotel. Correct the allocation against the three invoices and save the customer’s instructions with it. There is no second bank deposit.
 
@@ -41,7 +39,9 @@ Keep the single receipt against the hotel. Correct the allocation against the th
 | D21 | 4 | 0 | 0 | Confirm the remaining amount due 31 July |
 | **Total** | **4** | **0** | **4** | |
 
-D14 is 38 days past the original due date. Mark it as disputed and check whether the contract makes payment conditional on acceptance. If the parties agree to change the date or amount, keep that agreement and update the report. Until then, keep the original date visible alongside the reason for the delay.
+Count calendar days from the day after the agreed due date. D14 is 15 days overdue at 30 June and another 23 days overdue at 23 July, or **38 days** in total. D18 would have been 13 days overdue if anything remained unpaid. Its balance is zero, so no amount belongs in the 1–30 day column. D21 has eight days left before payment is due.
+
+D14 needs a separate decision. Mark it as disputed and check whether the contract makes payment conditional on acceptance. If the parties agree to change the date or amount, keep that agreement and update the report. Until then, keep the original date visible alongside the reason for the delay.
 
 If a customer says it deducted Indonesian withholding tax, use the [PPh 23 certificate check](/blog/tax-and-reporting/pph-23-withholding-certificate-indonesia) before treating the difference as unpaid. If a contractor is waiting for a signed handover, [separate retention from a payable progress claim](/blog/foundations/construction-job-costing-bali).
 
@@ -57,4 +57,4 @@ For each open item, record the invoice reference, due date, original amount, rec
 
 Put agreed [payment terms](https://business.gov.au/finance/payments-and-invoicing/payment-terms) and the address for remittance advice on the next invoice. Add the open items report to your [monthly handover](https://lumara.id/checklist/monthly-accountant).
 
-If your team invoices by project stage, [tell Lumara how you track part payments and who handles disputes](https://lumara.id/contact). We can agree which balances to reconcile each month and which customer conversations stay with your team.
+If you have [part-paid invoices to check at month-end](/blog/foundations/monthly-rhythm), [tell Lumara how you track part payments and who handles disputes](https://lumara.id/contact). We can agree which balances to reconcile each month and which customer conversations stay with your team.

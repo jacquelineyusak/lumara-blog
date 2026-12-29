@@ -11,6 +11,8 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
+Indonesian companies must retain specified financial records and the documents underlying their tax books for ten years. Other records can have different retention periods. The practical test at year-end is whether an authorised colleague can recover a complete transaction after the company changes systems.
+
 A Bali workshop has kept its bookkeeping exports for six years. The director asks for a supplier invoice from the first year. The bookkeeper finds the transaction immediately, but the link to the invoice opens a sign-in page for an account the company closed.
 
 Before you finish the year-end archive, **ask a second person to retrieve one complete transaction from a backup**. Give them only the company name, payment date and amount. See how far they get without calling the original bookkeeper.
@@ -25,6 +27,8 @@ Two rules matter when you draw up a retention schedule for the accounts.
 For company records covered by the first ten-year rule, a financial year ending 31 December 2027 takes the team through 31 December 2037. Put a review in the [compliance register](/blog/compliance/compliance-checklist) before considering disposal. A contract dispute, an open tax matter or a sector-specific rule may give you reason to keep a file longer.
 
 Before relying on a scan, check the formalities for converting documents and which originals must stay on file. The Company Documents Law addresses conversion, legalisation and disposal separately in Articles 12–16 and 19–21.
+
+For a file due for review, use the [Excel compliance register](/blog/worksheets/company-compliance-register.xlsx) to name the record series, financial year, applicable rule and person who must approve the next step. A review reminder alone gives nobody permission to delete the records.
 
 ## Build an index that survives a change of provider
 
@@ -47,7 +51,15 @@ The director gives the reviewer a bank payment of IDR 7 million on 9 December. T
 
 The ledger adds up. The restored invoice folder, however, contains only a shortcut to the supplier portal. The buyer obtains the invoice file, checks it against W-83 and saves it with the approval. The finance lead runs the backup again.
 
-This time the reviewer finds both payments and opens the invoice without the old account. Record who repeated the test, the date and which files they restored. Check other invoices from the same portal for the same problem.
+This time the reviewer finds both payments and opens the invoice without the old account. Keep the result with the archive index. For example, the reviewer could record the following checks.
+
+| Test for W-83 | What the reviewer found | Next step |
+| --- | --- | --- |
+| Trace the payment back to the bill | IDR 7 million on 9 December plus IDR 5 million on 16 December matches the bill | Save both payment references |
+| Open the supporting files | First restore returned a shortcut. Second restore included the invoice and approval | Record the second backup date and reviewer |
+| Check the rest of the archive | Other files from the same portal still need checking | Buyer to identify shortcuts and obtain any missing originals |
+
+Keep the third task open. Recovering one bill tells you the method works for that bill. It says little about the remaining files.
 
 Use the [annual tax return checklist](https://lumara.id/checklist/annual-tax-return) to check the tax files alongside your [year-end accounts](/blog/tax-and-reporting/year-end-accounting-services-indonesia). If a provider is leaving, include the archive test in your [handover meeting](/blog/foundations/switching-accountants).
 

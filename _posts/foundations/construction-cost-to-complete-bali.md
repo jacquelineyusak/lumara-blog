@@ -9,9 +9,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-The tiles are already on site. The supplier has yet to invoice them. Your project report shows them in this month’s costs and still includes them in the full balance of the purchase order.
+A contractor’s **cost to complete** is the expected cost of work still to do. Add remaining commitments and work yet to order. Exclude deliveries already in job costs, even if the supplier has yet to invoice them. Add the result to costs incurred to forecast the final job cost.
 
-To forecast **cost to complete**, start with the work and materials still needed at the reporting date. Separate the remaining orders from work you have yet to price. Check what your bookkeeper has already included in costs to date.
+For a Bali villa renovation, the supplier still has IDR 60 million to invoice for stone tiles. The contractor needs only IDR 35 million of tiles to finish. The difference is already on site.
 
 ## A purchase order with three different balances
 
@@ -43,6 +43,10 @@ Adding 120 to 410 gives a **forecast final cost of IDR 530 million**. Using the 
 
 Keep the distinction between costs incurred and commitments visible in the report. [Procore’s construction cost reporting guide](https://www.procore.com/library/construction-cost-reporting) describes the figures a project manager can use to track the forecast.
 
+### What happens when the IDR 25 million invoice arrives?
+
+Suppose no further work or deliveries have taken place. Match the invoice to T15 and have finance clear the original estimate against the bill. The uninvoiced order falls to IDR 35 million. Costs to date stay at IDR 410 million and the cost to complete stays at IDR 120 million. If job costs have risen to IDR 435 million, look for the original delivery entry before revising the forecast.
+
 ## Will the replacement stone use up the margin?
 
 The contractor’s signed price is IDR 600 million. That leaves 70 million before overheads, financing and tax under the current estimate. The client now asks to change the stone in the outdoor shower.
@@ -53,7 +57,15 @@ The new quote is 22 million. The original order includes 10 million for that are
 - Add 22 million for the replacement stone.
 - Add 4 million for two days of labour.
 
-The change adds **16 million**. If the contractor proceeds at the original contract price, the estimated margin falls to 54 million. If the client signs an extra 20 million for the change, the revised price becomes 620 million and the margin becomes 74 million. Keep the two versions separate until the client decides.
+The change adds **IDR 16 million** to the job cost. Compare the three decisions in millions of rupiah before instructing the supplier.
+
+| Decision | Contract price | Final cost forecast | Margin before overheads, financing and tax |
+| --- | ---: | ---: | ---: |
+| Keep original stone | 600 | 530 | 70 |
+| Replace stone at contractor’s cost | 600 | 546 | 54 |
+| Replace stone with a signed price increase of 20 | 620 | 546 | 74 |
+
+Keep the proposed price increase out of the approved contract value until the client signs.
 
 ## What does the owner need on Friday?
 

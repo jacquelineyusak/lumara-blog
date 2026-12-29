@@ -1,7 +1,7 @@
 ---
 title: "A 13-week cash flow forecast for a Bali villa manager"
 seoTitle: "13-Week Cash Flow Forecast for Bali Villa Managers"
-excerpt: "Every week ends above the director’s cash minimum. Tuesday still falls short. Use a 13-week worksheet to test two payment dates for a linen order."
+excerpt: "Build a 13-week villa cash forecast from the money available to the manager. Check payroll against a delayed fee and two possible dates for a linen payment."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2027-05-29"
 author:
@@ -9,9 +9,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-The linen supplier has a new offer. A Bali villa manager can pay IDR 4 million on Monday and the remaining IDR 6 million on delivery. The director’s 13-week cash flow forecast shows enough money at the end of every week. Can she accept?
+To build a 13-week cash flow forecast for a Bali villa manager, separate the company’s cash from money held for owners and guests. Enter receipts when you expect them to clear and bills when you plan to pay them. Check individual days in weeks when payroll falls before a large receipt.
 
-**Ask to move the first payment to Friday, after the management fee clears.** On Monday the company has enough to pay the supplier. By Tuesday, after payroll, it would have only IDR 1 million left. This director wants at least IDR 2 million available every day.
+A linen supplier offers to take IDR 4 million on Monday and the remaining IDR 6 million on delivery. Every week ends above the director’s IDR 2 million cash minimum. But the Monday payment would leave only IDR 1 million after Tuesday’s payroll. The director asks to pay on Friday after the management fee clears.
 
 ## How much of the bank balance can the company use?
 
@@ -62,13 +62,17 @@ In this example, receipts are fees available to the manager. Regular payments in
 
 With the headings in row 1 and dates in column A, enter `=B2+C2-D2-E2` in F2 and `=F2` in B3. Fill both formulas down to row 14. Change a receipt date by moving the amount from one row to another. Check that the total receipts still agree.
 
+Check the full 13 weeks as well. The opening IDR 10 million plus IDR 34 million in fees, less IDR 24 million of regular payments and IDR 10 million for linen, leaves IDR 10 million. If moving a fee to a different week within the forecast changes that final balance, check for a missing or duplicated receipt.
+
 For a renovation, keep accepted deliveries that you still owe for in the payment plan, even after they leave the [estimate of what it will cost to finish the work](/blog/foundations/construction-cost-to-complete-bali).
 
 For your own forecast, separate payroll, taxes and supplier bills if they fall on different days. For example, a [commercial lease payment](/blog/tax-and-reporting/commercial-lease-payments-bali) can involve one transfer to the landlord and another to the tax authority. Use the dates and amounts your preparer confirms. The Australian government’s [cash flow worksheet](https://business.gov.au/finance/cash-flow/set-up-a-cash-flow-statement) offers a monthly layout if you want to start with more categories.
 
-## What if the second fee arrives a week late?
+## What if the 29 January fee arrives a week late?
 
 Move the IDR 7 million receipt from 29 January to 5 February. The week of 25 January now starts with 7 and ends at **zero** after 1 in running costs and 6 on delivery. Payroll falls on Monday 1 February. Without a change, the company would be **IDR 4 million short** that morning.
+
+The director’s minimum makes the gap larger. She would need another **IDR 6 million** before payroll to cover the IDR 4 million payment and leave IDR 2 million available.
 
 Ask the supplier before ordering whether delivery and the balance payment can move together if the fee is late. With both moved to 5 February, January closes at 6. Payroll takes that to 2. Once the 7 arrives, the manager can pay the final 6 and finish the week at 3. If the supplier requires a fixed date, the director can leave the order open until the company has enough cash to commit.
 

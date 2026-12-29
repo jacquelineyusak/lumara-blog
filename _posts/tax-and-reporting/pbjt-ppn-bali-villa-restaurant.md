@@ -11,17 +11,17 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-A guest in Badung pays IDR 5,400,000 at villa checkout. The bill includes dinner at a neighbouring restaurant. Both businesses have recorded a sale, but only the villa operator sees the bank deposit. Which business needs to check PBJT, and where might PPN come in?
+Qualifying villa stays and restaurant meals in Badung fall under local PBJT rules and outside Indonesia’s national VAT (PPN). Check the seller and the service on each receipt, even when the guest makes one payment. A separate villa management fee needs its own PPN review.
 
-**Start with the seller and the service on each receipt.** Qualifying villa stays and restaurant meals fall under local tax rules and outside Indonesia’s national VAT. A separate company’s fee for managing the villa needs its own review.
+A guest pays IDR 5,400,000 at villa checkout, including dinner at a neighbouring restaurant. Both businesses made a sale. Only the villa operator sees the bank deposit. How can each business support the amount it reports?
 
-## Where PBJT and PPN apply
+## Which Bali villa and restaurant sales fall outside PPN?
 
 PBJT (*Pajak Barang dan Jasa Tertentu*) is a local tax on certain goods and services. In Badung, the categories include guest accommodation at villas and food and drink supplied by qualifying restaurants. Check each property’s address and the rules for the particular outlet. For example, the food and drink provisions have a local turnover exclusion. Applying that test to the villa’s room sales would mix two categories. Check the [national VAT registration threshold](/blog/tax-and-reporting/vat-registration-threshold-indonesia) separately for activities that fall under VAT.
 
 See [Badung Regional Regulation 7/2023, Articles 18–20 and 22](https://jdih.badungkab.go.id/produk-hukum/peraturan-perundang-undangan/peraturan-daerah/peraturan-daerah-kabupaten-badung-nomor-7-tahun-2023-tentang-pajak-daerah-dan-retribusi-daerah) and its [2025 amendment](https://jdih.badungkab.go.id/produk-hukum/peraturan-perundang-undangan/peraturan-daerah/peraturan-daerah-kabupaten-badung-nomor-8-tahun-2025-tentang-perubahan-atas-peraturan-daerah-nomor-7-tahun-2023-tentang-pajak-daerah-dan-retribusi-daerah). For another regency or city, check the regulation that covers the site.
 
-PPN (*Pajak Pertambahan Nilai*) is Indonesia’s value added tax. [Finance Ministry Regulation 70/PMK.03/2022, Articles 2–4 and 6](https://pajak.go.id/id/peraturan/We1oJq73rQ-70-pmk-03-2022) sets out which restaurant sales and hotel services fall outside PPN. Article 6 includes qualifying villa accommodation. Those conditions turn on what the business supplies. A single payment can cover purchases from different sellers.
+PPN (*Pajak Pertambahan Nilai*) is Indonesia’s value added tax. [Finance Ministry Regulation 70/PMK.03/2022, Articles 2–4 and 6](https://pajak.go.id/id/peraturan/We1oJq73rQ-70-pmk-03-2022) sets out which restaurant sales and hotel services fall outside PPN. Article 6 includes qualifying villa accommodation. For restaurant sales, Article 4 looks at the facilities the outlet provides for eating or drinking on site, such as tables, chairs or utensils. It covers qualifying meals eaten there or taken away. A delivery order alone tells you little about the type of business that supplied it.
 
 ## One checkout payment, two sellers
 
@@ -40,7 +40,13 @@ The villa operator matches IDR 4,800,000 to the stay. It tracks the remaining ID
 
 For a hotel with its own restaurant, check how a [room charge moves from the outlet to the guest’s account](/blog/foundations/hotel-revenue-reconciliation-bali). Where a guest signs just after midnight, [check which trading day includes the meal](/blog/foundations/hotel-night-audit-bali). If one operator supplies a package that includes breakfast, take the package terms and sample invoice to the reviewer. The separate collection agreement in this example would no longer explain the meal.
 
-## Give the manager’s invoice a separate review
+## What if the villa pays the restaurant after month-end?
+
+Suppose the IDR 5,400,000 reaches the villa on 30 December and the operator sends the restaurant its share on 2 January. At 31 December, the villa should be able to explain IDR 600,000 owed to the restaurant. The restaurant’s records should show that same amount due from the villa against R-92.
+
+If the restaurant still lists the guest as owing IDR 600,000, ask its supervisor to check the collection reference against the signed checkout record through the agreed secure channel. In January both businesses can then match the transfer to the open balance. Keep the local reporting period for each sale as a separate question from the date the sellers settle with each other.
+
+## Does the villa manager’s fee follow the guest’s tax treatment?
 
 An independent management company invoices the villa operator IDR 750,000 for December booking administration and staff scheduling. Both the work and the property are in Badung. The operator pays the invoice separately under its management agreement. The guest never bought that service.
 
@@ -71,4 +77,4 @@ Copy one row per transaction into the month-end file. Add the seller’s legal n
 
 Use the [restaurant bookkeeping guide](/blog/foundations/restaurant-bookkeeping-bali) to match outlet sales to payments. For [food delivery payouts](/blog/foundations/food-delivery-payouts-bali), match the order to the platform’s statement and check who funded each discount. The [Bali local tax checklist](https://lumara.id/checklist/bali-local-tax) covers registration, collection and reporting in Badung and Denpasar.
 
-To discuss [tax reporting with Lumara](https://lumara.id/services#tax-reporting), describe your properties and outlets, who invoices guests and who collects each payment. Leave guest details and individual receipts out of the first enquiry.
+For a [tax reporting quote](https://lumara.id/services#tax-reporting), [tell Lumara where your properties and outlets are](https://lumara.id/contact), who invoices guests and who collects each payment. Leave guest details and individual receipts out of the first enquiry.

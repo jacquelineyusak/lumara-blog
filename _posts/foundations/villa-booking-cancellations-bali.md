@@ -9,9 +9,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-The manager of a villa in Canggu expects IDR 1,400,000 for a short stay. The guest checked out on time, the platform marks the booking as paid and nothing reaches the bank. A second payout arrives IDR 500,000 short.
+To reconcile a villa cancellation after payout, compare the original and revised statements for the same booking. Deduct any host fee credit from the guest refund to find the amount the platform still needs to recover. Track each later deduction under that booking’s adjustment reference until the balance reaches zero.
 
-The first place to look is the platform’s adjustment history. **Follow a cancellation back to the booking that changed, then track how the platform recovered the money.** A later guest can pay in full even when a deduction leaves the villa with no bank deposit for that stay.
+A Canggu villa manager expects IDR 1,400,000 for a completed stay. The platform marks the booking as paid, but nothing reaches the bank. A second payout arrives IDR 500,000 short. One earlier guest’s change of plans explains both differences.
 
 ## Start with the night the guest cancelled
 
@@ -43,6 +43,14 @@ Here the platform labels the adjustment A17. It collects the amount from the nex
 
 For V52, save the payout detail showing that the whole amount went to A17. Remove the expected deposit from the [cash flow forecast](/blog/foundations/13-week-cash-flow-forecast-bali). That document explains why the [villa payout reconciliation](/blog/foundations/villa-bookkeeping-bali) has no matching bank line. For V58, link the deposit of IDR 2,300,000 and the remaining deduction of IDR 500,000 to the same payout.
 
+### How do you check V58 in Excel?
+
+1. Start with the [Excel payout worksheet](/blog/worksheets/villa-payout-reconciliation.xlsx). Clear the entries in **A11:G12** to remove both sample bookings. Keep the formulas in H and I. Replace the example payout reference, dates and bank credit in A5:E5.
+2. Enter the villa and V58 on row 11. For this example, use IDR 3,000,000 in charges, **0** for the refund and IDR 200,000 for the host fee. That gives IDR 2,800,000 before A17.
+3. Enter **−500,000** under **Other (+/−)** and IDR 2,300,000 under **Statement net**. Check that the calculated net agrees with the statement and the IDR 2,300,000 bank credit.
+
+The guest refund belongs to V41. Entering it on V58 as well as the deduction would charge the villa twice.
+
 ## Can the manager close all three bookings?
 
 Across the three reservations the bank received IDR 7,600,000 plus IDR 2,300,000. The revised net amounts for V41, V52 and V58 also total **IDR 9,900,000**.
@@ -53,10 +61,10 @@ The guest on V41 has already received the refund from the platform. A separate b
 
 Copy one row for every deduction. If the month ends after V52, the [monthly report](/blog/foundations/monthly-accounting-report-bali-villas) should still show IDR 500,000 awaiting recovery.
 
-| Original stay and change | Amount to recover | Later payout and deduction | Balance open | Evidence |
+| Original stay and change | Open before deduction | Later payout and deduction | Balance open | Evidence |
 | --- | ---: | --- | ---: | --- |
 | V41 · A17 | IDR 1,900,000 | V52 · IDR 1,400,000 | IDR 500,000 | Payout detail |
-| | | | | |
+| V41 · A17, balance carried forward | IDR 500,000 | V58 · IDR 500,000 | IDR 0 | Bank receipt and payout detail |
 
 Give the next reviewer the revised booking and each deduction with the [monthly accounting records](https://lumara.id/checklist/monthly-accountant). If the platform gives no link back to the original booking, ask for the adjustment breakdown before assigning it to an owner.
 

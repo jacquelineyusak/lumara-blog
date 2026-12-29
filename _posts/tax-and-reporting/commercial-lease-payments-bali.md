@@ -11,9 +11,9 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-A clothing retailer in Sanur has a quote for six months’ rent of IDR 90 million plus a service charge of IDR 10 million. The director sees a bank transfer of IDR 90 million waiting for approval. Has the bookkeeper missed the service charge?
+Before paying a Bali commercial lease, check whether the landlord quoted gross rent or the amount they expect after withholding. Include related building charges in the review, even if invoiced separately. For an Indonesian corporate tenant withholding [10% final income tax on qualifying rent](https://pajak.go.id/id/peraturan/09lJ2gzlqL-34-tahun-2017), the landlord receives the gross rental amount less that tax.
 
-In this case, **the transfer covers both bills**. The landlord will receive IDR 81 million for rent and IDR 9 million for services. The tenant will pay the remaining IDR 10 million to the tax authority. The lease quotes both amounts before income tax withholding. This example leaves VAT out of the calculation.
+A Sanur clothing retailer receives two bills for the first six months. Rent is IDR 90 million and the service charge is IDR 10 million, both quoted gross. The landlord receives IDR 81 million for rent and IDR 9 million for services. The tenant remits IDR 10 million to the tax authority. This example leaves VAT out of the calculation.
 
 ## Is the quoted rent gross or net of withholding tax?
 
@@ -62,6 +62,19 @@ The bookkeeper adds three entries to the [lease payment schedule](/blog/tax-and-
 | R2 | 1 July, for July to December | Check the next bills against the signed schedule and confirm any change in the service charge. |
 
 The lease calls D1 refundable. Ask your tax adviser to review the deposit terms before paying it, including whether the landlord can apply it to rent. If the parties later agree to use it against the last instalment, save the agreement and ask for a revised calculation before releasing R2.
+
+## How much cash should the director reserve?
+
+Suppose the landlord hands over the keys at signing and the tenant pays the refundable deposit in full that day. The adviser has confirmed the deposit is separate from rent in this example. Here is how the two quotes affect the cash budget.
+
+| Payment to budget for | Gross rent quote | Net rent quote |
+| --- | ---: | ---: |
+| Rent and services transferred to the landlord | IDR 90 million | IDR 99 million |
+| Deposit paid separately | IDR 15 million | IDR 15 million |
+| Tax to remit | IDR 10 million | IDR 11 million |
+| **Total cash needed, excluding VAT** | **IDR 115 million** | **IDR 125 million** |
+
+The net quote would cost the retailer IDR 10 million more. Under the signed gross quote, the director sees IDR 105 million leave the bank for the landlord and keeps IDR 10 million available for the tax payment. Put the landlord transfer and the tax remittance in the [cash forecast](/blog/foundations/13-week-cash-flow-forecast-bali).
 
 ## What proves the first payment is complete?
 

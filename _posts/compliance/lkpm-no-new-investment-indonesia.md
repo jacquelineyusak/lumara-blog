@@ -11,7 +11,7 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-**Yes, if your business activity is subject to periodic LKPM reporting, a quarter without new investment still needs a report.** A Bali laundry can run the same machines all quarter, replace a member of staff and continue serving hotels. Only some of those figures change.
+**Yes, if quarterly LKPM reporting applies to your activity and location.** A quarter with no new investment still calls for a report. Once you have checked that there were no additions or earlier corrections, enter zero for new investment, carry forward the previous cumulative amount and review staffing and operations separately.
 
 An LKPM (*Laporan Kegiatan Penanaman Modal*) is an investment activity report. This guide covers a business already operating at one location. If you are still preparing to open, start with [the records for a project under construction or on hold](/blog/compliance/lkpm-notes).
 
@@ -47,7 +47,13 @@ Compare *Tambahan Realisasi* (additions this period) with the middle column. Che
 
 For several locations, [reconcile the figures for each site](/blog/compliance/lkpm-quarterly-reconciliation-bali) before combining them for management.
 
-## The workforce total stayed the same too
+### How can you check a zero in Excel?
+
+In the [LKPM project worksheet (Excel)](/blog/worksheets/lkpm-project-reconciliation.xlsx), use separate rows for fixed investment and working capital. Enter IDR 11,400,000,000 and IDR 600,000,000 as the prior totals. Type **0** in each **Added this period** cell once you have checked the evidence. A blank cell leaves that row incomplete.
+
+Compare the calculated totals with the corresponding figures in your ledger schedule. If the fixed investment row shows a positive IDR 11.4 billion difference, check whether someone copied the opening total into the additions column. Resolve the cause before changing the figures in OSS.
+
+## What if the headcount is unchanged?
 
 The payroll records show 18 employees at the start of April. One operator left in May and a replacement joined in June. The ending count is still 18. The staffing schedule shows **one addition and one departure**.
 

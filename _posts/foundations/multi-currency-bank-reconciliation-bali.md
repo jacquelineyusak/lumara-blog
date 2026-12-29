@@ -9,9 +9,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-A Bali travel company sends USD 5,000 from its dollar account to its own rupiah account. The bank confirms IDR 16,000 per dollar. The bookkeeper expects IDR 80 million. Only IDR 79,575,000 arrives.
+To reconcile a USD transfer into an IDR account, subtract any fee taken from the dollars sent, multiply the dollars converted by the confirmed exchange rate and deduct any rupiah fee withheld from the credit. Match both bank entries to one transfer reference, even if they fall in different months.
 
-Before calling the IDR 425,000 difference an exchange loss, **check how many dollars the bank actually converted**. In this example a fee came out of the dollars first. The receiving bank then deducted a second fee in rupiah.
+A Bali travel company moves USD 5,000 between its own accounts at IDR 16,000 per dollar. The bookkeeper expects IDR 80 million and sees IDR 79,575,000. Two fees explain the entire IDR 425,000 difference.
 
 ## Get both statements and the conversion details
 
@@ -38,11 +38,20 @@ These rates and fees are fictional. The provider’s confirmation for transfer F
 
 At the confirmed rate, the first fee accounts for IDR 400,000. The second explains the remaining IDR 25,000. Dividing the final deposit by USD 5,000 would give IDR 15,915 per dollar. That figure includes both fees.
 
-Check how your own statement displays charges. If the bank debits a fee on a separate line and converts the full USD 5,000, deducting the fee again from the dollars sent would understate the expected credit.
+### What if the USD 25 fee appears on a separate line?
+
+With the same exchange rate and receiving fee, compare these two ways a provider could collect the USD 25 charge.
+
+| How the provider charges | Total out of the USD account | Dollars converted | Expected IDR credit |
+| --- | ---: | ---: | ---: |
+| Fee taken from the amount sent, as in FX-72 | USD 5,000 | USD 4,975 | IDR 79,575,000 |
+| Fee paid on top of the amount sent | USD 5,025 | USD 5,000 | IDR 79,975,000 |
+
+In the second case, look for two dollar debits. If the receiving bank also lists its fee separately, match the gross rupiah credit and the local fee to their own statement lines.
 
 ## Carry one open transfer across month-end
 
-Use one reference on the [month-end reconciliation](/blog/foundations/pt-pma-month-end-close-checklist). The bookkeeper adds the bank’s separate debit and credit references as they become available. This extract leaves out unrelated transactions.
+Use one reference on the [month-end reconciliation](/blog/foundations/pt-pma-month-end-close-checklist). For FX-72 the fee came out of the USD 5,000 sent. The bookkeeper adds the bank’s separate debit and credit references as they become available. This extract leaves out unrelated transactions.
 
 | Check | Dollar account | Rupiah account |
 | --- | ---: | ---: |

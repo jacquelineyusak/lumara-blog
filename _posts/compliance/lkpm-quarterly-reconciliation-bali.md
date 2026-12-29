@@ -10,9 +10,9 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-Two hotel managers send the same IDR 24 million invoice to head office. Both received equipment. If the bookkeeper puts the full invoice on each hotel’s investment schedule, the company turns one purchase into IDR 48 million.
+To reconcile quarterly LKPM figures for two sites, start with the last approved totals for each activity and location. Match this quarter’s purchases to delivery records, split shared invoices once and compare each new total with the ledger. Check earlier reports before counting payments made this quarter.
 
-For a quarterly LKPM reconciliation, **match each item to the site that received it**. Then check that the amounts assigned to both sites add up to the supplier’s invoice. The delivery notes can catch an error that the company totals miss.
+Two Bali hotels receive equipment on a single IDR 24 million invoice. Enter it in full for each hotel and head office will report IDR 48 million. Split it equally and the company total will look right, even though the figure for each site is wrong.
 
 ## Start with the activities and locations in OSS
 
@@ -53,7 +53,20 @@ The company paid equipment suppliers **IDR 47 million** during the quarter. That
 
 The hotels also earned **IDR 2.8 billion in room revenue**. The managers check that amount against their [hotel sales records](/blog/foundations/hotel-revenue-reconciliation-bali). They give the preparer the operating figures separately, along with staffing changes and any issues at each site. The equipment schedule increases by **IDR 42 million**. In [a quarter without new investment](/blog/compliance/lkpm-no-new-investment-indonesia), check staff arrivals and departures even if the final headcount is unchanged.
 
-## A worksheet for the quarterly handover
+## How do you check both locations in Excel?
+
+[Download the LKPM project reconciliation worksheet (Excel)](/blog/worksheets/lkpm-project-reconciliation.xlsx). Replace the sample rows with a line for each hotel’s equipment. Enter amounts in full rupiah. Keep the invoice breakdown below as supporting evidence.
+
+| Worksheet field | Badung | Gianyar |
+| --- | ---: | ---: |
+| Prior LKPM total | 460,000,000 | 310,000,000 |
+| Added this period | 28,000,000 | 14,000,000 |
+| Ledger to date, at acquisition cost | 488,000,000 | 324,000,000 |
+| Expected difference | 0 | 0 |
+
+Try the equal split for B27. Change the additions to IDR 22 million for Badung and IDR 20 million for Gianyar. If the ledger has the correct split, the worksheet shows **minus IDR 6 million in Badung and plus IDR 6 million in Gianyar**. If the ledger also used the wrong split, both rows can show zero. That is why the hotel managers check delivery notes independently.
+
+## Keep an invoice breakdown for the quarterly handover
 
 Copy one row per purchase and location. For B27, use the same invoice reference on both rows and enter only the value delivered to each hotel. Keep the [monthly records checklist](https://lumara.id/checklist/monthly-accountant) handy if a payment or supplier document is missing.
 
@@ -66,4 +79,4 @@ Before approval, ask someone who did not prepare the worksheet to trace one entr
 
 Save the submitted figures and OSS receipt for each location. Assign someone to check OSS for [approval or a request for corrections](https://jdih-storage.bkpm.go.id/jdih/jdih/2026Permeninveshil007-.pdf#page=62). Record the outcome in your [company compliance register](/blog/compliance/compliance-checklist).
 
-If the totals differ from the ledger, tell Lumara which locations are involved and where the difference first appears. We can discuss which records need review and agree on the scope of [LKPM preparation and submission support](https://lumara.id/services#compliance).
+If the totals differ from the ledger, [tell Lumara which sites and periods are affected](https://lumara.id/contact). Describe where the difference first appears and whether either site has an open correction request. Keep invoices and OSS credentials private. We can discuss which records need review and agree on the scope of [LKPM preparation and submission support](https://lumara.id/services#compliance).

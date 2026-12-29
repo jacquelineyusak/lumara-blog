@@ -1,5 +1,5 @@
 ---
-title: "Two cabinets, one invoice and two tax depreciation rates"
+title: "How to split one invoice across two tax depreciation groups"
 seoTitle: "Fixed Asset Depreciation in Indonesia for a PT PMA"
 excerpt: "Build a fixed asset register from one invoice. Compare book and tax depreciation for wooden and metal cabinets and check next year’s opening values."
 coverImage: "/assets/blog/lumara-editorial.png"
@@ -11,9 +11,9 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-A furniture invoice for IDR 48 million lands in the accounts inbox with the description “office storage”. The delivery note gives the bookkeeper a reason to call the supplier. One cabinet is teak. The other is steel.
+When one invoice covers assets in different Indonesian tax depreciation groups, record each item separately and keep the supplier’s cost breakdown. For freestanding office cabinets, the material can change the tax life. In this example a teak cabinet falls in Group 1 and a steel cabinet in Group 2.
 
-For this Bali company, **the two cabinets have the same useful life in the accounts and different lives for Indonesian tax**. If the bookkeeper records one asset called office storage, the tax preparer loses the detail needed to choose the right depreciation group.
+A Bali company receives one IDR 48 million invoice labelled “office storage”. The bookkeeper sees two materials on the delivery note. She asks the supplier to confirm the price of each cabinet before entering either in the register.
 
 ## Turn the invoice into an asset register
 
@@ -53,10 +53,22 @@ The company uses straight-line tax depreciation. [Articles 2–5 of the regulati
 
 Putting both cabinets in Group 1 would give IDR 6 million of tax depreciation for the first six months. The itemised schedule supports IDR 4.5 million. That one detail about the steel cabinet prevents an excess deduction of IDR 1.5 million.
 
+## How does the depreciation difference affect fiscal profit?
+
+For each cabinet, compare the depreciation already charged in the accounts with the amount the tax preparer calculated. The teak cabinet reduces fiscal profit by IDR 1 million. The steel cabinet moves it in the opposite direction.
+
+| Asset | Book expense less tax depreciation | Adjustment to accounting profit |
+| --- | --- | ---: |
+| F-01, teak | IDR 2,000,000 − IDR 3,000,000 | −IDR 1,000,000 |
+| F-02, steel | IDR 2,000,000 − IDR 1,500,000 | +IDR 500,000 |
+| **Combined** | **IDR 4,000,000 − IDR 4,500,000** | **−IDR 500,000** |
+
+The combined adjustment reduces fiscal profit by IDR 500,000. The [tax authority’s fiscal adjustment guide](https://www.pajak.go.id/media/rekonsiliasi-fiskal-pada-spt-tahunan-pph-v20260311-42ebb5c7#page=15) lists FNE-02 for book depreciation below tax depreciation (teak) and FPO-09 for book depreciation above tax depreciation (steel). Keep both asset rows so the reviewer can check each group separately.
+
 ## Carry the right balances into January
 
 At the [year-end accounting review](/blog/tax-and-reporting/year-end-accounting-services-indonesia), the bookkeeper checks that both assets are still in use. The register should agree to IDR 48 million of original cost and IDR 4 million of accumulated depreciation in the accounts.
 
 The tax preparer can then trace each asset to the [depreciation schedule in Appendix 9 of the corporate return](https://www.pajak.go.id/media/pelaporan-spt-tahunan-pph-badan-jasa-0-6646bdf1#page=92). The [fiscal reconciliation](/blog/tax-and-reporting/fiscal-reconciliation-indonesia) uses the difference between the two depreciation totals. The next year’s register opens with IDR 44 million in the accounts and IDR 43.5 million for tax.
 
-Use the [annual tax return checklist](https://lumara.id/checklist/annual-tax-return) to gather the supporting schedules. To [discuss your asset register with Lumara](https://lumara.id/contact), tell us how many assets you added, whether opening values are available and which invoices need a breakdown. We can agree what to reconcile and what your tax preparer will review.
+Use the [annual tax return checklist](https://lumara.id/checklist/annual-tax-return) to gather the supporting schedules. To [discuss your asset register with Lumara](https://lumara.id/contact), tell us how many assets you added, whether opening values are available and which invoices need a breakdown. A short description is enough. Save invoice copies and bank details for a secure handover.

@@ -9,9 +9,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-The bank shows IDR 66 million across two accounts. The bookkeeper’s report says the same. Yet the company is about to send IDR 24 million in wages from an account that holds only IDR 20 million.
+To reconcile two company bank accounts, compare each ledger balance with its own statement. For every transfer, find the outgoing debit, the incoming credit and the single transfer they represent in the books. A duplicate transfer can leave total cash unchanged while overstating the money available for payroll.
 
-**Reconcile each bank account separately before you approve payroll.** A transfer between company accounts can appear twice in the books without changing total cash.
+A Bali company has IDR 66 million across two accounts. The bookkeeper’s report agrees. Yet the company is about to send IDR 24 million in wages from an account that holds only IDR 20 million.
 
 ## Check each account against its own statement
 
@@ -31,7 +31,7 @@ Use the last agreed closing balances as your starting point. Take the movements 
 
 The two differences are equal and point in opposite directions. That gives the bookkeeper a place to start. It still leaves two possibilities. Someone could have recorded a payment against the wrong account, or a transfer could have been entered twice.
 
-## Follow transfer T61
+## Was the IDR 12 million transfer recorded twice?
 
 The bookkeeper finds one debit of IDR 12 million on the operating statement and one credit on the payroll statement. The date and bank reference agree. The bank processed the transfer once.
 
@@ -46,11 +46,15 @@ In the ledger, the owner entered T61 manually when she moved the money. The book
 
 The bookkeeper matches both statement lines to the surviving transfer and saves the correction history. If the reports still differ, compare the statement dates and check for unrecorded charges or missing lines. [Xero’s bank reconciliation guide](https://www.xero.com/us/glossary/bank-reconciliation/) explains how to compare the records.
 
-If the money leaves on Friday and arrives on Monday, keep the two posting dates. Check the receiving statement after the weekend and ask your accountant how to show the transfer in transit at the cut-off. A missing Friday credit alone gives you no reason to send the money again.
+### What if the receiving statement shows no credit?
+
+Suppose the IDR 12 million leaves the operating account on Friday and reaches the payroll account on Monday. At Friday’s close, the statements would show IDR 46 million in operating and IDR 8 million in payroll. The total at the bank would be IDR 54 million, with IDR 12 million still on its way.
+
+Keep the two posting dates. Check the receiving statement after the weekend and ask your accountant how to show the transfer in transit at the cut-off. A missing Friday credit alone gives you no reason to send the money again.
 
 ## Can the director release payroll?
 
-Correcting the books leaves the bank untouched. The payroll account still needs **IDR 4 million** to cover wages. The director checks the [next supplier payments in the cash forecast](/blog/foundations/13-week-cash-flow-forecast-bali) before approving that top-up. Once it clears, operating holds 42 and payroll holds 24. The combined balance stays at 66.
+In the workshop’s original case, the bank has completed T61. Correcting the duplicate entry leaves the bank balances untouched. The payroll account still needs **IDR 4 million** to cover wages. The director checks the [next supplier payments in the cash forecast](/blog/foundations/13-week-cash-flow-forecast-bali) before approving that top-up. Once it clears, operating holds 42 and payroll holds 24. The combined balance stays at 66.
 
 The payroll reviewer checks the available balance and the [approved payment file](/blog/foundations/monthly-payroll-bpjs-bali) before release. After the wages clear, the company should have IDR 42 million left, assuming no other movements or fees.
 

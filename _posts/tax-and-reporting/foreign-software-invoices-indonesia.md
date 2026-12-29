@@ -11,9 +11,9 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-A Bali hotel buys its booking software through a marketplace. When the hotel switches to an annual plan with the overseas developer, the familiar Indonesian VAT line disappears. The reservations team still uses the same app. What changed for the bookkeeper?
+An Indonesian company buying overseas software needs two tax checks. For VAT (PPN), find out whether the seller, marketplace or payment provider collected it. For PPh 26 withholding, identify the non-resident earning the fee and the rights the subscription grants. A VAT receipt answers only the first question.
 
-**Check who collected Indonesian VAT (PPN) on each purchase. Then check who earned the fee for the PPh 26 withholding review.** A payment provider may have collected VAT even when the developer’s invoice shows only a total. A VAT receipt alone cannot settle the income tax question.
+A Bali hotel buys booking software through a marketplace. After the hotel switches to an annual plan with the overseas developer, the Indonesian VAT line disappears. The reservations team still uses the same app, but finance now has a different payment to investigate.
 
 ## One subscription, two invoices and a refund
 
@@ -41,9 +41,15 @@ For the hotel’s first purchase, keep the receipt and ask the marketplace for a
 
 **For the direct purchase, check the payment provider too.** Under Indonesia’s cross-border digital VAT collection system (SPP-TDLN), a designated intermediary can collect PPN on eligible transactions. This mechanism excludes purchases where a PMSE collector already collected the VAT. [DJP’s explanation of the two collection methods](https://www.pajak.go.id/id/tentang-pajak/spp-tdln)
 
-Ask the bank or payment provider for the collection document tied to the transaction reference. If both parties appear to have collected PPN, keep both records and raise the discrepancy with the collecting institution. [DJP’s SPP-TDLN questions and answers, items 13–15](https://static.pajak.go.id/sites/default/files/2026-09/FAQ%20SPP%20TDLN_2026.pdf)
+Ask the bank or payment provider for the collection document tied to the transaction reference. Compare the seller, date and amount with the developer’s receipt. If both records appear to show collection on the same purchase, ask the collecting institution how to request a review and, where appropriate, a refund. [DJP’s SPP-TDLN questions and answers, items 13–15](https://static.pajak.go.id/sites/default/files/2026-09/FAQ%20SPP%20TDLN_2026.pdf)
 
 If neither party confirms collection, flag the invoice for your Indonesian tax adviser. Ask whether the company needs to account for PPN itself and what evidence it needs for its [monthly VAT records](/blog/tax-and-reporting/ppn-vat-indonesia-business-guide). Leave the tax amount open until the adviser checks the transaction.
+
+### Can the hotel claim VAT collected by the payment provider?
+
+First identify the hotel’s VAT registration status and which activity uses the software. [Qualifying hotel and villa accommodation can fall outside PPN](/blog/tax-and-reporting/pbjt-ppn-bali-villa-restaurant). Ask the preparer whether the hotel can claim any input VAT on the booking system before entering a credit. [Finance Ministry Regulation 70/2022, Article 6](https://pajak.go.id/id/peraturan/We1oJq73rQ-70-pmk-03-2022)
+
+There is also a document check specific to SPP-TDLN. Confirm the collection document shows the VAT and that the email address or phone number on it is registered with DJP for the buyer. If the subscription uses a former manager’s personal email, flag that mismatch before claiming anything. The other [input VAT requirements](/blog/tax-and-reporting/input-vat-invoice-checks-indonesia) still apply. [DJP’s guidance on SPP-TDLN credits, question 15](https://static.pajak.go.id/sites/default/files/2026-09/FAQ%20SPP%20TDLN_2026.pdf#page=9)
 
 ## Does the software payment need a PPh 26 review?
 

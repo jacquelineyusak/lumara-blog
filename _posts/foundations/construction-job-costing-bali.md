@@ -8,15 +8,17 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-A contractor renovating a villa in Bali gets a progress certificate on Thursday. The draw clears part of an advance, the client holds back some retention, and the electrician needs paying before Friday. The bank transfer might only arrive the following week. If the owner opens the project report and asks whether the job is profitable, each of those events answers a different part of the question. The site team needs to know what work has been done. The project manager needs the cost to finish it. The finance team needs to know what can be billed and when the cash is likely to move.
+Construction job costing tracks spending and the expected cost of finishing each contract. For each Bali project, add costs already incurred, open commitments for future work and the remaining work still to order. Subtract that forecast from the approved contract price to estimate the job margin before company overheads and tax.
 
-Construction job costing brings those answers together by project. A contractor can use the same process on a villa renovation, a restaurant fit-out or several jobs running at once. This guide follows a contractor hired to deliver work for a client. The client’s own records have a separate purpose and support decisions such as which improvement costs belong with a property and how those costs were funded. [Lumara’s guide to property investment records in Bali](/blog/tax-and-reporting/property-investment-records-bali)
+A villa renovation can show a healthy margin and still leave the contractor short of cash on Friday. The electrician needs paying now, while the client has certified only part of the work and kept some money back. The worked example below separates the job forecast, progress claim and bank receipts.
+
+This guide follows the contractor. If you hired a contractor, use [Lumara’s guide to property investment records in Bali](/blog/tax-and-reporting/property-investment-records-bali) to track which improvements you approved and how you funded them.
 
 ## Open a job record before ordering anything
 
 Give each signed job a project code and record the client entity, site, contract currency, starting price and billable milestones. Save the signed scope and schedule of values with the budget. The schedule of values allocates the contract sum across packages or milestones so there is a basis for measuring and billing work. Record the person authorised to approve changes and the evidence the contract requires for a claim. If the job came through an architect or a property manager, confirm who signs certificates and which legal entity receives the invoice.
 
-Indonesia’s Construction Services Law requires the contract to set out the method of payment, including the client’s payment obligations and payment security. Use the signed payment clause to put measurement dates, sign-offs, invoice due dates and retention release events on the project calendar. A draw may need a signed valuation before the contractor can submit an invoice. Record how many days the contract allows for each step and give someone responsibility for following up when a step runs late. [Indonesia’s Construction Services Law, Article 47(1)(f)](https://berkas.dpr.go.id/puspanlakuu/kompilasi/kompilasi-public-400.pdf#page=40)
+Indonesia’s Construction Services Law requires the contract to set out the method of payment, including the client’s payment obligations and payment security. Use the signed payment clause to put measurement dates, sign-offs, invoice due dates and retention release events on the project calendar. A draw may need a signed valuation before the contractor can submit an invoice. Record how many days the contract allows for each step and give someone responsibility for following up when a step runs late. [Indonesia’s Construction Services Law, Article 47(1)(f)](https://jdih.pu.go.id/internal/assets/assets/produk/UU/2017/01/UU02-2017.pdf#page=27)
 
 Add a short set of cost codes that the site and accounts teams will recognise. For a villa renovation, these might cover demolition, structure, plumbing and electrical, finishes, site labour and shared site costs. Give each line a budget and, where possible, a quantity and unit price. Add the codes to orders, timesheets, delivery records, subcontractor claims and reimbursements. Agree how to split a truckload delivered to two jobs or a supervisor’s time across several sites. Record the allocation basis so both project managers can check their figures.
 
@@ -46,7 +48,7 @@ Maintain a cumulative schedule showing gross certified work, any advance recover
 
 For financial reporting, agree how your company recognises revenue under its applicable accounting framework. Under Indonesia’s PSAK 115 model, revenue is recognised when or as the entity satisfies a performance obligation. Work that improves an asset the client controls while it is being improved can qualify for recognition over time. Where the criteria apply, the accountant uses a reliable measure of progress that reflects delivery and updates it at each reporting date. Keep the signed scope, changes, valuation evidence and supporting job costs together so the accountant can review timing and whether any balances represent receivables, contract assets or contract liabilities. [Indonesian Institute of Accountants guidance on PSAK 115](https://web.iaiglobal.or.id/assets/materi/Sertifikasi/CA/modul/pk_19/files/basic-html/page341.html) · [IFRS 15, paragraphs 31–45 and 105–108](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs15.html)
 
-### A villa renovation in rupiah
+## How much margin is left on a Bali villa renovation?
 
 Assume a private renovation originally sold for IDR 1,200 million with a planned cost of IDR 900 million. An approved scope change adds IDR 60 million of selling price and IDR 40 million of expected cost. The revised contract value is IDR 1,260 million. The site team has recorded IDR 470 million in costs to date, including IDR 35 million of accepted subcontract work awaiting an invoice. It has IDR 210 million of outstanding commitments for future deliveries and work. It also forecasts IDR 260 million for the remaining work it has yet to order.
 
@@ -61,9 +63,26 @@ Assume a private renovation originally sold for IDR 1,200 million with a planned
 
 The forecast final cost is IDR 940 million, giving a forecast job margin of IDR 320 million, or about 25.4% of the revised contract value. The project manager can compare that with the original IDR 300 million margin and see how much the approved variation contributes. The forecast still depends on the updated estimates. If the remaining work rises by IDR 30 million without a matching contract adjustment, the forecast job margin falls to IDR 290 million. The owner can use that sensitivity to decide which quotes or quantities to verify first.
 
-Suppose the client has paid an IDR 126 million advance and the first progress certificate approves IDR 504 million of work. Under this contract, the first claim applies IDR 50.4 million of the advance and holds IDR 25.2 million as retention. The balance payable for the draw is IDR 428.4 million. The customer pays IDR 350 million before month-end, leaving IDR 78.4 million outstanding on the draw. [Match the part-payment to the invoice](/blog/foundations/accounts-receivable-ageing-bali) before checking how much is overdue. The advance schedule shows IDR 75.6 million still to be applied under later claims. Keep the IDR 25.2 million retention item on its own schedule with the contract’s release trigger.
+### How much can the contractor collect now?
+
+The client paid an advance of IDR 126 million before the first claim. The contract lets the client recover part of it on each draw and retain a further amount until an agreed milestone. The following claim leaves out tax adjustments.
+
+| First claim | IDR million | Record to check |
+| --- | ---: | --- |
+| Work certified | 504 | Signed progress certificate |
+| Less advance applied | 50.4 | Advance schedule, leaving 75.6 for later claims |
+| Less retention | 25.2 | Release terms and handover milestone |
+| **Payable on this draw** | **428.4** | Claim sent to the client |
+| Less receipt by month-end | 350 | Client bank reference |
+| **Still outstanding on this draw** | **78.4** | Unpaid invoice balance |
+
+[Match the part-payment to the invoice](/blog/foundations/accounts-receivable-ageing-bali) before checking how much is overdue. Keep the IDR 25.2 million retention on its own schedule with the release trigger. Chasing it with the IDR 78.4 million could turn a valid collection request into a dispute.
+
+### Why do revenue, certified work and cash differ?
 
 For a financial reporting illustration, assume the revised IDR 1,260 million is the transaction price for one performance obligation satisfied over time. Assume the accountant has verified that comparing the IDR 470 million of costs incurred with the IDR 940 million estimate faithfully measures progress and that both figures contain the appropriate costs. That implies 50% progress and IDR 630 million of cumulative revenue under the example’s assumptions. The IDR 504 million certificate follows the claim terms and sets the gross value approved for that draw. The accountant needs the advance and billing details, the rights in the contract and the delivery evidence to determine the balance sheet presentation. [IFRS 15, paragraphs 39–45, 105–108 and B18–B19](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs15.html)
+
+### What if the client pays four weeks late?
 
 The bank has received IDR 476 million for the job, including the advance and the part-paid draw. If the contractor has paid IDR 380 million of job costs so far, job receipts exceed payments by IDR 96 million at this snapshot, before overheads and tax. The IDR 470 million of costs recorded includes IDR 55 million of supplier invoices still payable and the IDR 35 million accrual. Add those due items once to the forward cash forecast and plot their payment dates. Over the next four weeks, assuming IDR 120 million is the total paid and the only collection is the IDR 78.4 million, the net outflow is IDR 41.6 million. That leaves IDR 54.4 million of the original IDR 96 million if it was all still available. If collection moves beyond the window, the job needs at least IDR 24 million of additional funding before overheads and tax. The exact funding need depends on which week the bills fall due and what else the business must pay.
 
@@ -82,3 +101,5 @@ Give each active job a one-page review. Show original and revised contract value
 Revisit cash more frequently than the full close. Plot actual due dates for wages, supplier orders, subcontractor claims and deposits for the next few weeks. Compare them with the dates clients are likely to pay based on the state of each claim. Test at least one slippage scenario. If a draw could move past payroll day, agree who will follow up with the client and which expenses can move under the existing supplier terms. Look at all jobs together when deciding how much cash the business needs available. Several healthy jobs can require funding at the same time.
 
 If you are setting up these records mid-project, start with one signed job, its approved changes and its most recent progress claim. Collect the open orders, invoices and payment records. Use those files to rebuild the cost forecast and find the next decision that needs better evidence. Once the team agrees what belongs in each record, repeat the same close on the next project. [Lumara’s guide to setting a monthly bookkeeping rhythm](/blog/foundations/monthly-rhythm)
+
+To [discuss job costing with Lumara](https://lumara.id/contact), tell us how many projects are active, how you approve claims and which amount you cannot reconcile. A description of the gap is enough for an initial enquiry. Keep client contracts and bank records private.

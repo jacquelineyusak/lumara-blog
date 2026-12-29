@@ -1,7 +1,7 @@
 ---
 title: "What should a corporate tax return quote in Bali include?"
 seoTitle: "Comparing Corporate Tax Return Quotes in Bali"
-excerpt: "Compare two annual tax return quotes for the same Bali PT PMA. Use the worksheet to price unfinished bookkeeping and agree who prepares, signs and files."
+excerpt: "Compare two annual return quotes for a Bali PT PMA in Excel. See why the cheaper offer costs IDR 300,000 more after a separate December close."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2027-01-23"
 author:
@@ -9,9 +9,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-A Bali design studio has two quotes for its annual corporate tax return. The lower one assumes the books are closed. The other includes tracing two December payments to a printer. The finance assistant has found just one invoice.
+A corporate tax return quote for a Bali PT PMA should say who closes the books, prepares the financial statements, reconciles taxable profit, checks tax credits and drafts the return. Confirm who approves payment, signs, files and saves the receipt. Ask for a separate price for any unfinished bookkeeping.
 
-Before comparing fees, ask **what the accountant expects to receive on day one**. Then follow the work through to the copy of the filed return and the receipt your company will keep. A quote should identify who does each job, what they hand over and what costs extra.
+A design studio in Bali gets two quotes. The lower fee assumes the books are closed. The other includes matching two December payments to a printer, but the studio has found only one invoice. The choice turns on what it will cost to finish December.
 
 ## Give both accountants the same starting point
 
@@ -59,6 +59,16 @@ The current bookkeeper quotes IDR 1,600,000 to resolve the payments, finish Dece
 
 B costs IDR 300,000 less for this studio. If your monthly agreement covers both unmatched payments, the close and the statements, the extra fee under A could be zero. Check that agreement before paying twice. Compare fees on the same basis, including any applicable taxes on the services. Keep the company’s own income tax payment separate.
 
+## How do you compare annual fees in Excel?
+
+Use the [accounting quote comparison workbook (Excel)](/blog/worksheets/accounting-quote-comparison.xlsx) for the one-off costs. The file opens with a café’s monthly quotes. For the studio, replace those sample figures in both rows.
+
+1. Set **Months** to 1 and enter zero in columns B to E for each provider. Leave the **Total / month** formula in place. This isolates the annual work.
+2. Enter IDR 1,600,000 under **Cleanup once** for A and zero for B. Enter the annual return fees under **Other one-off**.
+3. Check that **Period total** shows IDR 6,100,000 for A and IDR 5,800,000 for B. Change A’s cleanup fee to IDR 1,300,000 to see the point where the totals match.
+
+For a real quote, leave any unconfirmed price blank until you know who will do the work and what they will charge.
+
 Before accepting either quote, ask what happens if a supplier misses the agreed date for providing evidence. Will the review date move, or will you pay to reopen the file? Agree who can approve that extra fee and ask for a written estimate first.
 
 ## Copy this worksheet into your request for a quote
@@ -82,7 +92,7 @@ Start with your company type, tax year, number of accounts and last reconciled m
 
 Indonesia’s Directorate General of Taxes (DJP) distinguishes [drafting and signing roles in Coretax](https://pajak.go.id/id/coretaxpedia/dua-jenis-role), its tax administration system. Confirm who has the authority and access to sign for your company before agreeing a handover date.
 
-DJP sends the [electronic filing receipt](https://www.pajak.go.id/id/coretaxpedia/bukti-penerimaan-elektronik-bpe-spt-tahunan), or *Bukti Penerimaan Elektronik* (BPE), by email. Name the person who checks that inbox. Save the email with the submitted return, its attachments and any payment confirmation in the company’s year-end folder.
+DJP sends the [electronic filing receipt](https://www.pajak.go.id/id/coretaxpedia/bukti-penerimaan-elektronik-bpe-spt-tahunan), or *Bukti Penerimaan Elektronik* (BPE), by email. Name the person who checks that inbox. Save the email with the submitted return, its attachments and any payment confirmation in the company’s year-end folder. If you receive only proof of payment, ask the signer to [retrieve the filing receipt from the filed returns list](/blog/tax-and-reporting/coretax-access-handover-indonesia) before closing the job.
 
 ## Ask about the part you still need
 

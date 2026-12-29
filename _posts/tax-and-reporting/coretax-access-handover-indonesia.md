@@ -11,15 +11,15 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-Your outgoing accountant sends a payment receipt when you ask for the filed return. Your finance officer says she can take over because she already prepares withholding certificates in Coretax, Indonesia’s tax administration system.
+When [changing accountants](/blog/foundations/switching-accountants) in Indonesia, first verify the last return filed in Coretax. Check the outgoing adviser’s appointment and remove permissions that are no longer needed. Then have the incoming team test the role for each document it will prepare or sign, using individual accounts.
 
-Before [switching accountants](/blog/foundations/switching-accountants), **verify the last filing and test the next task**. The payment receipt leaves the filing status open. Coretax lists separate drafting permissions for withholding certificates and the monthly return.
+A Bali studio’s finance officer already prepares withholding certificates in Coretax, Indonesia’s tax administration system. She expects to prepare the next monthly return as well. A check before the switch reveals that she has only one of the two drafting permissions she needs.
 
 ## Find the filing receipt before the outgoing accountant leaves
 
 In this fictional example, a Bali design studio operates through a PT PMA, an Indonesian company with foreign investment. The outgoing adviser filed the [2026 corporate income tax return](/blog/tax-and-reporting/corporate-income-tax-return-indonesia) in April. The engagement ends on 30 April. The new accountant will reconcile the invoices for April’s monthly withholding return.
 
-On 28 April the director checks the folder for the *Bukti Penerimaan Elektronik* (BPE), the electronic filing receipt. Indonesia’s Directorate General of Taxes (DJP) sends the annual return BPE by email.
+On 28 April the outgoing accountant sends proof of payment. To confirm the filing, the director also needs the *Bukti Penerimaan Elektronik* (BPE), the electronic filing receipt. Indonesia’s Directorate General of Taxes (DJP) sends the annual return BPE by email.
 
 The director checks *Surat Pemberitahuan (SPT) → Surat Pemberitahuan (SPT) → SPT Dilaporkan* in the company’s Coretax account. The 2026 return appears in the filed list. She clicks the email icon beside that return and receives a fresh copy of the BPE. [DJP instructions for retrieving an annual return receipt](https://pajak.go.id/id/coretaxpedia/bukti-penerimaan-elektronik-bpe-spt-tahunan)
 
@@ -60,10 +60,21 @@ The director uses *Tetapkan Role* to assign the missing drafting permission. The
 
 The director [checks her own signing credential](https://pajak.go.id/id/coretaxpedia/bagaimana-mengetahui-status-kode-otorisasi) privately. With a DJP authorisation code, look for *Valid* under *Profil Saya → Nomor Identifikasi Eksternal → Digital Certificate*.
 
-After the cut-off, the director checks the role list again and updates the [company’s compliance register](/blog/compliance/compliance-checklist).
+## How do you know the handover is complete?
+
+The director can sign off the access change even while some accounting work remains open. Record the outcome of each check in the [company’s compliance register](/blog/compliance/compliance-checklist). Keep the evidence in a restricted company folder.
+
+| Check | Evidence to retain | If the check fails |
+| --- | --- | --- |
+| Last annual return | Filed version and matching BPE email | Ask the outgoing adviser to reconcile the filing status |
+| End of outgoing authority | Expiry date or proof that DJP received the revocation, plus a dated review of roles | Ask the PIC to resolve any remaining permission |
+| Next monthly return | Finance officer’s confirmation of both drafting roles and the director’s credential check | Record the missing role and retest before the team needs it |
+| Open invoice S-42 | Reconciliation note showing how the invoice was handled | Keep the invoice on the incoming accountant’s task list |
+
+In the [Excel compliance register](/blog/worksheets/company-compliance-register.xlsx), the director gives S-42 its own row. She names the incoming accountant as owner and records the agreed follow-up date under **Review**. She leaves **Due** blank because 5 May is an internal target. The handover note keeps the open item visible.
 
 > 3 May · Outgoing adviser’s access ended. Finance officer confirmed both drafting roles. Director checked signing code. April return awaiting review of invoice S-42. New accountant to report back by 5 May.
 
 At the [next mid-year review](/blog/compliance/pt-pma-mid-year-review-bali), check that the team resolved S-42 and that everyone on the access list still needs their role.
 
-Use the [monthly handover checklist](https://lumara.id/checklist/monthly-accountant) to gather [the records your preparer needs](/blog/tax-and-reporting/tax-ready). To discuss a switch, [tell Lumara the last period filed and who will sign the next return](https://lumara.id/contact). We can agree which reconciliations and tax work to include in the quote. Keep personal identifiers and tax documents out of the enquiry form.
+Use the [monthly handover checklist](https://lumara.id/checklist/monthly-accountant) to gather [the records your preparer needs](/blog/tax-and-reporting/tax-ready). To discuss a switch, [tell Lumara the last period filed and who will sign the next return](https://lumara.id/contact). We can agree which reconciliations and tax work to include in the quote. Keep names, tax IDs, credentials and screenshots out of the enquiry form.

@@ -1,7 +1,7 @@
 ---
 title: "How to budget for a year of bookkeeping and tax filings in Bali"
 seoTitle: "Annual Bookkeeping and Tax Filing Budget for Bali"
-excerpt: "A shop averages 100 transactions a month. Four busy months and an extra account change what it needs to quote. Build a 12-month budget around the actual work."
+excerpt: "Build a 12-month accounting budget for a Bali shop. Allow for a third bank account, four peak months, separately quoted filings and year-end costs."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2027-11-13"
 author:
@@ -9,9 +9,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-A Bali shop expects 1,200 transactions next year. The owner divides by 12 and asks for a bookkeeping quote covering 100 transactions a month. Then the shop manager shows her the August sales plan.
+To budget for bookkeeping and tax filings in Bali, group months by transaction volume and number of accounts. Price each group for the same agreed services. Multiply each monthly fee by the number of months it applies, then add annual filings and one-off work once.
 
-**Get a price for a busy month before approving the annual budget.** In this example, four months run well above the average. The shop also plans to open another bank account in July.
+A shop expects 1,200 transactions next year. The average of 100 a month hides four months at 140 transactions each. A new bank account will also need reconciling from July, even after the busy season ends.
 
 ## Give each provider the same year to price
 
@@ -47,6 +47,12 @@ That leaves an average of IDR 3 million per month for bookkeeping and agreed mon
 
 Ask for a combined monthly fee for each row in the forecast. Multiply the first by six, the second by four and the last by two. Compare the sum with IDR 36 million. If the provider quotes a base fee plus extra charges, ask them to price the same three rows using that method.
 
+### What monthly fee fits the budget for all four peak months?
+
+Suppose the owner allows IDR 2.6 million a month for January to June and IDR 2.8 million a month for November and December. These are illustrative budget allocations. They use IDR 15.6 million and IDR 5.6 million respectively. Of the IDR 36 million available, **IDR 14.8 million remains for four peak months**, an average of IDR 3.7 million each.
+
+Use a separate copy of the [Excel quote comparison](/blog/worksheets/accounting-quote-comparison.xlsx) for each period with a constant monthly fee. Set the month counts to six, four and two. Replace the sample fees with quoted amounts. Enter one-off costs in only the period when they apply, then add the three period totals for each provider. Check which costs are already in the totals before adding any annual work.
+
 ## Which filings belong in the budget?
 
 Put the [monthly tax reporting list](/blog/tax-and-reporting/monthly-tax-reporting-indonesia) beside the quote. Mark each applicable return as included, separately priced or handled internally. Ask who prepares the records, files the return and saves the receipt. Keep the tax payments themselves in a separate cash budget.
@@ -55,6 +61,6 @@ For the annual work, ask which tax year the [corporate return quote](/blog/tax-a
 
 Finally, test the allowances against written prices. If one-off work comes in IDR 1 million above the allowance, only IDR 35 million remains for recurring work unless the owner changes another part of the plan.
 
-## Send a normal month and a busy month
+## What should you send for an annual quote?
 
 Use the [monthly records checklist](https://lumara.id/checklist/monthly-accountant) to count the accounts, sales channels and payment reports for both months. For a comparable quote, [tell Lumara your quiet and peak transaction counts](https://lumara.id/contact), when the extra account opens and which returns you want covered. Share summaries at this stage and agree how to send the underlying records later.

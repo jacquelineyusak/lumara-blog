@@ -1,5 +1,5 @@
 ---
-title: "What to check when book and fiscal profit match"
+title: "Why book and fiscal profit can match after tax adjustments"
 seoTitle: "Fiscal Reconciliation in Indonesia for a PT PMA"
 excerpt: "A Bali company’s fiscal reconciliation shows no net change. Trace two IDR 1 million adjustments to the ledger and check which one carries into next year."
 coverImage: "/assets/blog/lumara-editorial.png"
@@ -11,9 +11,9 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-The director of a Bali consultancy sees IDR 360 million twice in the draft tax calculation. The accounts show that much profit before tax. The preparer arrives at the same figure after tax adjustments. The director remembers a fine the company paid and asks where it went.
+A fiscal reconciliation (*rekonsiliasi fiskal*) explains the difference between accounting profit and profit under Indonesia’s income tax rules. Even if both profits match, check each adjustment. A non-deductible tax fine can increase fiscal profit by exactly the amount that extra tax depreciation reduces it.
 
-A fiscal reconciliation (*rekonsiliasi fiskal*) shows how the profit in your accounts changes when you apply Indonesia’s income tax rules. **Two adjustments can cancel out.** In this case, a tax fine adds IDR 1 million to profit and the extra depreciation allowed for one computer takes IDR 1 million off.
+A Bali consultancy’s director sees IDR 360 million twice in the draft calculation. She remembers paying a fine during the year. To check whether the preparer included it, she follows the two entries that cancel each other out.
 
 ## Reconcile the ledger to the draft return
 
@@ -26,7 +26,7 @@ The bookkeeper confirms that the approved profit and loss statement already incl
 | Profit before income tax | | 360,000,000 |
 | Add back the administrative tax fine | +1,000,000 | 361,000,000 |
 | Deduct the extra tax depreciation | −1,000,000 | 360,000,000 |
-| **Fiscal profit** | **0** | **360,000,000** |
+| **Net adjustment and fiscal profit** | **0** | **360,000,000** |
 
 If someone had skipped both adjustments, the bottom figure would look exactly the same. The director asks for the ledger entries behind each line.
 
@@ -53,7 +53,20 @@ The company expects to use the computer for five years and assumes no residual v
 
 The **negative adjustment** is the IDR 1 million difference. If the draft deducts the full IDR 5 million after adding back the fine, it will show IDR 356 million of fiscal profit. The company would be counting IDR 4 million of depreciation twice.
 
-The director asks the bookkeeper to carry the two remaining values into the 2027 schedules. If the company keeps the computer and both schedules continue unchanged, the tax schedule will reach zero at the end of 2029. In 2030 the accounts will still record IDR 4 million of depreciation. The preparer will then add back IDR 4 million, reversing the four earlier reductions.
+## Which adjustment reverses in a later year?
+
+The computer’s depreciation creates a **temporary difference** because the two schedules deduct the same cost over different periods. The fine creates a **permanent difference**. Keep its evidence with the year of the fine and carry the computer’s remaining values into the next year.
+
+If the company keeps PC-04 and both schedules continue unchanged, the bookkeeper can check the full cost over five years.
+
+| PC-04, amounts in IDR | Book expense | Tax deduction | Change to fiscal profit |
+| --- | ---: | ---: | ---: |
+| 2026 | 4,000,000 | 5,000,000 | −1,000,000 |
+| 2027 to 2029 combined | 12,000,000 | 15,000,000 | −3,000,000 |
+| 2030 | 4,000,000 | 0 | +4,000,000 |
+| **Five-year total** | **20,000,000** | **20,000,000** | **0** |
+
+At the end of 2029 the tax value reaches zero. In 2030 the preparer adds back the last IDR 4 million of book depreciation. If a draft schedule also reverses the fine, ask which entry supports that second reversal.
 
 ## What to check in Coretax before signing
 

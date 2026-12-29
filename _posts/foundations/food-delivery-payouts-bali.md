@@ -9,9 +9,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-A customer orders lunch worth IDR 180,000 and pays IDR 140,000 for the food. Your café agreed to fund part of the discount. Which figure should the cashier give the bookkeeper?
+To check a café’s food delivery payout, subtract the restaurant-funded discount from the menu total. Check that subtotal against the amount customers paid for food plus the app’s contribution. Deduct the fees and other charges on the payout statement, then match the result to the bank.
 
-Keep both figures and the promotion breakdown. To check a food delivery payout, **subtract the café’s share of the discount from the menu total**. You can reach the same amount by adding the app’s contribution to what the customer paid for the food. Choose one calculation and use the other to check it.
+For a lunch worth IDR 180,000, a customer pays IDR 140,000. If the app funds IDR 16,000 of the discount, the café expects **IDR 156,000 before fees**. The cashier needs the promotion breakdown as well as the receipt to explain that amount.
 
 ## Who paid for the discount?
 
@@ -44,6 +44,12 @@ The payout statement already includes the app’s contribution in that subtotal.
 
 Invoice A6 covers a separate listing campaign. The manager finds its reference on the payout statement and marks it paid through D18. The person preparing supplier payments can now take A6 off the next bank run.
 
+## What if the deposit is IDR 15,000 higher?
+
+Suppose the bank credits IDR 399,000 and invoice A6 arrives separately. Check the deductions on D18 before marking the invoice paid. If D18 lists only the IDR 92,000 service fees, the deposit agrees. Keep A6 on the list of unpaid bills until the café pays it or a later payout shows the deduction.
+
+If the statement says A6 was deducted but the bank still received IDR 399,000, give the provider both references and ask what else was included in the transfer.
+
 ## A payout check you can repeat
 
 Give the shift lead the first two rows and the bookkeeper the rest. Copy a fresh column for each payout reference.
@@ -59,4 +65,4 @@ Give the shift lead the first two rows and the bookkeeper the rest. Copy a fresh
 
 Keep D18 separate from [QRIS deposits for customers who paid at the counter](/blog/foundations/qris-settlement-reconciliation-bali). The kitchen made each order once, even if the same sale appears in the till and the app. Use the order count once when you [check ingredients against the dishes sold](/blog/foundations/restaurant-food-cost-bali).
 
-Include the worksheet and campaign terms in your [monthly handover](https://lumara.id/checklist/monthly-accountant). If several apps pay into the same account, [tell Lumara which apps you use and how many outlets share the account](https://lumara.id/contact) so you can discuss the reconciliation work.
+Include the worksheet and campaign terms in your [monthly handover](https://lumara.id/checklist/monthly-accountant). If several apps pay into the same account, [tell Lumara which apps you use and how many outlets share the account](https://lumara.id/contact). Describe one deduction you cannot match and leave customer details out of your enquiry.

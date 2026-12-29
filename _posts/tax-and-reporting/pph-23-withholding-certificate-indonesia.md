@@ -1,7 +1,7 @@
 ---
 title: "How to match a PPh 23 certificate to a customer payment"
 seoTitle: "Check a PPh 23 Withholding Certificate in Indonesia"
-excerpt: "A customer pays IDR 3 million less than the invoice. Find the PPh 23 withholding certificate in Coretax and check how much your company still needs to collect."
+excerpt: "Match an Indonesian PPh 23 certificate to the bank transfer. See how a Bali consultancy separates IDR 1 million of withholding from IDR 2 million still unpaid."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2027-03-20"
 author:
@@ -11,7 +11,7 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-Your company invoices a customer for IDR 50 million and receives IDR 47 million. Before chasing the whole difference, match the customer’s PPh 23 withholding certificate (*bukti potong*) to the invoice and bank transfer. In this example, the certificate accounts for IDR 1 million. **The customer still owes IDR 2 million.**
+To check a short payment, match the invoice, bank transfer and PPh 23 withholding certificate (*bukti potong*). If the invoice is IDR 50 million, the transfer is IDR 47 million and the certificate confirms IDR 1 million of tax, **IDR 2 million remains unpaid** unless the parties agreed another adjustment.
 
 PPh 23 is Indonesia’s Article 23 income tax withholding. When a customer withholds it from your fee, the customer must provide the certificate. For income subject to non-final tax, the amount withheld may count towards your company’s annual income tax. Your preparer needs to check the evidence and the tax year. [Ministry of Finance Regulation 12/PMK.03/2017, Articles 2–3](https://www.pajak.go.id/id/peraturan/Ql6GczE53k)
 
@@ -45,9 +45,21 @@ The customer confirms the underpayment and provides the certificate. The bookkee
 
 If a detail is wrong, ask the customer to check the record it issued. Keep the question open for your preparer. If a corrected slip arrives, mark the earlier copy as superseded so only the current amount goes into the total.
 
+## What if one bank transfer covers two invoices?
+
+Suppose the customer instead transfers IDR 54 million. Its payment advice allocates IDR 47 million to C-42 and IDR 7 million to a different invoice. Use only C-42’s share of the cash in the calculation.
+
+| Record | Amount allocated to C-42 | Check before closing |
+| --- | ---: | --- |
+| Combined transfer of IDR 54 million | IDR 47 million | The other IDR 7 million appears against the second invoice |
+| PPh 23 certificate for C-42 | IDR 1 million | The customer, fee and withholding match C-42 |
+| Unpaid portion of C-42 | IDR 2 million | Customer confirms when it will pay |
+
+If the customer supplies only a bank reference, request the invoice breakdown first. The same reference can appear beside both invoices, but the cash allocated across them must add up to the single bank credit.
+
 ## Keep a register of certificates received
 
-Use one entry per certificate and list the invoices it covers. When the second payment arrives, the finance lead adds the new bank reference to the same entry. The references below are illustrative.
+Back in the original example, the customer sends two transfers for C-42 alone. Use one entry per certificate and list the invoices it covers. When the second payment arrives, the finance lead adds the new bank reference to the same entry. The references below are illustrative.
 
 | Register field | Entry for C-42 |
 | --- | --- |

@@ -9,11 +9,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-The sales manager wants to accept an IDR 18 million order on credit. Customers owed the company IDR 24 million at the end of March. The June report shows exactly the same total. Is there room for the new order?
+For a PT PMA mid-year review, compare the June accounts with the decisions directors made in March. Match unpaid invoices by reference, check subsequent receipts and list the decisions that need approval. Give each item an owner, a review date and a record that will show when it is resolved.
 
-**Look for the invoices that appear on both lists.** In this case the buyer still owes IDR 12 million from February. The director needs to agree how much of the next order the buyer should pay for in advance.
-
-A mid-year review gives the directors of a PT PMA, an Indonesian company with foreign investment, a chance to revisit decisions they made earlier in the year. Bring the promises in the March meeting notes as well as the June figures.
+Consider the director of a PT PMA, an Indonesian company with foreign investment. The sales manager wants to accept an IDR 18 million order on credit. Customers owed the company IDR 24 million at the end of March and still owe that amount at the end of June. How much credit can the director offer this buyer?
 
 ## What changed between March and June?
 
@@ -40,7 +38,13 @@ With A17 still open, the company can offer **IDR 8 million on credit**. To keep 
 
 Before quoting those terms, the sales manager checks for payments since 30 June. Suppose the hotel has since paid IDR 6 million against A17. The balance falls to IDR 6 million, leaving room for IDR 14 million on credit. The minimum advance on the new order falls to IDR 4 million.
 
-[Agree which invoice each transfer settles](/blog/foundations/accounts-receivable-ageing-bali) before approving the next order. A payment against A17 reduces the old debt. Counting that same money again as an advance would give the workshop a misleading picture of what it has collected.
+| Credit decision | A17 still unpaid | IDR 6m paid against A17 |
+| --- | ---: | ---: |
+| Existing balance | IDR 12m | IDR 6m |
+| Room under the IDR 20m limit | IDR 8m | IDR 14m |
+| Minimum advance on the IDR 18m order | IDR 10m | IDR 4m |
+
+If the payment is still unallocated, keep the original terms pending confirmation. [Agree which invoice each transfer settles](/blog/foundations/accounts-receivable-ageing-bali) before approving the next order. A payment against A17 reduces the old debt. Counting that same money again as an advance would give the workshop a misleading picture of what it has collected.
 
 ## Send the director a short exceptions report
 
@@ -53,6 +57,8 @@ Include an item when a previous commitment has slipped, the business has changed
 | July timber purchase | Check what the workshop can pay if A17 remains outstanding | Finance lead to update the [cash flow forecast](/blog/foundations/13-week-cash-flow-forecast-bali) by 5 July |
 
 Look beyond the invoice list too. If someone left the finance team, [check who still has Coretax access](/blog/tax-and-reporting/coretax-access-handover-indonesia). If a second workshop opened, ask the person maintaining the [company’s compliance register](/blog/compliance/compliance-checklist) to confirm which records and reporting arrangements need review.
+
+For actions that carry over, use the [Excel compliance register](/blog/worksheets/company-compliance-register.xlsx). Enter a director’s follow-up date under **Review** and keep the **Due** column for verified deadlines.
 
 At the next meeting, ask for the bank reference that cleared A17. The hotel’s email confirms it received the paperwork. The money may still be outstanding.
 

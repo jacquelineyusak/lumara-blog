@@ -9,9 +9,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-A customer arrives for class on 11 August. Her receipt says the pack expired on 31 July. The studio approved a two-week freeze and later refunded two visits. Can reception let her use a credit today?
+To reconcile a class pack, check the approved expiry date and count visits under the original pack reference. Separate classes attended, credits held for future bookings, credits returned after cancellation and visits withdrawn for a refund. A freeze can change the last usable date without changing the number of credits.
 
-For this customer, **two visits were still available before the class**. To check a class pack, start with the terms saved at purchase. Apply any approved change to the expiry date, then trace attendance, cancelled bookings and refunded visits against the same pack reference.
+A customer arrives on 11 August with a receipt that says her pass expired on 31 July. The studio approved a two-week freeze and refunded two visits. Reception can admit her because **two credits are still available** under the amended terms.
 
 ## Rebuild the dates for one pass
 
@@ -39,6 +39,10 @@ On 8 August the manager agreed in writing to refund two unused visits. The agree
 | 14 August · one visit expires at closing | −1 | 0 |
 
 Reception can admit the customer on 11 August and record one visit against P48. After the extension ends, the pass shows zero available. Only **five classes were attended**. Keep the expired pass history alongside the attendance list so a reviewer can see what happened to the other three credits.
+
+### Why might reception see just one available credit?
+
+Check the history just before the 11 August class. Eight purchased less four attended and two withdrawn for refund leaves two. If the screen shows one, check whether the system returned the credit for 4 August or reserved one for today’s class. If the cancellation never released a credit, ask the manager to check the booking log and correct the balance. If one credit is reserved for today, use that reservation at check-in to avoid taking another credit.
 
 ## Did the refund reach the customer?
 

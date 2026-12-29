@@ -9,9 +9,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-The print shop says it has been paid. Its invoice still appears on your company’s list of unpaid bills. Your co-director says she paid it herself and would like the money back. Which payment should you approve?
+To reimburse a PT PMA director, match the supplier invoice to proof that the director paid it personally. Confirm the approved business portion, deduct prior repayments and subtract any refund the director received. If the supplier has already been paid, remove that invoice from the company’s next payment run.
 
-First, match the director’s payment to the printer’s invoice. Remove the settled invoice from the supplier payment run. Then **work out the balance for each director separately**. Start with the business purchases the company approved. Subtract what the company has already repaid and any supplier refunds the director received for those purchases.
+For a Bali design studio, the printer’s invoice still appears on the unpaid list. A director has also submitted a claim for the same catalogues. One bank transfer to the wrong recipient would pay the printer twice and leave the director out of pocket.
 
 ## Two directors, two different claims
 
@@ -37,9 +37,17 @@ On 3 February the printer agrees to a discount for damaged copies. Maya forwards
 
 Keep the January list and add the dated credit to M01. The next payment to Maya falls to **IDR 2,000,000**. Deni is still due **IDR 650,000**. The reviewer can now approve two transfers totalling IDR 2,650,000 and match each bank reference to a claim.
 
-The destination of the refund matters. If the printer had paid the studio directly, Maya would still be out of pocket by IDR 2,400,000. Deducting the credit from her claim as well would leave her IDR 400,000 short.
+### Who received the IDR 400,000 credit?
 
-If the studio has already repaid Maya in full when her card receives the credit, record the amount to recover from her. Agree how she will return it and match that payment to M01. Leave Deni’s claim alone.
+The same credit note can lead to different payments. Check the destination and timing of the refund before approving Maya’s claim.
+
+| What the records show | What the studio should do |
+| --- | --- |
+| Refund to Maya after the IDR 1,200,000 part payment | Pay Maya the remaining IDR 2,000,000 |
+| Refund to the studio after the same part payment | Pay Maya IDR 2,400,000 and match the incoming credit to the supplier |
+| Refund to Maya after full reimbursement | Record IDR 400,000 to recover from Maya and agree how she will return it |
+
+If the printer has issued the credit note but neither account shows a refund, ask whether the printer kept the credit against a future order. Record who will check the next supplier statement. Deni’s separate claim stays at IDR 650,000.
 
 ## A reimbursement record you can copy
 
@@ -60,4 +68,4 @@ An approved claim establishes what the studio has agreed to repay. Ask your tax 
 
 If you’ve just incorporated, include unpaid claims and pending credits in your [first handover to the accountant](https://lumara.id/checklist/pt-pma-handover).
 
-If you can’t trace the opening balance, [tell Lumara how many people paid company bills and when the records last agreed](https://lumara.id/contact). A brief description is enough for the first enquiry. Keep personal statements private.
+If a claim is still open after several repayments, [tell Lumara how many people paid company bills and when the records last agreed](https://lumara.id/contact). A brief description is enough for the first enquiry. Keep personal statements private.

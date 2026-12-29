@@ -9,9 +9,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-The driver has the next delivery on the truck. The supplier wants IDR 31 million to clear the account first. Your bookkeeper has prepared a transfer for IDR 23 million. Which amount would you approve?
+To reconcile a supplier statement, compare it with the supplier account in your books at the same date. Match invoices, credit notes and payments by reference. Investigate differences on each side and agree how the next payment will be allocated before releasing it.
 
-In this example, **the buyer and supplier agree on IDR 25 million**. To reconcile a supplier statement, check the transactions that appear on only one side, then ask which of them change the amount you still owe.
+A Bali restaurant’s supplier asks for IDR 31 million before unloading the next delivery. The bookkeeper has prepared a transfer for IDR 23 million. A missing bill, a credit and a payment recorded in different months bring both sides to **IDR 25 million**.
 
 ## Put both records on the same date
 
@@ -49,6 +49,17 @@ The [bank reconciliation](/blog/foundations/bank-reconciliation-bali) shows P31 
 
 The supplier agrees that the next transfer should cover 3 from the opening balance, 11 on invoice 411, 7 on 428 and 4 on 432. Finance puts those four amounts in the payment advice. Sending the full July statement balance would have paid the same 6 twice.
 
+## How can the approver check IDR 25 million independently?
+
+Start with each closing figure and adjust only the items missing from that record. Amounts are in millions of rupiah.
+
+| Starting record | Bill 432 | Credit C12 | Payment P31 | Balance to settle |
+| --- | ---: | ---: | ---: | ---: |
+| Restaurant books of 23 | +4 | −2 | Already recorded | **25** |
+| Supplier statement of 31 | Already recorded | Already recorded | −6 | **25** |
+
+P31 was already in the restaurant’s books. Deducting it again from the agreed IDR 25 million would leave the supplier **IDR 6 million short**. Keep the supplier’s confirmation with the payment approval.
+
 ## A short request for your supplier
 
 > We agree on the opening balance. Please confirm which invoice credit [reference] reduces and where you applied transfer [reference and date]. Could you send a copy of invoice [number] and confirm the amount still due before the next delivery?
@@ -57,4 +68,4 @@ Keep a record of the statement date, difference, document requested, person resp
 
 Add the statement and replies to the [monthly accountant checklist](https://lumara.id/checklist/monthly-accountant). For the [year-end payables review](/blog/tax-and-reporting/year-end-accounting-services-indonesia), retain the original closing statement and the later evidence that explains the difference.
 
-If deliveries reach several kitchens, [tell Lumara how many supplier accounts you use and who signs for each delivery](https://lumara.id/contact). We can agree which statements to reconcile and which differences your purchasing team will investigate.
+If deliveries reach several kitchens, [tell Lumara how many supplier accounts you use and who signs for each delivery](https://lumara.id/contact). Include the oldest month still in dispute. We can agree which statements to reconcile and which differences your purchasing team will investigate.

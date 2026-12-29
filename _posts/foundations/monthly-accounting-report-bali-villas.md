@@ -8,6 +8,8 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
+A monthly accounting report for a Bali villa manager should show what each owner is owed, how much the manager earned and what cash the company can use. Reconcile guest advances and outstanding bills separately. Ask for a statement by villa alongside the management company’s profit and loss account and bank reconciliation.
+
 A linen supplier asks for IDR 10 million up front. The company that manages two villas in Bali has IDR 40 million across its bank accounts. The director opens the monthly accounting report and asks the operations manager to negotiate a smaller first payment.
 
 The company owes the villa owners IDR 24 million and is holding IDR 6 million for a January stay. A technician is still waiting for IDR 1 million. That leaves **IDR 9 million before the next payroll and other commitments**.
@@ -46,13 +48,17 @@ All amounts in the report are in **millions of Indonesian rupiah**. The example 
 
 Before agreeing to a deposit, [test the supplier’s proposed dates in a 13-week cash flow forecast](/blog/foundations/13-week-cash-flow-forecast-bali). A Friday receipt can leave the week looking comfortable even when Tuesday’s payroll leaves too little in the bank.
 
+### What would make the linen order affordable?
+
+Suppose the supplier agrees to a first payment of IDR 5 million. That would leave IDR 4 million after allowing for the repair. If IDR 4.5 million of payroll falls due before the next fee receipt, even those revised terms leave a shortfall of IDR 500,000. Ask for the actual payroll and receipt dates before committing.
+
 ## Check the IDR 40 million against the bank
 
 The bookkeeper starts with IDR 8 million. Guests paid IDR 60 million for completed stays and IDR 6 million in advance for January. The company transferred IDR 30 million to owners and paid staff IDR 4 million. The closing balance across the accounts is IDR 40 million.
 
 The manager kept its IDR 6 million fee from the money collected for the owners. Adding a second IDR 6 million receipt for that fee would make the bank reconciliation fail. If finance moved the fee between accounts, match both sides of the transfer before combining the balances.
 
-For bookings paid through a platform, start one step earlier. Use the [villa bookings and payouts example](/blog/foundations/villa-bookkeeping-bali) to trace a refund and platform deduction through to the bank. If the platform [recovers a refund from a later payout](/blog/foundations/villa-booking-cancellations-bali), keep both booking references.
+For bookings paid through a platform, start one step earlier. Use the [villa bookings and payouts example](/blog/foundations/villa-bookkeeping-bali) to trace a refund and platform deduction through to the bank. The [villa payout worksheet (Excel)](/blog/worksheets/villa-payout-reconciliation.xlsx) lets you check the bookings behind one combined bank credit. Keep the owner transfers in a separate schedule. If the platform [recovers a refund from a later payout](/blog/foundations/villa-booking-cancellations-bali), keep both booking references.
 
 ## Check each owner’s balance before releasing money
 
@@ -88,4 +94,4 @@ Use the [monthly records checklist](https://lumara.id/checklist/monthly-accounta
 
 Take one recent month and ask your bookkeeper to show how each owner balance ties to a statement. Ask for the company’s own result, a list of bills still to pay and the next decision that needs approval. Agree who will update the report if a guest refund or supplier invoice arrives after review.
 
-To discuss [monthly bookkeeping with Lumara](https://lumara.id/services#bookkeeping), tell us how many properties you manage and which payment channels you use. Let us know who reviews the figures so we can agree which reports and supporting schedules to include. Tax filings are quoted separately.
+To discuss [monthly bookkeeping with Lumara](https://lumara.id/services#bookkeeping), [tell us how many properties you manage](https://lumara.id/contact), who collects guest payments and which payment channels you use. Let us know who reviews the figures so we can agree which reports and supporting schedules to include. Tax filings are quoted separately.

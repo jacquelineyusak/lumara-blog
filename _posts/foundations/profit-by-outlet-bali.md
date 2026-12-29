@@ -9,9 +9,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-One of your cafés shows a loss of IDR 3 million over four weeks. Closing it could leave the business **IDR 6 million worse off** over the next four weeks. How can both figures be right?
+To compare profit by outlet, deduct each café’s direct costs from its sales over the same period. Then show how much of the shared kitchen cost each café carries and why. For a closure decision, calculate which sales the company would lose and which bills it could cancel.
 
-The first figure comes from a profit report that gives each café half the cost of a shared kitchen. The second looks at which bills the owner could actually stop paying.
+One Bali café shows a loss of IDR 3 million over four weeks. Closing it could leave the company **IDR 6 million worse off** over the next four weeks. A kitchen cost that disappears from one outlet’s report may still be payable by the company.
 
 ## Read the two cafés’ results before splitting shared costs
 
@@ -51,7 +51,11 @@ The owner asks the kitchen manager for a fresh roster and the purchasing lead fo
 
 Even if the owner could remove all 51 of Market’s direct costs immediately, the company would lose 60 in sales and save only 54. **Operating profit would fall from 15 to 9**. This calculation assumes Beach makes no extra sales and leaves out closure costs.
 
-For the decision to break even over four weeks, the company would need another 6 in savings or extra earnings elsewhere. If Beach could take some orders, subtract the cost of serving them before counting the benefit. Check the [commercial lease terms](/blog/tax-and-reporting/commercial-lease-payments-bali) before assuming rent stops on the last trading day.
+### What if customers move to the other café?
+
+Suppose Beach could keep IDR 10 million of Market’s orders over four weeks. The chef estimates IDR 4 million in extra ingredients, labour and delivery costs. Those orders would add IDR 6 million to the remaining IDR 9 million of operating profit. The company would be back at IDR 15 million, level with keeping both cafés open.
+
+If an extra shift pushes the cost of those orders to IDR 5 million, profit falls to IDR 14 million. Ask the manager which hours the existing team can cover before counting the transferred sales. Check the [commercial lease terms](/blog/tax-and-reporting/commercial-lease-payments-bali) before assuming rent stops on the last trading day.
 
 [ACCA’s guide to relevant costs](https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/relevant-costs.html) explains why a decision depends on the amounts that change when you choose one option over another.
 
@@ -63,4 +67,4 @@ For the decision to break even over four weeks, the company would need another 6
 
 Add the outlet reports and kitchen log to the [monthly handover](https://lumara.id/checklist/monthly-accountant). When [comparing bookkeeping quotes](/blog/foundations/bookkeeping-costs-bali), ask whether the fee includes a report per location.
 
-To discuss reporting by outlet, [tell Lumara which operations the cafés share and which decision you need to make](https://lumara.id/contact). We can agree how your managers will supply the figures and what the monthly report should show.
+To discuss reporting by outlet, [tell Lumara which operations the cafés share and which decision you need to make](https://lumara.id/contact). Include the number of locations and whether the records already separate sales, staff time and supplier bills by site.

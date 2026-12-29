@@ -11,9 +11,9 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-The overseas finance team has an IDR 60 million receivable from Bali. The first group report from Bali shows IDR 48 million payable to the parent. The group accountant asks for a journal to close the gap.
+To prepare a year-end group reporting pack for an Indonesian PT PMA, reconcile the approved local trial balance to the group template. Match intercompany balances by counterparty, invoice and currency. Check the report version and account mapping before posting any correction.
 
-**Check the version of each report and the accounts behind each line before posting anything.** In this case the local books already contain the missing IDR 12 million. Another journal would double the charge.
+An overseas parent reports IDR 60 million due from Bali. The subsidiary reports IDR 48 million payable to the parent. In this example the local books already contain the other IDR 12 million. Another journal would double the charge.
 
 ## Agree what head office needs
 
@@ -37,6 +37,14 @@ The parent’s statement contains three charges. The local team has already revi
 The first two charges went through the supplier account for the parent. The December charge arrived after the supplier batch closed. The finance lead entered it through journal J88 in a new account for amounts due to group companies.
 
 The template sent the new account to **other payables**. The trial balance still balanced, and the total liabilities agreed. Only the split between the two lines was wrong.
+
+### Which record should the team correct?
+
+| What the comparison shows | First check | Who follows up |
+| --- | --- | --- |
+| J88 is in the ledger but missing from the export | Compare the posting time with the export time and period filters | Local bookkeeper reruns the approved version |
+| J88 is in the export but sits under other payables | Trace the account code through the mapping table | Reporting lead corrects the group template |
+| The parent lists G12 and the local team cannot find an entry | Check the invoice, service period and any earlier accrual | Local accountant reviews whether to post a correction |
 
 ## Correct the mapping and prove the total
 

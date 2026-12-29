@@ -9,9 +9,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-Two nights in December, two in January. Splitting a villa booking equally between the two months sounds reasonable until you see the price of New Year’s Eve.
+For a Bali villa stay that crosses 31 December, list the occupied nights and agreed nightly rates on either side of year-end. Match the fees for each period to the booking statement, then reconcile both periods to the single payout. Confirm with your accountant how your agreement and accounting policy allocate the stay.
 
-For a year-end villa booking, **send your accountant the nightly price breakdown and the dates the guests actually stayed**. Keep the platform’s payment record alongside it. The person preparing the accounts needs to see which services you provided by 31 December, even when the bank shows a single deposit in January.
+Two nights in December and two in January look like an even split until you see the price of New Year’s Eve.
 
 ## What goes in the December report?
 
@@ -44,6 +44,17 @@ The platform collects on behalf of the villa. Its statement shows fees of IDR 90
 The villa knows the agreed fees at year-end. At 31 December the [monthly villa report](/blog/foundations/monthly-accounting-report-bali-villas) shows IDR 8,100,000 still to come from the platform for N27. The January nights add IDR 6,300,000. The full IDR 14,400,000 reaches the bank on 6 January.
 
 Match that deposit to both rows in the [villa payout reconciliation](/blog/foundations/villa-bookkeeping-bali). Entering the deposit as another January sale would count the stay twice. If you use Airbnb, its [earnings export](https://www.airbnb.com/help/article/3632) can supply the gross amounts and host fees to check against your reservation record.
+
+### How do you check the January payout in Excel?
+
+In a fresh copy of the [villa payout worksheet (Excel)](/blog/worksheets/villa-payout-reconciliation.xlsx), clear **A11:G12** to remove both sample bookings. Keep the formulas in columns H and I. Replace the sample payout reference, issue date and close date with the January payout details and your January close.
+
+- **If the platform shows a separate net for each period**, enter N27 on both rows. Distinguish December and January in the villa labels. Use the two sets of charges and fees above and enter IDR 8,100,000 and IDR 6,300,000 under **Statement net**.
+- **If the platform shows only a combined net**, use one row with IDR 16,000,000 in charges, IDR 1,600,000 in fees and IDR 14,400,000 in statement net. Keep the monthly split in the booking schedule.
+
+Enter zero for refunds and other adjustments on each row you use.
+
+Use 6 January as the bank date and IDR 14,400,000 as the single bank credit. This checks the full payout. Use the separate December schedule for the IDR 8,100,000 due at year-end. Including the January nights in that balance would overstate it by IDR 6,300,000.
 
 ## A dated handover for the finance team
 

@@ -9,9 +9,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-The organiser of a company retreat is ready to pay the hotel’s final bill. She recognises the two deposits, six rooms and meeting space. She wants to know why the company is paying for a guest’s massage.
+To apply hotel group deposits, match each bank receipt to the group reference and trace the credit to the organiser’s master bill. Subtract those credits once from the charges the organiser agreed to pay. Reconcile individual guest bills separately before sign-off.
 
-**Check the group’s billing instructions before asking anyone to pay.** A hotel can collect the correct total and still charge the wrong person. For a group booking, trace each deposit to the account it reduces and each extra to the person who agreed to cover it.
+A retreat organiser recognises both deposits, six rooms and the meeting space on the final bill. She wants to know why the company is paying for a guest’s massage. The hotel’s total collections can balance even when one payer has been overcharged.
 
 ## Set up the master bill before arrival
 
@@ -67,7 +67,12 @@ Copy a line for each payer before checkout. Enter the actual receipt reference w
 
 | Payer and bill | Charges | Deposits applied | Balance due | Receipt or follow-up |
 | --- | --- | --- | --- | --- |
-| | | | | |
+| Company G24 | IDR 22m | IDR 8.5m | IDR 13.5m | Confirm D1 and D2 on the final master bill |
+| Room 12 | IDR 700,000 | 0 | IDR 700,000 | Check the agreed upgrade price |
+| Room 14 | IDR 1.1m | 0 | IDR 1.1m | Confirm S18 appears here once |
+| Room 17 | IDR 300,000 | 0 | IDR 300,000 | Match the signed dinner check |
+
+Here *m* means million rupiah. At checkout, the IDR 15.6 million still to collect plus the earlier IDR 8.5 million deposits should cover the full IDR 24.1 million of charges. If the company settles later, leave IDR 13.5 million on the [list of unpaid invoices](/blog/foundations/accounts-receivable-ageing-bali) and match the guests’ IDR 2.1 million separately.
 
 Match each [restaurant check](/blog/foundations/restaurant-bookkeeping-bali) to a payer and keep it with the [hotel revenue reconciliation](/blog/foundations/hotel-revenue-reconciliation-bali). Carry unpaid amounts into the [monthly close](/blog/foundations/monthly-rhythm) and include the final payer list in the [accountant’s handover](https://lumara.id/checklist/monthly-accountant).
 

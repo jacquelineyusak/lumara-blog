@@ -11,9 +11,9 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-If you changed jobs in Indonesia and can see only one BPA1 slip in Coretax, **check the month you left your first employer**. A December search can miss the certificate for a job that ended in June.
+If you changed jobs in Indonesia, search Coretax for a BPA1 withholding certificate under the final month of each job. Check the employer, income period and latest version of each slip before comparing them with your [individual income tax return](/blog/tax-and-reporting/individual-income-tax-return-indonesia). A December search can miss a certificate issued for June.
 
-For permanent employees in Indonesia’s private sector, the BPA1 certificate shows employment income and the tax the employer withheld (PPh 21). If two employers issued BPA1 slips for the same tax year, check both against your [individual income tax return](/blog/tax-and-reporting/individual-income-tax-return-indonesia).
+A BPA1 records a permanent private-sector employee’s income and the PPh 21 income tax the employer withheld. Two employers can leave you with three files if one corrects a certificate. Here’s how to identify the figures to use.
 
 ## Which employer issues each BPA1?
 
@@ -29,7 +29,7 @@ Sign in to your personal account on Coretax, Indonesia’s tax administration sy
 2. Set *Masa Pajak* (tax period) to June and select *Cari* (search). Download the café’s slip. Repeat for December to find the hotel’s slip.
 3. If a slip is missing, refresh the table. Check *Notifikasi Saya* for a correction or cancellation. [DJP’s guide to downloading withholding slips](https://pajak.go.id/id/coretaxpedia/unduh-bukti-potong)
 
-## Three files for two jobs
+## Which BPA1 should you use after a correction?
 
 In this example, you saved the café’s PDF in July. The following February you download both certificates. The June slip in Coretax shows a different withholding figure from the PDF you saved.
 
@@ -49,9 +49,13 @@ The café checks the final payroll and confirms the original certificate left ou
 
 Put the two current slips beside your draft annual return in Coretax. Check your name and tax ID on both. Match each employer and certificate number to the withholding records in the draft. Compare the employment income and tax credits with the figures Coretax filled in. For the café, check that the draft reflects the correction before adding or changing anything. [DJP’s employee guide to pre-filled return data](https://www.pajak.go.id/media/panduan-lengkap-spt-tahunan-orang-pribadi-karyawan-v24082026-861eeb5f#page=8)
 
+## What if the hotel has already included the café’s figures?
+
 The hotel may have used the café’s BPA1 number in its own calculation. In that case, ask hotel payroll to point out the fields for earlier income and withholding. Those figures still belong to the café job. DJP’s [BPA1 form guide, pages 31–32](https://pajak.go.id/media/pembuatan-bukti-pemotongan-pph-pasal-21-tahunan-a1-1-1cf6e1b5#page=31) shows the certificate status and the fields for a previous employer.
 
-If the hotel used the original café slip, tell hotel payroll what changed. Ask your return preparer to review any missing entries or differences you cannot explain. If you already filed using the original certificate, [DJP’s guidance on corrected slips](https://pajak.go.id/id/coretaxpedia/pembetulan-bupot) calls for amending the return to reflect the revised certificate.
+For example, suppose the café originally reported IDR 800,000 of withholding and later corrected it to IDR 900,000. If the hotel still shows IDR 800,000 in the previous-employer field, the difference for payroll to investigate is **IDR 100,000**. The employee has one café withholding amount of IDR 900,000. Counting both versions would put IDR 1,700,000 against the café job.
+
+If the hotel used the original café slip, tell hotel payroll what changed. Ask whether the hotel needs to revise its own calculation and BPA1. Ask your return preparer to review any missing entries or differences you cannot explain. If you already filed using the original certificate, [DJP’s guidance on corrected slips](https://pajak.go.id/id/coretaxpedia/pembetulan-bupot) calls for amending the return to reflect the revised certificate.
 
 Use the personal section of the [annual tax return checklist](https://lumara.id/checklist/annual-tax-return) to gather the rest of your records.
 

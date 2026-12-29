@@ -11,9 +11,9 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-Your auditor asks for all equipment purchases through September. The bookkeeper sends a spreadsheet from the supplier bills screen. A day later, the auditor asks why it is IDR 36 million short of the ledger.
+To prepare a PT PMA for a financial audit, agree the scope of each request with the auditor, reconcile the full list of transactions to the ledger and link each selected item to its supporting evidence. Record who checked the file and which version the auditor received.
 
-**Before sharing a report, check what it includes, match the total to the agreed accounts and explain any difference.** For a PT PMA, an Indonesian company with foreign investment, that can mean bringing records together from the local finance team, a director and an overseas office.
+A PT PMA is an Indonesian company with foreign investment. Its equipment purchases can come through supplier bills, a director’s personal payment or a journal from the finance team. In the Bali example below, exporting only supplier bills leaves the auditor’s list IDR 36 million short.
 
 This guide starts after the company has appointed an independent financial auditor. Confirm the scope and dates with that auditor. The [year-end accounting guide](/blog/tax-and-reporting/year-end-accounting-services-indonesia) covers annual reporting and when to check audit requirements.
 
@@ -32,7 +32,13 @@ The equipment ledger shows IDR 186 million of additions. The supplier bills expo
 
 The finance lead includes both missing entries. She keeps the [director’s reimbursement](/blog/foundations/pt-pma-director-reimbursement-bali) linked to the camera purchase. Paying the director back does not add a second camera to the equipment list.
 
-She also checks the item count. If one IDR 12 million item appeared twice and a different one were missing, the total could still agree. A unique asset reference and the ledger entry number make that comparison possible.
+### Can a list balance and still be incomplete?
+
+Suppose the spreadsheet has two rows for the IDR 12 million camera and omits another IDR 12 million asset. Both the total and the row count could agree. The finance lead compares the asset reference and ledger entry number in both directions.
+
+1. Start with the equipment ledger. Mark each addition found on the list and flag any missing reference.
+2. Start with the list. Trace each row to its ledger entry, including split invoices and manually entered journals.
+3. Investigate repeated references. A single invoice can cover several assets. Compare serial numbers and amounts before removing a row.
 
 ## Can someone trace a purchase without asking the bookkeeper?
 
@@ -54,7 +60,7 @@ Indonesia’s Institute of Public Accountants explains the auditor’s responsib
 
 Keep a dated copy of each response in the agreed secure folder. Record the person who shared it and which earlier version it replaces. Leave an item open until the auditor confirms whether more work is needed.
 
-If the audit team requests a full-year update, keep the September version. Show the additions from October to December and identify any corrections to the earlier nine months.
+If the audit team requests a full-year update, keep the September version. Show the additions from October to December and identify any corrections to the earlier nine months. For example, another IDR 44 million of additions and an IDR 2 million reduction to a September purchase would take the full-year list from IDR 186 million to IDR 228 million. Show both changes so the auditor can identify which earlier records to revisit.
 
 ## Who handles the next request?
 

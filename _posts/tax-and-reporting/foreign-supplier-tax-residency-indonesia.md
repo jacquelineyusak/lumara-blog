@@ -11,9 +11,9 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-Your overseas supplier sends the same monthly bill for USD 2,400. The logo, account manager and work are familiar. This month the company name in the footer has changed. Can you still use the Form DGT receipt you collected in March?
+A foreign supplier can reuse a Form DGT receipt for a later payment within the form’s stated period. The Indonesian payer must still check the uploaded form against the transaction and confirm treaty eligibility. A company taking over the contract needs its own evidence. [Ministry of Finance Regulation 112/2025, Articles 10–11](https://jdih.kemenkeu.go.id/api/download/8830a44a-12f5-4717-84c0-fed0e6239bdf/2025pmkeuangan112.pdf#page=11)
 
-**A supplier can reuse a receipt within the period covered by its Form DGT.** The Indonesian payer still has to check the underlying form against the current transaction. A company that takes over the contract needs its own evidence. [Ministry of Finance Regulation 112/2025, Articles 10–11](https://jdih.kemenkeu.go.id/api/download/8830a44a-12f5-4717-84c0-fed0e6239bdf/2025pmkeuangan112.pdf#page=11)
+Suppose a design team sends the same USD 2,400 bill each month. The logo, account manager and work are familiar. This month the company name in the footer has changed. What should finance check before using the March receipt again?
 
 ## Three invoices from one design team
 
@@ -37,6 +37,12 @@ An eligible foreign tax residence certificate (*Surat Keterangan Domisili*, or S
 
 Record the SKD’s own validity period too. If it gives only an issue date, [Article 9 of the regulation](https://jdih.kemenkeu.go.id/api/download/8830a44a-12f5-4717-84c0-fed0e6239bdf/2025pmkeuangan112.pdf#page=10) limits its validity to the tax month of issue. For example, an SKD issued in July with no stated validity period would leave August uncovered.
 
+### What if the Form DGT and SKD dates differ?
+
+Suppose B responds to the renewal request with a new Form DGT covering September through December. B uses an SKD in place of the authority’s certification. The SKD shows a 12 September issue date and no validity period. Under [Article 9](https://jdih.kemenkeu.go.id/api/download/8830a44a-12f5-4717-84c0-fed0e6239bdf/2025pmkeuangan112.pdf#page=10), that certificate supports September only.
+
+For the October payment, the dates printed on Form DGT might look sufficient. The supporting certificate leaves a gap. Flag the October invoice for the preparer and request evidence covering that period. Record the next review against the **first document to expire** so that the team checks the file before the next payment.
+
 ## What to ask the supplier for
 
 > Please confirm the legal entity entitled to the July fee and the date it took over the contract. Through our secure document channel, please provide its Form DGT receipt covering July if available, or its completed Form DGT and any supporting residence certificate.
@@ -55,4 +61,4 @@ Copy these columns into your supplier register.
 
 Keep the evidence behind each decision. Even if treaty relief leaves no Indonesian tax to deduct, the payer still has reporting and withholding documentation obligations. [Regulation 112/2025, Articles 14–16](https://jdih.kemenkeu.go.id/api/download/8830a44a-12f5-4717-84c0-fed0e6239bdf/2025pmkeuangan112.pdf#page=14)
 
-Add open items to the [monthly accountant checklist](https://lumara.id/checklist/monthly-accountant). To [discuss overseas supplier records with Lumara](https://lumara.id/contact), tell us the supplier country, type of payment and next due date. We can agree who will reconcile the invoices and what your tax adviser needs for the treaty review.
+Add open items to the [monthly accountant checklist](https://lumara.id/checklist/monthly-accountant). To [discuss overseas supplier records with Lumara](https://lumara.id/contact), tell us the supplier country, type of payment and next due date. Keep the form, certificate and foreign tax number for a secure handover. We can agree who will reconcile the invoices and what your tax adviser needs for the treaty review.

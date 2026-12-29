@@ -11,9 +11,9 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-The stock report shows 124 woven bags. Your team counts 118. Before writing off six bags, ask **whose stock is on the shelf and where else your own goods are held**.
+For a year-end stocktake with goods on consignment, count everything on site and identify who controls each item under the agreements. Separate goods held for other suppliers and add your own goods confirmed at other locations. Then record movements between the count and year-end.
 
-A year-end stocktake starts with the items you can see. To compare the count with your books, bring in the agreements, movements and confirmations that tell you which items belong in each business’s records.
+A Bali shop counts 118 woven bags. Its stock report shows 124. Before approving a write-off for six missing bags, the owner checks two consignment agreements and asks a hotel boutique to confirm its own count.
 
 ## Label the stock before counting it
 
@@ -52,6 +52,12 @@ The shop trades for two more days. The Ubud team sells eight of its own bags and
 
 The hotel sends the sales report on 2 January. It pays the following week. Finance uses the dated sales detail to update the stock movement sheet and keeps the [customer balance open](/blog/foundations/accounts-receivable-ageing-bali) until settlement.
 
+### How many bags should be on the Ubud shelves at year-end?
+
+The shop physically holds **108 bags** at 31 December. It started with 118 and sold eight of its own and two of the maker’s. A second count should find 92 with the shop’s code and 16 with the maker’s.
+
+The figure for the shop’s own stock across both sites is **113 bags**. Subtract the maker’s 16 from the 108 on the shelves and add the 21 at the hotel. The five-bag difference between the physical count and the shop’s stock report is fully explained.
+
 If you receive a delivery between the count and year-end, record the receiving time and document reference too. For mixed pack sizes, [check the quantity per pack](/blog/foundations/restaurant-food-cost-bali) before adding stock.
 
 ## A confirmation to send to another location
@@ -62,4 +68,4 @@ Match the reply to dispatch records and [sales and settlement reports](/blog/fou
 
 File the signed sheets, movement list and confirmations with your [year-end accounting records](/blog/tax-and-reporting/year-end-accounting-services-indonesia). Use the [monthly accountant checklist](https://lumara.id/checklist/monthly-accountant) to gather the sales and bank records.
 
-If you sell through several locations, [tell Lumara where you hold stock and how each location reports sales](https://lumara.id/contact). We can agree who will compare those reports with the books and who will follow up on missing counts.
+If you sell through several locations, [tell Lumara where you hold stock and how each location reports sales](https://lumara.id/contact). Include the count date and whether you have confirmations from the other locations. A summary is enough to discuss the year-end reconciliation.

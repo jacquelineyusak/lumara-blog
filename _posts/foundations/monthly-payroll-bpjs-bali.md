@@ -1,6 +1,6 @@
 ---
 title: "Monthly payroll and BPJS checks for a Bali café"
-excerpt: "A Bali café’s bank file matches June payroll to the rupiah. See how the owner spots a missed shift payment before payday and copy the blank change log."
+excerpt: "Check a Bali café’s payroll against shifts, payslips and BPJS records. Find two errors that cancel out and reconcile a rejected salary transfer."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2027-02-20"
 author:
@@ -10,9 +10,9 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-On Saturday evening, one barista covers a colleague’s closing shift. The bookkeeper prepares a draft bank file from the original roster before the manager confirms the change. Payroll revises both payslips. The total stays at IDR 24,600,000.
+For a monthly payroll check, match attendance changes to approved payslips and compare each employee’s take-home pay with the bank preview. Review BPJS health and employment records for joiners and leavers separately. Two errors can cancel each other out in the payroll total.
 
-Before releasing the payments, the owner of this fictional Bali café checks **who will receive each amount**. The barista who closed the café would receive IDR 300,000 too little.
+At a Bali café, one barista covers a colleague’s Saturday closing shift. Payroll revises both payslips after the manager confirms the change. The old bank file and the new payroll both total IDR 24,600,000. Using the old file would leave the barista who worked the shift IDR 300,000 short.
 
 ## What changed between May and June?
 
@@ -51,17 +51,27 @@ A03’s approved pay is the same as in May. A check limited to people whose pay 
 
 The owner rejects the earlier file. The bookkeeper creates a new one from the approved payroll. The owner checks all five amounts and matches each recipient to the café’s verified bank details before releasing the transfers.
 
-The bookkeeper matches each successful transfer to a staff ID. The five payments add up to IDR 24,600,000. Keep the approved payroll version and payment references together so you can trace any one payslip to the bank.
+The bookkeeper matches each successful transfer to a staff ID. In this example all five payments clear, totalling IDR 24,600,000. Keep the approved payroll version and payment references together so you can trace any one payslip to the bank.
 
 The owner can use the total and transfer date to [check the daily cash balance in the weekly forecast](/blog/foundations/13-week-cash-flow-forecast-bali). Keep individual payslips and account details in the payroll folder.
 
+### What if the bank rejects one salary payment?
+
+Suppose instead that the bank confirms four payments totalling IDR 19,800,000. The IDR 4,800,000 difference matches new starter A05’s net pay. Check the bank’s individual results before authorising a second transfer. A pending payment could still settle.
+
+If the bank confirms A05’s transfer failed, have the authorised reviewer verify the payment details through the café’s usual secure process. Approve a replacement for that employee only. Link the failed and successful references to the same payslip and check that the five successful payments total IDR 24,600,000.
+
 ## Who follows up on BPJS and PPh 21?
 
-The bank confirmations cover staff transfers only. The café tracks contributions to Indonesia’s BPJS health and employment programmes separately from employee income tax withholding (PPh 21). The reviewers have checked the amounts used in June payroll. Two questions about the paperwork remain open.
+The bank confirmations cover staff transfers only. The café tracks contributions to Indonesia’s BPJS health and employment programmes separately from employee income tax withholding (PPh 21). The reviewers have checked the amounts used in June payroll. Two sets of records still need attention.
 
 **HR checks the BPJS records.** Do the health and employment records reflect A05’s start and A04’s departure? HR checks each programme separately and saves the confirmations. For health coverage, [Article 22 of Presidential Regulation 82/2018](https://jdih.kemenkeu.go.id/dok/perpres-82-tahun-2018) covers reporting changes in membership data to BPJS Kesehatan. [BPJS Ketenagakerjaan’s SIPP portal](https://sipp.bpjsketenagakerjaan.go.id/) covers worker records, wages and contributions.
 
-**The tax preparer checks A04’s withholding record.** A04 was a permanent employee. Does the final PPh 21 certificate agree with the pay and tax records through June? The preparer compares the figures and records where the certificate is saved. Indonesia’s tax authority explains [which certificate applies when a permanent employee leaves during the year](https://www.pajak.go.id/id/coretaxpedia/bupot-pph-21-desember).
+For example, if A05 appears in the health records but is missing from the employment records, keep the employment check open. Ask HR to verify the member reference, effective date and status with BPJS Ketenagakerjaan and record the response. One programme’s confirmation covers only its own records.
+
+**The tax preparer checks A04’s withholding record.** A04 was a permanent employee. Does the final PPh 21 certificate agree with the pay and tax records through June? The preparer compares the figures and records where the certificate is saved.
+
+For A04’s final month, the [tax authority’s guidance for permanent employees](https://www.pajak.go.id/id/coretaxpedia/bupot-pph-21-desember) calls for the annual BPA1 certificate covering the part-year worked. Check whether a monthly BPMP was also prepared for June and flag any duplicate to payroll.
 
 If A04 joins another company in July, the café can help the employee [find the June BPA1 alongside the new employer’s certificate](/blog/tax-and-reporting/two-employers-bpa1-indonesia) when preparing the annual return.
 
@@ -83,4 +93,4 @@ Copy this entry for each change. When someone covers a shift, include both staff
 | BPJS or tax question, person responsible and follow-up date | |
 | Resolution and evidence reference | |
 
-To discuss [payroll and employee administration with Lumara](https://lumara.id/services), tell us how many people you pay, how often you pay them and who approves changes. We can agree which checks to include in your quote. Keep staff names, pay records and bank details out of the enquiry form.
+To discuss [payroll and employee administration with Lumara](https://lumara.id/services), [tell us how many people you pay](https://lumara.id/contact), how often you pay them and who approves changes. We can agree which checks to include in your quote. Keep staff names, pay records and bank details out of the enquiry form.

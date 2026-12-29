@@ -11,9 +11,11 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-Your till shows IDR 2,400,000 in QRIS payments on 31 March. The bank credits IDR 2,383,200 that day and the payment provider lists IDR 16,800 in fees. The figures add up. Can you sign off the shift?
+To reconcile QRIS payments, match each till receipt to a successful merchant transaction. Group those transactions by payout reference, deduct the fees shown for each group and match the net amount to the bank. At month-end, list the payments still waiting for settlement.
 
-**Check which payments make up the deposit.** To reconcile a QRIS settlement, match each receipt to a successful payment in your merchant account. Then group those payments by the provider’s payout reference, deduct the fees shown for that group and match the net amount to the bank. One deposit can include payments from more than one shift. If a delivery app collected the money, [match the order to the app’s payout](/blog/foundations/food-delivery-payouts-bali) before looking for a direct QRIS deposit.
+A Bali shop’s till shows IDR 2,400,000 in QRIS payments on 31 March. The bank credits IDR 2,383,200 that day and the provider lists IDR 16,800 in fees. The figures add up, yet one sale is missing and two payments have yet to reach the bank.
+
+If a delivery app collected the money, [match the order to the app’s payout](/blog/foundations/food-delivery-payouts-bali) before looking for a direct QRIS deposit.
 
 ## Find the sale missing from the till
 
@@ -45,6 +47,12 @@ The shop’s statements show a fee deducted from each payment. [Bank Mandiri exp
 Payout A included **IDR 400,000 from 30 March**. The eighth till receipt from 31 March, T88, was also for IDR 400,000. That payment went into payout B along with the IDR 150,000 for the mugs. The two equal payments made the first deposit look like a perfect match for the original shift report.
 
 For the [March close](/blog/foundations/monthly-rhythm), the shop can now account for all nine payments. Seven brought in IDR 1,986,000 after fees on 31 March. The other two left **IDR 546,150 outstanding at month-end**. The bookkeeper clears that balance against the IDR 993,000 deposit on 1 April. Only the remaining IDR 446,850 came from April sales.
+
+### How much of the 31 March shift reached the bank?
+
+Use the shift date to check the sales total and the bank date to check cash. For the nine payments made on 31 March, fees total IDR 17,850 across the two payouts. The shift’s IDR 2,550,000 therefore produces IDR 2,532,150 after fees. Subtract the IDR 1,986,000 already received for that shift to confirm the IDR 546,150 still due.
+
+Subtracting the entire 31 March deposit would leave only IDR 148,950 open. The missing IDR 397,200 is the net value of the earlier shift’s payment included in payout A.
 
 If you close the month before you have the next payout report, carry forward the confirmed gross payments and mark any unknown fees as pending. Update the open items when you can trace them to a bank credit.
 

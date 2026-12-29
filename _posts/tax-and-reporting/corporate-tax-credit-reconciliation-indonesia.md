@@ -1,5 +1,5 @@
 ---
-title: "How much corporate income tax has your company already paid?"
+title: "How to reconcile PPh 23 and PPh 25 credits before filing"
 seoTitle: "Corporate Tax Credits in Indonesia for PPh 23 and PPh 25"
 excerpt: "Reconcile PPh 23 certificates and PPh 25 instalments to the ledger. Catch a duplicate certificate and two payments assigned to the wrong year before filing."
 coverImage: "/assets/blog/lumara-editorial.png"
@@ -11,9 +11,9 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-A Bali consultancy’s accountant estimates that the company still owes IDR 24 million in corporate income tax. The director’s copy of the draft return shows IDR 27.5 million. Both start with the same tax calculation. The difference lies in the credits.
+To reconcile Indonesian corporate income tax credits, count each eligible PPh 23 withholding certificate once and match each PPh 25 instalment to the tax period on its receipt. Compare the two totals separately with the draft return before authorising payment.
 
-**Check the customer’s withholding certificate number for PPh 23 and the tax period on the company’s payment receipt for PPh 25.** In this case, one duplicate certificate and a pair of January transfers explain the entire IDR 3.5 million difference.
+A Bali consultancy’s accountant estimates a balance of IDR 24 million. The director’s draft return shows IDR 27.5 million. Removing a duplicate certificate raises the balance by IDR 4 million. Checking the tax periods on two January transfers reduces it by IDR 500,000.
 
 ## Start with the tax due before credits
 
@@ -52,7 +52,7 @@ The [monthly instalment changed after the annual return](/blog/tax-and-reporting
 
 Keep the actual transfer dates in the bank ledger. In the [PPh 25 schedule](/blog/tax-and-reporting/pph-25-corporate-income-tax-instalments-indonesia), give each tax month a row for the amount due, amount paid, payment date and validated receipt reference. If a receipt names the wrong period, flag it for review before counting the payment.
 
-## Compare the worksheet with Coretax
+## Why does the balance rise by IDR 3.5 million?
 
 | Calculation in IDR | First estimate | Verified |
 | --- | ---: | ---: |
@@ -61,8 +61,14 @@ Keep the actual transfer dates in the bank ledger. In the [PPh 25 schedule](/blo
 | Less PPh 25 | 46,000,000 | 46,500,000 |
 | **Balance to pay** | **24,000,000** | **27,500,000** |
 
+The accountant starts with IDR 24 million, adds back the duplicate IDR 4 million credit and deducts the extra IDR 500,000 of verified instalments. The result agrees with the draft. Correcting only the duplicate would leave a request for IDR 28 million, **IDR 500,000 too high**.
+
+## What should the director check in Coretax?
+
 In the tax authority’s [Coretax example for service companies](https://www.pajak.go.id/media/pelaporan-spt-tahunan-pph-badan-jasa-0-6646bdf1#page=40), withholding by other parties goes through [Appendix 3, section B](https://www.pajak.go.id/media/pelaporan-spt-tahunan-pph-badan-jasa-0-6646bdf1#page=75). The company’s own instalments appear separately on the main return. Check the prefilled figures against the worksheet before adding anything manually.
 
-The director can now approve IDR 27.5 million. [Article 29 of the Income Tax Law](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=249) requires the company to settle the shortfall before submitting its [corporate income tax return](/blog/tax-and-reporting/corporate-income-tax-return-indonesia).
+Ask the preparer to show where each credit appears in the draft. Two errors can offset each other, so check that the PPh 23 subtotal is IDR 10 million and the PPh 25 subtotal is IDR 46.5 million even if the balance to pay already agrees. Save the two checked schedules with the version of the return that the director approves.
 
-Add both schedules to the [annual tax return checklist](https://lumara.id/checklist/annual-tax-return). To [discuss a credit reconciliation with Lumara](https://lumara.id/contact), tell us your year-end, the number of certificates and any months missing receipts. We can confirm the records to review and quote separately for return preparation or filing.
+The payment request should now show IDR 27.5 million. [Article 29 of the Income Tax Law](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=249) requires the company to settle the shortfall before submitting its [corporate income tax return](/blog/tax-and-reporting/corporate-income-tax-return-indonesia).
+
+Add both schedules to the [annual tax return checklist](https://lumara.id/checklist/annual-tax-return). To [discuss a credit reconciliation with Lumara](https://lumara.id/contact), tell us your year-end, the number of certificates and any months missing receipts. Ask whether the quote covers return preparation or filing. Save certificates, receipts and tax IDs for a secure handover.

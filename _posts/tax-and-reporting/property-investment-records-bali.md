@@ -1,6 +1,6 @@
 ---
 title: "Bookkeeping for a rental property investment in Bali"
-excerpt: "Keep track of acquisition or lease costs, tenant deposits, improvements, owner funding and rental cash flow from the first payment through handover."
+excerpt: "Reconcile a Bali rental property’s rent, refundable deposits and owner payments. Follow one tenant’s first IDR 30 million transfer through three monthly closes."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2027-01-02"
 author:
@@ -8,7 +8,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-A company signs a lease for a property in Bali and pays several months up front. Before the first tenant moves in, the directors also pay for air conditioning, repairs and a security deposit out of three different bank accounts. By the time the property earns rent, the owners want to know how much they invested, what the tenant owes and when the business can repay some of the money they advanced. Answering those questions takes a record of each agreement as well as the bank movements.
+For a rental property in Bali, keep a register of signed agreements, a rent ledger for each tenant and a separate record of deposits. Match each receipt to the period it covers. Track improvements and payments by the owners against the same property code so you can explain both the rental income and the cash available.
+
+A tenant might transfer IDR 30 million on moving in. In the example below the owner earns IDR 10 million in the first month. The other IDR 20 million covers next month’s rent and a deposit the tenant can get back.
 
 This guide follows a property held to earn rent. It covers the records to keep from the first acquisition or lease payment through operations, financing and handover. The examples are in Indonesian rupiah and use accrual records to explain when rent was earned and when costs arose. Confirm the accounting basis and tax treatment for your entity and the signed arrangement. If your operation provides short stays through booking platforms, use a separate booking register to tie those reservations and deductions to settlements. [Villa bookings and payouts guide](/blog/foundations/villa-bookkeeping-bali)
 
@@ -32,15 +34,25 @@ Keep a [lease payment schedule](/blog/tax-and-reporting/commercial-lease-payment
 
 Ask your accountant to document the classification under the applicable reporting framework. Under PSAK 240, Indonesia’s full standard on investment property, a property held for rent or capital appreciation can be accounted for differently from premises used by the entity in its operations. Mixed use, significant services provided to occupants and changes in the way the building is used need review. Record how the property is actually used, including the dates and scope of any change. Where the owner begins running part of the building as its own office, for example, save a floor plan or other evidence of how the space is divided. [IAI’s summary of PSAK 240](https://web.iaiglobal.or.id/PSAK-Umum/15) · [IAI guidance on mixed-use properties and services](https://web.iaiglobal.or.id/assets/materi/Sertifikasi/CA/modul/pk_19/files/basic-html/page121.html)
 
-## Keep the tenant account current
+## How much of a tenant’s first payment is rent?
 
 For each tenant, maintain a ledger that shows opening balances, charges by billing period, payments, credits and amounts still outstanding. Include rent, any separately billed utilities or maintenance, and deposits. Match each payment to the tenant and invoice, then trace it to the bank statement. If a tenant pays several months together, record the coverage and what remains unapplied. If someone transfers an amount without a clear reference, ask what it covers and keep the response with the reconciliation. That trail makes the next arrears review easier.
 
 Track refundable tenant deposits in a schedule with the amount collected, any valid deductions, the amount returned and the balance held. While the business owes a cash refund under the agreement, the amount held is a liability. When a tenant moves out, save the handover inspection, the evidence supporting a charge and the settlement calculation. The tenant ledger should explain what was done with the deposit, including any amount applied against rent under the agreement. Agree who can approve deductions or refunds and preserve the transfer receipt with the move-out documents. [IAS 32 guidance on financial liabilities](https://www.ifrs.org/issued-standards/list-of-standards/ias-32-financial-instruments-presentation/)
 
-Suppose a tenant pays IDR 30 million when moving in on 1 February. In this example, IDR 20 million covers February and March rent at IDR 10 million a month, and IDR 10 million is a refundable security deposit. Assume a simple operating lease with level rent and use the deposit’s face amount. The example excludes tax. At the end of February, IDR 10 million is earned for that month, IDR 10 million still relates to March and IDR 10 million is held as a deposit. In March the remaining IDR 10 million of rent is earned even if no further payment arrives. The deposit stays on the schedule until the agreed conditions for its use or return are met. [IFRS Interpretations Committee explanation of operating lease income](https://www.ifrs.org/news-and-events/updates/ifric/2022/ifric-update-september-2022/)
+Suppose a tenant pays IDR 30 million on 1 February. The agreement specifies IDR 10 million monthly rent, with February and March paid up front, plus a refundable security deposit of IDR 10 million. This simplified operating lease example assumes level rent, shows the deposit at face value and excludes tax. [IFRS Interpretations Committee explanation of operating lease income](https://www.ifrs.org/news-and-events/updates/ifric/2022/ifric-update-september-2022/)
 
-Now assume the April rent of IDR 10 million is due in full and the tenant pays IDR 8 million. If the remaining IDR 2 million is still owed under the agreement, keep it in receivables and hand it to the person following up. Review arrears by tenant and due date. If collection becomes doubtful or both sides agree to a credit, document the facts for whoever prepares the accounts. This example gives the owner three figures to review at the end of April. They can see the month's rent, cash received and outstanding balance, and they can check the untouched deposit separately.
+In April the tenant pays only IDR 8 million. The agreement still requires IDR 10 million and the parties have agreed no deductions from the deposit. The bookkeeper can now show exactly what remains open. All amounts are in millions of rupiah.
+
+| Month | Cash received that month | Rent earned that month | Advance rent left | Refundable deposit held | Unpaid rent at month-end |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| February | 30 | 10 | 10 | 10 | 0 |
+| March | 0 | 10 | 0 | 10 | 0 |
+| April | 8 | 10 | 0 | 10 | 2 |
+
+Across the three months, cash receipts total IDR 38 million. Deduct the IDR 10 million deposit and add the IDR 2 million still due to reconcile to IDR 30 million of earned rent. The property manager follows up the April shortfall and keeps the deposit intact.
+
+If the tenant pays the remaining IDR 2 million in May, match that receipt to April’s open invoice. Otherwise May can show too much income while April still appears overdue. If the parties agree a credit instead, save the approval with the tenant ledger.
 
 ## Track repairs, improvements and shared costs
 
@@ -52,7 +64,7 @@ For larger jobs, keep the [contractor’s progress claims and approved variation
 
 ## Reconcile finance and owner movements separately
 
-Keep a schedule for each shareholder advance, loan or capital contribution. Record who provided the funds, the currency and principal, the legal entity receiving them and the evidence of the arrangement. Track any interest or fees separately and reconcile the remaining loan balance to statements and repayments. When the owner pays a business cost personally, keep both the cost evidence and the record of how it was funded. A later reimbursement should reconcile to the original amount owed. If an amount is formally contributed as capital, retain the corporate records supporting that classification.
+Keep a schedule for each shareholder advance, loan or capital contribution. Record who provided the funds, the currency and principal, the legal entity receiving them and the evidence of the arrangement. Track any interest or fees separately and reconcile the remaining loan balance to statements and repayments. When the [owner pays a business cost personally](/blog/foundations/pt-pma-director-reimbursement-bali), keep both the cost evidence and the record of how it was funded. A later reimbursement should reconcile to the original amount owed. If an amount is formally contributed as capital, retain the corporate records supporting that classification.
 
 Use a monthly report that shows both how the property performed and how its cash moved. The performance view can show earned rent, costs incurred for that period and noncash expenses such as applicable depreciation. The cash movement view tracks rent received, supplier payments, improvements, loan principal repayments and transfers to or from owners. It should also explain the amounts held for deposits and the bills due before the next likely rent receipt. An owner deciding on a distribution or loan repayment needs the bank position and the commitments behind it, plus any approvals or restrictions that apply.
 
@@ -70,4 +82,6 @@ If you sell the investment, assign a lease or hand the property back at expiry, 
 
 Keep an indexed file with the acquisition or lease evidence, spending and improvement schedules, monthly rent roll, bank reconciliations, owner and loan schedules, and the last agreed balances for tenants and service providers. The rent roll should show each tenant and the rental period, agreed charges, payments and arrears. Check that the closing cash and balances tie to the ledger before a new manager, buyer or accountant takes over. If a tenant disputes repairs or a lender keeps back a balance pending a final document, put the amount, owner and expected resolution date on a handover list.
 
-Start with the signed paperwork, the most recent month of bank transactions and the rent and deposit schedules. Select one property and trace a rent payment, an improvement and an owner movement from the bank to the supporting document and through the books. Use the gaps you find to set a routine for your next close. A good first discussion with a bookkeeper covers how many properties and entities are involved, what evidence you already have and who currently keeps track of tenant balances. [Lumara’s bookkeeping and monthly closing scope](https://lumara.id/services#bookkeeping)
+Start with the signed paperwork, the most recent month of bank transactions and the rent and deposit schedules. Select one property and trace a rent payment, an improvement and an owner movement from the bank to the supporting document and through the books. Use the gaps you find to set a routine for your next close.
+
+For a [rental bookkeeping enquiry](https://lumara.id/contact), include the number of properties and entities, who collects rent and the last month you reconciled deposits. Keep tenant names, leases and bank records for a secure handover. [See Lumara’s bookkeeping and monthly closing scope](https://lumara.id/services#bookkeeping)

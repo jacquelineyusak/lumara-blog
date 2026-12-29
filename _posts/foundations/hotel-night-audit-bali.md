@@ -9,6 +9,8 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
+For a hotel night audit, match each outlet check to the payment split, room posting and hotel business date. Check late card receipts against the terminal’s calendar date. Before checkout, confirm that any manual correction appears once on the final guest account and that the next shift knows what remains open.
+
 At 12.12 am a guest signs a restaurant bill for IDR 620,000. A card receipt for IDR 200,000 is stapled to it. The front desk has already put IDR 620,000 on the guest’s room. In a few hours the guest will check out for an early flight.
 
 Before the night audit ends, **match the signed amount charged to the room with the guest’s account**. In this case the guest owes the hotel another IDR 420,000 for dinner. The restaurant still sold IDR 620,000 of food and drinks.
@@ -44,6 +46,10 @@ The guest account, also called a folio, had an unpaid balance of IDR 1,800,000 b
 The authorised supervisor corrects the dinner entry and keeps the original posting reference, the reason and the approval. The restaurant keeps the full sale. Its card payment will go through the usual bank reconciliation. Refunding the card would undo a valid payment.
 
 If your systems exchange room charges, check the queue of unsent restaurant bills before making a manual entry. A later retry could post the same charge again. [Oracle’s room charge guide](https://docs.oracle.com/en/industries/food-beverage/simphony/simcg/c_opera_connection.htm) describes how a restaurant can send all or part of a bill to a room.
+
+### What if the automatic posting arrives after the correction?
+
+If the system sends a second IDR 420,000 for R86, the guest’s balance rises from IDR 3,420,000 to IDR 3,840,000. Look for two entries with the same restaurant reference. Have the supervisor confirm which entry to reverse and save both posting references. The original IDR 200,000 card payment still belongs on the restaurant’s settlement list.
 
 ## Leave the morning team a short exception list
 

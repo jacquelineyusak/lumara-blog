@@ -11,11 +11,11 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-At the end of August, two Bali lighting shops have sold exactly IDR 4.8 billion of goods between them. The Seminyak manager thinks the company has to start adding VAT tomorrow. The Denpasar manager thinks each shop still has plenty of room under the limit.
+Indonesia’s ordinary VAT registration threshold applies to the company’s combined qualifying supplies across its outlets. The requirement arises when those supplies **exceed IDR 4.8 billion in a financial year**. At exactly IDR 4.8 billion, the company is still within the threshold. [Indonesia’s small business VAT threshold, Article 1 as amended by Regulation 197/2013](https://pajak.go.id/id/peraturan/Ar1Pv04leX-197-pmk-03-2013)
 
-The two shops belong to one company. **The company combines its qualifying sales, and the ordinary registration requirement arises when the total exceeds IDR 4.8 billion in a financial year.** Reaching that amount exactly leaves the business at the limit. [Indonesia’s small business VAT threshold, Article 1 as amended by Regulation 197/2013](https://pajak.go.id/id/peraturan/Ar1Pv04leX-197-pmk-03-2013)
+Two Bali lighting shops have sold exactly IDR 4.8 billion of goods between them by the end of August. They belong to the same company. An additional qualifying sale would put that company over the limit. When would each shop start charging VAT?
 
-## Find the sale that takes the company over the limit
+## Which sale takes the company over the limit?
 
 This fictional retailer has a January to December financial year. It has yet to register for Indonesian VAT (*PPN*). Its adviser confirms that all the lighting sales in this example count as supplies of taxable goods and that the ordinary threshold applies.
 
@@ -32,9 +32,19 @@ On 2 September the Denpasar shop delivers and invoices a lighting order for IDR 
 
 A bank export alone would miss the order. It could also show card or [QRIS settlements after processing fees](/blog/foundations/qris-settlement-reconciliation-bali). Use the sales records to measure gross supplies and reconcile collections separately.
 
+### What if an online sale appears in two reports?
+
+Suppose the August online report shows another IDR 45 million in lighting orders. Simply adding that export to the outlet totals would put sales at IDR 4.845 billion in August. The bookkeeper checks the order numbers before changing the registration plan.
+
+- Seminyak’s till already includes IDR 25 million of the online orders.
+- Denpasar’s till already includes the other IDR 20 million.
+- The online report adds no new sales. The company first crosses the threshold in September.
+
+If both tills had missed even one qualifying August sale in that export, the company would have crossed the threshold in August. Save the order references alongside the reconciliation so a reviewer can reproduce the first month over the limit.
+
 ## When should the company register and start charging VAT?
 
-*Pengusaha Kena Pajak* (PKP) is the status of a business registered for VAT. For a company applying on time under the ordinary timetable, [Ministry of Finance Regulation 164/2023, Articles 17–18](https://jdih.kemenkeu.go.id/api/download/a99b8e80-9694-46ab-8de1-63c2484aa636/2023pmkeuangan164.pdf#page=16) sets two dates.
+*Pengusaha Kena Pajak* (PKP) is the status of a business registered for VAT. For a company applying on time under the ordinary timetable, [Ministry of Finance Regulation 164/2023, Articles 17–18](https://jdih.kemenkeu.go.id/api/download/a99b8e80-9694-46ab-8de1-63c2484aa636/2023pmkeuangan164.pdf#page=16) sets two dates. The illustration assumes these rules still apply to the example year. Confirm the applicable timetable and effective date before changing what customers pay.
 
 | Decision | Rule | Lighting company |
 | --- | --- | --- |
@@ -63,4 +73,4 @@ At each [month-end close](/blog/foundations/pt-pma-month-end-close-checklist), r
 
 After registration, add [supplier VAT invoice checks](/blog/tax-and-reporting/input-vat-invoice-checks-indonesia) to the [monthly accountant checklist](https://lumara.id/checklist/monthly-accountant).
 
-To [discuss a PKP turnover review with Lumara](https://lumara.id/contact), tell us your year-end, outlets, sales channels and approximate sales to date. We can agree which totals to reconcile and whether the quote also covers registration support or monthly reporting.
+To [discuss a PKP turnover review with Lumara](https://lumara.id/contact), tell us your year-end, outlets, sales channels and approximate sales to date. A summary is enough for a quote. Keep customer lists and tax identifiers private until you agree a secure way to share them.

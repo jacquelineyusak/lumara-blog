@@ -9,9 +9,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-During a trial run of new bookkeeping software, the accounts team enters an expected payment of IDR 9 million. The new customer statement shows only IDR 6 million due. If the team went live today, it could end up offering a refund to a customer who paid the right amount.
+To switch bookkeeping software with unpaid invoices, close the old books on an agreed date. Match each customer, supplier and invoice reference to its opening balance in the new system. Rehearse a full receipt and a part payment in a test copy before anyone sends reminders or releases payments.
 
-**Check the opening invoices one by one.** In this example, two customer references were swapped during the move. The total owed to the company was right in both systems.
+During a trial run a Bali supplier enters an expected payment of IDR 9 million. The new customer statement shows only IDR 6 million due. Two customer references have been swapped, even though both systems agree on the total owed to the company.
 
 ## Choose the last day in the old books
 
@@ -54,9 +54,15 @@ The bank opens at IDR 30 million. Hotel A pays A19 in full. The company then pay
 
 With the original import, only IDR 6 million of Hotel A’s payment would have matched its balance. The corrected file accounts for the full payment and leaves B22 open for the right customer.
 
+## What if a credit note arrives after the rehearsal?
+
+Suppose the old bookkeeper confirms a September credit of IDR 2 million against Hotel B’s B22 after the first test. Keep a copy of the original export and record the approved change. The revised B22 balance is IDR 4 million. Total opening receivables fall from IDR 15 million to IDR 13 million.
+
+Repeat the rehearsal from that revised opening file. Hotel A still pays IDR 9 million and the bank still ends at IDR 38 million. Only Hotel B’s IDR 4 million remains on the [receivables ageing report](/blog/foundations/accounts-receivable-ageing-bali). If the opening balance already includes the credit, importing it again would incorrectly reduce B22 to IDR 2 million.
+
 ## Decide whether to switch
 
-The owner signs off once both test files agree on individual balances and the team can retrieve the supporting documents. If a difference remains, keep the old system as the working record until you resolve it and agree a new cut-off.
+The owner signs off once both test files agree on individual balances and the team can retrieve the supporting documents. Keep the version number of the approved export with the sign-off. If a difference remains, keep the old system as the working record until you resolve it and agree a new cut-off.
 
 Start the live file with the approved opening figures. Check the first bank import for September entries already in the old books. Match the actual October payments to bank references and keep the rehearsal entries out of the live ledger.
 

@@ -11,9 +11,9 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-The producer of a catalogue shoot in Bali sends finance a budget with one line for “studio and equipment hire” at IDR 30 million. The bookkeeper asks for the two contracts before setting up the payments. One gives the company use of a building. The other lets it take a camera kit anywhere on the island.
+For an Indonesian company renting an empty studio and separately hiring cameras, check what each contract supplies. In this Bali example, final PPh 4(2) covers the building and related security charge. PPh 23 covers the independent camera rental. The company withholds IDR 2.6 million on a gross IDR 30 million budget.
 
-In this example, **PPh 4(2) applies to the studio and its related building charges. PPh 23 applies to the separately hired camera kit.** The two rental payments have different recipients, different tax calculations and different amounts to transfer.
+The producer’s budget has just one line for studio and equipment hire. The bookkeeper asks for the two contracts. One gives the company use of a building. The other lets it take a camera kit anywhere on the island.
 
 ## What did each supplier agree to provide?
 
@@ -49,7 +49,13 @@ The producer checks the kit list and return date against C-16. If the supplier a
 | Camera supplier, 2% | 5,000,000 | 100,000 | 4,900,000 |
 | **Total** | **30,000,000** | **2,600,000** | **27,400,000** |
 
-Applying 2% to the entire budget would have set aside just IDR 600,000. The director can trace the IDR 2 million shortfall to the studio invoice alone.
+Applying 2% to the entire budget would set aside only IDR 600,000. The director can trace the IDR 2 million shortfall to the studio invoice alone.
+
+### Can the total withholding be right if both transfers are wrong?
+
+Yes. Suppose the team calculates the correct IDR 2,600,000 but deducts all of it from the landlord and pays the camera supplier in full. The transfers would be IDR 22,400,000 and IDR 5,000,000. They still add up to IDR 27,400,000.
+
+The landlord would receive IDR 100,000 too little and the camera supplier IDR 100,000 too much. Before approving the bank file, match each proposed transfer plus its own withholding to that supplier’s gross invoice. A check against the overall budget would miss both errors.
 
 For each supplier, record the invoice reference, gross amount, withholding category, amount withheld, transfer reference and withholding certificate. Match the tax amounts to the payment and filing records for the relevant period. [DJP’s monthly reporting guidance for companies](https://www.pajak.go.id/id/wajib-pajak/badan/pelaporan/spt-masa-pph-pelaporan)
 
@@ -57,4 +63,4 @@ For each supplier, record the invoice reference, gross amount, withholding categ
 
 Ask whether the equipment is part of the facilities provided with the space, whether you can decline it and what the landlord would charge without it. Get the written scope and any itemised prices. If the agreement still gives a single price for a furnished studio, ask your adviser to review the package before assigning rates. The split in this example comes from two independent contracts.
 
-Use the [Bali commercial lease checklist](https://lumara.id/checklist/bali-commercial-lease) while negotiating the premises. To [discuss rental payments with Lumara](https://lumara.id/contact), tell us what you’re hiring, how many suppliers are involved and when payment is due. We can agree which invoices to reconcile and who will prepare the withholding records and monthly return.
+Use the [Bali commercial lease checklist](https://lumara.id/checklist/bali-commercial-lease) while negotiating the premises. To [discuss rental payments with Lumara](https://lumara.id/contact), tell us what you’re hiring, how many suppliers are involved and when payment is due. Keep the contracts and supplier tax numbers for a secure handover. We can agree who will reconcile the invoices, prepare the withholding records and handle the monthly return.
