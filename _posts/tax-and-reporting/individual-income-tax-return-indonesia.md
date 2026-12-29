@@ -46,7 +46,7 @@ The ordinary deadline is three months after the end of the tax year. For the cal
 | Assets held at year end | Bank and investment statements and records for personal property, vehicles or shares, including your stake in a company where applicable. |
 | Debts outstanding at year end | Loan and mortgage statements or other records that show the balance still owed at the end of the tax year. |
 
-Use the previous return as a starting point for the asset and debt lists. Compare it with this year’s purchases, disposals and loan balances. Include the income disclosures the form requires, including applicable final-tax income and income excluded from tax. DJP’s filing guidance describes the different reporting categories. [DJP guidance on annual return income categories](https://www.pajak.go.id/coretaxpedia/penghasilan-dalam-pelaporan-spt-tahunan-pph) · [DJP’s guide to pre-filled employment income and withholding records](https://www.pajak.go.id/media/panduan-lengkap-spt-tahunan-orang-pribadi-karyawan-v24082026-861eeb5f#page=9) · [DJP annual return guidance on year-end assets and liabilities](https://www.pajak.go.id/id/artikel/spt-tahunan-nihil-orang-pribadi-mitos-vs-fakta)
+Use the previous return as a starting point for the [asset and debt lists](https://www.pajak.go.id/media/panduan-lengkap-spt-tahunan-orang-pribadi-karyawan-v24082026-861eeb5f#page=22). Compare it with this year’s purchases, disposals and loan balances. Include the income disclosures the form requires, including applicable final-tax income and income excluded from tax. DJP’s filing guidance describes the different reporting categories. [DJP guidance on annual return income categories](https://www.pajak.go.id/coretaxpedia/penghasilan-dalam-pelaporan-spt-tahunan-pph) · [DJP’s guide to pre-filled employment income and withholding records](https://www.pajak.go.id/media/panduan-lengkap-spt-tahunan-orang-pribadi-karyawan-v24082026-861eeb5f#page=9)
 
 ## Illustrative example of a PT PMA director preparing a personal return
 
@@ -72,7 +72,7 @@ If you need to check a salary or director payment against the company’s accoun
 
 ### Do I need to file if my employer already withheld PPh 21?
 
-Your filing obligation depends on your individual circumstances. If you are required to file, use the employer’s withholding slip to report the employment income and substantiate the withholding. A fully withheld salary may leave no balance to pay, while income from more than one job or additional sources can change the annual result. [DJP guidance on returns with no balance due](https://www.pajak.go.id/id/artikel/spt-tahunan-nihil-orang-pribadi-mitos-vs-fakta) · [DJP’s guide to pre-filled employment income and withholding records](https://www.pajak.go.id/media/panduan-lengkap-spt-tahunan-orang-pribadi-karyawan-v24082026-861eeb5f#page=9)
+Your filing obligation depends on your individual circumstances. If you are required to file, use the employer’s withholding slip to report the employment income and substantiate the withholding. A fully withheld salary may leave no balance to pay, while income from more than one job or additional sources can change the annual result. [DJP employee guide to withholding and annual tax balances, pages 9 and 15–17](https://www.pajak.go.id/media/panduan-lengkap-spt-tahunan-orang-pribadi-karyawan-v24082026-861eeb5f#page=15)
 
 ### What if I changed jobs during the year?
 
@@ -84,7 +84,7 @@ An employee with no business or independent professional activity may qualify. S
 
 ### Does tax paid abroad automatically reduce my Indonesian tax?
 
-Foreign tax may qualify for an Indonesian tax credit subject to the rules for the income and jurisdiction. Keep the income statement and proof of the foreign tax, and ask your adviser to check the amount that may be credited and any effect of the relevant treaty. [Indonesian Income Tax Law, Article 24](https://static.pajak.go.id/sites/default/files/2023-05/SDSN_2023_3.0.pdf.pdf) · [DJP guidance on tax credits](https://www.pajak.go.id/id/kredit-pajak)
+Foreign tax may qualify for an Indonesian tax credit subject to the rules for the income and jurisdiction. Keep the income statement and proof of the foreign tax, and ask your adviser to check the amount that may be credited and any effect of the relevant treaty. [Indonesian Income Tax Law, Article 24](https://static.pajak.go.id/sites/default/files/2023-05/SDSN_2023_3.0.pdf.pdf) · [Ministry of Finance Regulation 192/PMK.03/2018, Articles 6 and 8](https://jdih.kemenkeu.go.id/api/download/c3a1e914-b4c4-4cd2-84c0-bc3414336e2a/192~PMK.03~2018Per.pdf#page=7)
 
 ### What happens if I moved to or from Indonesia partway through the year?
 

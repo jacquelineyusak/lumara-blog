@@ -26,7 +26,7 @@ This guide is for private-sector employers in Indonesia, including foreign-inves
 
 For employees who stay through the end of the year, December is the final tax period. For an employee who stops working earlier, use their departure month. Make the final-period calculation for each employee and prepare the corresponding withholding certificate, or *bukti potong*. [PMK 168/2023, Annex I](https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf) · [DJP reporting rule PER-11/PJ/2025 as amended by PER-12/PJ/2026, Articles 6–7](https://pajak.go.id/id/peraturan/yNdK4DJlB8-per-12-pj-2026)
 
-Older payroll records and guides may call the certificate **1721-A1**. Current Directorate General of Taxes (DJP) rules call the private-sector permanent employee certificate **BPA1**, which you may see as **BP A1** in Coretax DJP. It records employment income and the tax position the employee can use when preparing their own annual income tax return. [Former 1721-A1 procedure, PER-2/PJ/2024](https://www.pajak.go.id/id/peraturan/bentuk-dan-tata-cara-pembuatan-bukti-pemotongan-pajak-penghasilan-pasal-21-danatau-pajak) · [Current DJP rule, PER-12/PJ/2026](https://pajak.go.id/id/peraturan/yNdK4DJlB8-per-12-pj-2026) · [DJP instructions for finding withholding certificates in Coretax](https://pajak.go.id/id/coretaxpedia/unduh-bukti-potong)
+Older payroll records and guides may call the certificate **1721-A1**. Current Directorate General of Taxes (DJP) rules call the private-sector permanent employee certificate **BPA1**, which you may see as **BP A1** in Coretax DJP. It records employment income and the tax position the employee can use when preparing their own annual income tax return. [Former Form 1721-A1, annex to PER-2/PJ/2024](https://static.pajak.go.id/sites/default/files/Lampiran_PER02PJ2024.pdf#page=4) · [Current DJP rule, PER-12/PJ/2026](https://pajak.go.id/id/peraturan/yNdK4DJlB8-per-12-pj-2026) · [DJP instructions for finding withholding certificates in Coretax](https://pajak.go.id/id/coretaxpedia/unduh-bukti-potong)
 
 ## How the final-period calculation works
 
@@ -69,7 +69,7 @@ The ordinary remittance and monthly filing deadlines can move to the next workin
 
 ### Is BPA1 the same document employees used to call 1721-A1?
 
-BPA1 serves the role that 1721-A1 served for private-sector permanent employees. For current Coretax reporting, look for **BP A1** or **BPA1**. When checking an older certificate, use the period on the document to identify the rules and form that applied. [Former 1721-A1 procedure, PER-2/PJ/2024](https://www.pajak.go.id/id/peraturan/bentuk-dan-tata-cara-pembuatan-bukti-pemotongan-pajak-penghasilan-pasal-21-danatau-pajak) · [Current DJP rule, PER-12/PJ/2026](https://pajak.go.id/id/peraturan/yNdK4DJlB8-per-12-pj-2026)
+BPA1 serves the role that 1721-A1 served for private-sector permanent employees. For current Coretax reporting, look for **BP A1** or **BPA1**. When checking an older certificate, use the period on the document to identify the rules and form that applied. [Former Form 1721-A1, annex to PER-2/PJ/2024](https://static.pajak.go.id/sites/default/files/Lampiran_PER02PJ2024.pdf#page=4) · [Current DJP rule, PER-12/PJ/2026](https://pajak.go.id/id/peraturan/yNdK4DJlB8-per-12-pj-2026)
 
 ### Does a permanent employee need a BPA1 if their tax is zero?
 
@@ -85,7 +85,7 @@ In Coretax DJP, the employee can open *Bukti Potong Saya* under *Portal Saya* an
 
 ### Does a payroll refund mean the employee's annual return will show a refund?
 
-The payroll refund settles excess withholding from that employer. The employee works out their overall tax position in their annual return using all relevant income and credits. A change of employer or other income can change the result. [PMK 168/2023, Article 21](https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf) · [DJP guidance on overwithholding and the individual return](https://pajak.go.id/id/artikel/di-formulir-1721-a1-lebih-potong-belum-tentu-spt-anda-lebih-bayar)
+The payroll refund settles excess withholding from that employer. The employee works out their overall tax position in their annual return using all relevant income and credits. A change of employer or other income can change the result. [PMK 168/2023, Article 21](https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf) · [DJP employee guide to annual income, tax credits and balances, pages 15–17](https://www.pajak.go.id/media/panduan-lengkap-spt-tahunan-orang-pribadi-karyawan-v24082026-861eeb5f#page=15)
 
 ## Get help closing your year-end payroll
 

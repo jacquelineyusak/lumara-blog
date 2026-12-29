@@ -30,7 +30,7 @@ Use these columns in a spreadsheet or shared task list:
 | Payment and submission status | Separate progress fields and references |
 | Evidence | A link to the final working file and acknowledgement |
 
-DJP’s [official Coretax resource page](https://www.pajak.go.id/id/reformdjp/coretax) links to guidance for registration, payments and tax reporting. It also notes that guidance can change. Use the relevant current source for the obligation you are recording, rather than treating an old screenshot or a calendar copied from another company as confirmation.
+Start with [DJP’s table of monthly payment and filing deadlines](https://pajak.go.id/id/coretaxpedia/batas-waktu-pelaporan-pembayaran). Check the rules for your specific obligation and period before adding a date to the calendar.
 
 ## Work backwards from the verified date
 

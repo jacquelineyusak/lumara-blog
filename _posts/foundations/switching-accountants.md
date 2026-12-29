@@ -42,7 +42,7 @@ For a simple example, an unpaid supplier balance should be supported by an invoi
 
 Inventory the systems involved, the account owner and the level of access required. Use the systems’ supported access or authorization process and confirm the business retains appropriate control. Do not email passwords in a shared spreadsheet. Remove obsolete access when the handover is complete and responsibilities have been confirmed.
 
-For Indonesian tax-system access, refer to the account-role guidance linked from the [official DJP Coretax resource page](https://www.pajak.go.id/id/reformdjp/coretax), and confirm the appropriate arrangement for the company.
+Use [DJP’s guide to delegating Coretax access](https://pajak.go.id/id/coretaxpedia/ketentuan-pendelegasian-wewenang) to check which permissions the outgoing accountant still holds and which the new accountant needs.
 
 ## Review the first handover together
 

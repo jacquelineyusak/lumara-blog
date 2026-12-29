@@ -31,7 +31,7 @@ PPN applies to certain transactions involving taxable goods and services. A busi
 | Output VAT (*Pajak Keluaran*) | VAT due on relevant sales or other taxable supplies | Sales ledger, commercial invoices and the corresponding tax invoices |
 | Input VAT (*Pajak Masukan*) | VAT on purchases or other qualifying acquisitions that may give the business a credit | Purchase ledger, supporting documents and eligibility for the credit |
 
-Keep VAT separate from sales revenue in the ledger so the sales total and the tax collected can each be checked. A supplier’s commercial invoice helps explain the purchase. To support an input credit, check for a valid *Faktur Pajak* (VAT tax invoice) or an officially recognised equivalent, and confirm that the purchase meets the credit rules. [DJP guidance on output VAT](https://pajak.go.id/id/pajak-keluaran), [DJP Regulation PER-11/PJ/2025, Article 122](https://static.pajak.go.id/sites/default/files/lampiran/PER-11_PJ_2025_0.pdf)
+Keep VAT separate from sales revenue in the ledger so the sales total and the tax collected can each be checked. A supplier’s commercial invoice helps explain the purchase. To support an input credit, check for a valid *Faktur Pajak* (VAT tax invoice) or an officially recognised equivalent, and confirm that the purchase meets the credit rules. [VAT Law, Article 1, points 23–25 on tax invoices, input VAT and output VAT](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=270), [DJP Regulation PER-11/PJ/2025, Article 122](https://static.pajak.go.id/sites/default/files/lampiran/PER-11_PJ_2025_0.pdf#page=102)
 
 ## Who needs to check PKP status?
 
@@ -45,7 +45,7 @@ Businesses with several income streams should classify each one. For example, fo
 2. **Issue the required tax invoice.** Check the invoice timing and customer details, and match each tax invoice to the sale it supports.
 3. **Review purchase VAT.** Match supplier tax invoices or recognised equivalents to recorded purchases. Flag missing or inaccurate documents and mark credits that need an eligibility check.
 4. **Reconcile and calculate.** Compare the VAT working papers with the sales and purchases in the ledger. Review adjustments such as returns or cancelled invoices before you work out the balance.
-5. **Pay and report.** Arrange any payment due and file the applicable return. Keep the final calculation, related evidence and filing receipt together. [DJP Regulation PER-11/PJ/2025 on tax invoices and VAT reporting](https://static.pajak.go.id/sites/default/files/lampiran/PER-11_PJ_2025_0.pdf), [DJP guidance for monthly returns in Coretax](https://pajak.go.id/reformdjp/coretax-spt/)
+5. **Pay and report.** Arrange any payment due and file the applicable return. Keep the final calculation, related evidence and filing receipt together. [DJP Regulation PER-11/PJ/2025 on tax invoices and VAT reporting](https://static.pajak.go.id/sites/default/files/lampiran/PER-11_PJ_2025_0.pdf), [DJP’s guide to preparing a monthly VAT return in Coretax](https://pajak.go.id/id/coretaxpedia/cara-buat-spt-masa-ppn)
 
 ### Illustrative example of a business servicing café equipment
 
@@ -83,7 +83,7 @@ A commercial invoice sets out what the customer owes for the sale. A *Faktur Paj
 
 ### Can a business claim input VAT on all purchases?
 
-Only eligible input VAT can be credited. Review the business purpose of each purchase, the supplier’s tax invoice or equivalent document and the rules for the types of sales the purchase supports. A company with a mix of supplies that carry different VAT treatments may need a separate check on shared costs. [VAT Law Article 9 as amended by Law 7/2021](https://jdih.kemenkeu.go.id/dok/uu-7-tahun-2021), [DJP input VAT guidance](https://www.pajak.go.id/id/pajak-masukan)
+Only eligible input VAT can be credited. Review the business purpose of each purchase, the supplier’s tax invoice or equivalent document and the rules for the types of sales the purchase supports. A company with a mix of supplies that carry different VAT treatments may need a separate check on shared costs. [VAT Law Article 9 as amended by Law 7/2021](https://jdih.kemenkeu.go.id/dok/uu-7-tahun-2021), [Ministry of Finance Regulation 186/PMK.03/2022, Articles 2–4 on input VAT for mixed supplies](https://jdih.kemenkeu.go.id/dok/186-pmk-03-2022)
 
 ### Does a PKP need to file a return in a month with no sales?
 

@@ -24,7 +24,7 @@ The *Surat Pemberitahuan Tahunan Pajak Penghasilan Badan* (SPT Tahunan PPh Badan
 
 ## Who files an Indonesian corporate income tax return?
 
-An Indonesian company subject to the corporate filing obligation, including a PT PMA, files a return in the company’s name. Its annual tax calculation is separate from the [personal income tax returns](/blog/tax-and-reporting/individual-income-tax-return-indonesia) of its directors or shareholders. A company with an active tax registration generally still files when it has no operations or when its calculation shows no balance to pay. If operations have ceased, confirm the company’s status with Indonesia’s Directorate General of Taxes (DJP) and the filing obligations for the relevant period. [DJP Regulation PER-3/PJ/2026, Articles 3–4](https://pajak.go.id/id/peraturan/XD3LOZQlkm-per-3-pj-2026) · [DJP guidance for inactive businesses with active tax registration](https://pajak.go.id/id/berita/bersama-ta-radio-pajak-jateng-ii-ingatkan-pelaporan-spt-badan)
+An Indonesian company subject to the corporate filing obligation, including a PT PMA, files a return in the company’s name. Its annual tax calculation is separate from the [personal income tax returns](/blog/tax-and-reporting/individual-income-tax-return-indonesia) of its directors or shareholders. A company with an active tax registration generally still files when it has no operations or when its calculation shows no balance to pay. If operations have ceased, confirm the company’s status with Indonesia’s Directorate General of Taxes (DJP) and the filing obligations for the relevant period. [DJP Regulation PER-3/PJ/2026, Articles 2–3 and 20](https://pajak.go.id/id/peraturan/XD3LOZQlkm-per-3-pj-2026) · [DJP guidance on inactive status and filing obligations](https://pajak.go.id/id/coretaxpedia/pengajuan-status-nonaktif)
 
 ## What does a corporate tax return quote cover?
 
@@ -36,7 +36,7 @@ Suppose two bank payments are still unmatched at year-end. When you [compare cor
 
 ## When is the corporate annual return due?
 
-The standard filing deadline is **four months after the end of the tax year**, or after the end of the part-year when a return is required for a part of a tax year. For the usual January–December tax year, the ordinary deadline is **30 April of the following year**. For a company using a tax year that ends on 30 June, the ordinary deadline is 31 October. Use the tax year that applies to the Indonesian company when setting its filing calendar, including when its foreign parent works to a different reporting cycle. [DJP Regulation PER-3/PJ/2026, Article 4](https://pajak.go.id/id/peraturan/XD3LOZQlkm-per-3-pj-2026) · [DJP filing deadlines](https://pajak.go.id/id/batas-waktu-lapor)
+The standard filing deadline is **four months after the end of the tax year**, or after the end of the part-year when a return is required for a part of a tax year. For the usual January–December tax year, the ordinary deadline is **30 April of the following year**. For a company using a tax year that ends on 30 June, the ordinary deadline is 31 October. Use the tax year that applies to the Indonesian company when setting its filing calendar, including when its foreign parent works to a different reporting cycle. [DJP Regulation PER-3/PJ/2026, Article 4](https://pajak.go.id/id/peraturan/XD3LOZQlkm-per-3-pj-2026) · [General Tax Provisions Law, Article 3(3)(c)](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=18)
 
 If the financial statements or their audit are unfinished, a company may be eligible for up to two additional months to file. It must submit a valid extension notice before the ordinary deadline with the reason, provisional accounts and a provisional tax calculation. Include evidence of payment for a provisional shortfall and an auditor’s statement where applicable. Check the status of the notice and the revised date before relying on an extension. [DJP Regulation PER-3/PJ/2026, Articles 5–6](https://pajak.go.id/id/peraturan/XD3LOZQlkm-per-3-pj-2026) · [DJP guide to corporate extensions in Coretax](https://www.pajak.go.id/coretaxpedia/pemberitahuan-perpanjangan-spt-tahunan-pph-badan)
 
@@ -52,9 +52,9 @@ Gather any records that affect the treatment of a material item. For a foreign-o
 
 ### Check credits and any PPh 29 balance
 
-Compare the income tax due for the year with the credits the company can substantiate. Typical records include validated payments for [PPh 25 instalments](/blog/tax-and-reporting/pph-25-corporate-income-tax-instalments-indonesia) and eligible withholding certificates for tax deducted by customers from the company’s income. Match the taxpayer, tax year and amount to the supporting documents before using the credit. A supplier withholding slip that your company issued records tax withheld from that supplier. [DJP guide to income tax credits](https://www.pajak.go.id/id/kredit-pajak)
+Compare the income tax due for the year with the credits the company can substantiate. Typical records include validated payments for [PPh 25 instalments](/blog/tax-and-reporting/pph-25-corporate-income-tax-instalments-indonesia) and eligible withholding certificates for tax deducted by customers from the company’s income. Match the taxpayer, tax year and amount to the supporting documents before using the credit. A supplier withholding slip that your company issued records tax withheld from that supplier. [Indonesian Income Tax Law, Article 28(1)](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=247)
 
-A shortfall after eligible credits is Article 29 income tax, or *Pajak Penghasilan Pasal 29* (PPh 29). Under the ordinary rule, pay the balance before filing and by the applicable deadline, then save the validated payment evidence. The calculation can also result in a nil balance or show an overpayment. [Indonesian Income Tax Law, Articles 28–29](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf) · [DJP guide to income tax credits](https://www.pajak.go.id/id/kredit-pajak)
+A shortfall after eligible credits is Article 29 income tax, or *Pajak Penghasilan Pasal 29* (PPh 29). Under the ordinary rule, pay the balance before filing and by the applicable deadline, then save the validated payment evidence. The calculation can also result in a nil balance or show an overpayment. [Indonesian Income Tax Law, Articles 28A and 29](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=248)
 
 ### Submit through Coretax and save the receipt
 
@@ -66,7 +66,7 @@ Save the *Bukti Penerimaan Elektronik* (BPE), the electronic filing acknowledgem
 
 A PT PMA that imports and sells fit-out supplies closes its books on 31 December. The finance manager reconciles the depreciation on its warehouse equipment to the tax calculation and checks which [PPh 23 certificates](/blog/tax-and-reporting/pph-23-withholding-certificate-indonesia) relate to amounts customers withheld from the company’s income. The manager matches each PPh 25 instalment to a validated payment for that tax year and records those credits in the return.
 
-The calculation leaves a PPh 29 balance. The company pays it before the authorised person files the return, then keeps the BPE with the final return and the payment evidence. The directors can trace the amount paid back to the calculation, and the preparer has a clear record for next year. [DJP guide to income tax credits](https://www.pajak.go.id/id/kredit-pajak) · [DJP annual Coretax guidance](https://pajak.go.id/id/lapor-tahunan)
+The calculation leaves a PPh 29 balance. The company pays it before the authorised person files the return, then keeps the BPE with the final return and the payment evidence. The directors can trace the amount paid back to the calculation, and the preparer has a clear record for next year. [Indonesian Income Tax Law, Article 29](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=249) · [DJP instructions for paying and filing a corporate return in Coretax](https://pajak.go.id/id/coretaxpedia/lapor-spt-tahunan-badan)
 
 If your closed accounts, tax credit records and Coretax figures disagree, Lumara can help reconcile them and identify what needs to be resolved before filing. [Lumara tax reporting services](https://lumara.id/services#tax-reporting)
 
@@ -86,15 +86,15 @@ If your closed accounts, tax credit records and Coretax figures disagree, Lumara
 
 ### Does a PT PMA with a loss or no revenue still have to file?
 
-An active corporate taxpayer generally still files an annual return. The company should reconcile its accounts and report its tax position even when it has no tax balance to pay. If the company has ceased operations or DJP has changed its tax status, confirm the requirements for the period before closing the filing task. [DJP guidance on active tax registration](https://pajak.go.id/id/berita/bersama-ta-radio-pajak-jateng-ii-ingatkan-pelaporan-spt-badan)
+An active corporate taxpayer generally still files an annual return. The company should reconcile its accounts and report its tax position even when it has no tax balance to pay. If the company has ceased operations or DJP has changed its tax status, confirm the requirements for the period before closing the filing task. [DJP Regulation PER-3/PJ/2026, Articles 2–3 and 20](https://pajak.go.id/id/peraturan/XD3LOZQlkm-per-3-pj-2026) · [DJP guidance on filing a corporate return with no balance due](https://pajak.go.id/id/coretaxpedia/lapor-spt-tahunan-badan)
 
 ### Which documents should we have ready?
 
-Start with the financial statements, trial balance and fiscal reconciliation. Add the relevant schedules, withholding certificates, validated instalment receipts and evidence for significant adjustments. Check which disclosures are required if the company has related-party transactions, and obtain any missing records while there is time to review them. [DJP corporate return schedules and guidance](https://pajak.go.id/id/lapor-tahunan)
+Start with the financial statements, trial balance and fiscal reconciliation. Add the relevant schedules, withholding certificates, validated instalment receipts and evidence for significant adjustments. Check which disclosures are required if the company has related-party transactions, and obtain any missing records while there is time to review them. [DJP Regulation PER-11/PJ/2025, corporate return schedules in Articles 85–86](https://static.pajak.go.id/sites/default/files/lampiran/PER-11_PJ_2025_0.pdf#page=72)
 
 ### How do PPh 25 and PPh 29 fit together?
 
-PPh 25 instalments are payments made during the year which generally count as credits for that tax year. PPh 29 is the balance that remains when annual income tax exceeds eligible credits. When the ordinary payment rule applies, the company settles that balance before it files the annual return. [DJP guide to income tax credits](https://www.pajak.go.id/id/kredit-pajak)
+PPh 25 instalments are payments made during the year which generally count as credits for that tax year. PPh 29 is the balance that remains when annual income tax exceeds eligible credits. When the ordinary payment rule applies, the company settles that balance before it files the annual return. [Indonesian Income Tax Law, Articles 28–29](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=247)
 
 ### Can we file later if the audit is unfinished?
 
