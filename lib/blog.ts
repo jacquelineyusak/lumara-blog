@@ -4,6 +4,7 @@ import matter from "gray-matter";
 import { remark } from "remark";
 import remarkGfm from "remark-gfm";
 import remarkHtml from "remark-html";
+import { publishedPosts } from "./publication";
 
 export type Author = { name: string; picture: string };
 export type Category = {
@@ -67,14 +68,7 @@ function readingTime(value: string) {
   return Math.max(2, Math.ceil(value.trim().split(/\s+/).length / 190));
 }
 
-export function publicationDate(value: string) {
-  // Publication dates start at midnight in Bali.
-  return new Date(`${value}T00:00:00+08:00`);
-}
-
-function published(value: string) {
-  return publicationDate(value) <= new Date();
-}
+export { publicationDate } from "./publication";
 
 function entries(directory: string) {
   if (!fs.existsSync(directory)) return [];
@@ -103,7 +97,7 @@ function readPost(filePath: string, category: Category | null): Post | null {
   const slug = path.basename(filePath, ".md");
   if (slug === categoryFile.replace(".md", "")) return null;
   const { data, content } = matter(fs.readFileSync(filePath, "utf8"));
-  if (typeof data.date !== "string" || !published(data.date)) return null;
+  if (typeof data.date !== "string") return null;
   const author = data.author as Record<string, unknown> | undefined;
   if (!author || typeof author.name !== "string" || typeof author.picture !== "string") return null;
   const coverImage = publicAsset(optionalText(data.coverImage) ?? defaultCoverImage);
@@ -150,7 +144,7 @@ export function getAllPosts() {
       }
     }
   }
-  return posts.sort((a, b) => b.date.localeCompare(a.date));
+  return publishedPosts(posts).sort((a, b) => b.date.localeCompare(a.date));
 }
 
 export function getHomepagePosts() { return getAllPosts(); }

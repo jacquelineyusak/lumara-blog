@@ -12,6 +12,8 @@ Two guests check out of a Bali villa on the last day of the month. One paid thro
 
 For a single-villa business, good bookkeeping explains what the villa earned and how much cash is available for operating bills. For multiple villas, it also shows which properties are carrying their costs. A management company has another job. It needs to account for what it earned under each agreement and explain what happened to the money it handled for each owner. The same reconciliation can supply much of the information for all three situations.
 
+If you also lease a villa to a long-term tenant, keep [rent and tenant deposits](/blog/tax-and-reporting/property-investment-records-bali) separate from guest bookings.
+
 ## Give every reservation an accounting record
 
 Start with a reservation register that covers platform and direct bookings. It can be a spreadsheet, an export from a property management system, or a report produced from both. Give each booking a stable reference and attach the channel, property, arrival and departure dates, and booking status. For direct bookings, use a reference that can also appear on the guest invoice and payment instructions. If a guest moves between two units, preserve the original reference and show how you allocated the amounts between properties.

@@ -26,6 +26,8 @@ _posts/
 
 The app includes topic archives, article pages, an RSS feed, a sitemap, robots metadata, and plain-text content indexes for assistants and search tools.
 
+You can link to a scheduled article with an ordinary inline Markdown link such as `[track prepaid class packs](/blog/foundations/wellness-bookkeeping-bali)`. Use words that read naturally on their own. Until the target's publication date in Bali, readers see only the label. The link appears as pages refresh after publication. Unknown article paths still fail the build check.
+
 ## Vercel deployment
 
 Create a Vercel project for this folder and deploy with the default Next.js settings. The included `vercel.json` keeps the build explicit.
