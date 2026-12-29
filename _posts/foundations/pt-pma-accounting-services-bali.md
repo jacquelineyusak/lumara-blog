@@ -178,3 +178,5 @@ You can start with a short description of your company, the Bali locations or pr
 - **Outstanding work.** The last LKPM receipt, upcoming renewals, previous-provider handover items and any tax or compliance correspondence you need to address.
 
 If you’ve just incorporated, we can discuss setting up the monthly routine. If you already have a team or provider, we can agree on a specific handover or a single service.
+
+If you’re comparing providers, see [what Lumara’s monthly PT PMA support can cover](https://lumara.id/pt-pma-accounting-bali).
