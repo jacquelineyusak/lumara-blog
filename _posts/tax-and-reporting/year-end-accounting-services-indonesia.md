@@ -27,7 +27,7 @@ Monthly bookkeeping records each month's transactions and resolves differences a
 | Filing and follow-up | A submitted return, proof of payment where applicable, the filing receipt, and any follow-up required |
 | Audit or corporate reporting support | Records your appointed public accountant can test, or financial information for the directors' annual report and the notary's filing |
 
-The company should agree who owns each step. If a bookkeeper hands over a ledger and a tax adviser finds a missing invoice, decide who updates the books, who checks the effect on the tax return, and who approves the final figures. This matters particularly when the parent company's finance team keeps its own ledger or when a new provider is taking over partway through the year. [Monthly close routine](/blog/foundations/monthly-rhythm) · [Accountant handover checklist](/blog/foundations/switching-accountants)
+When reviewing a [quote for the company’s annual tax return](/blog/tax-and-reporting/corporate-tax-return-quote-bali), check where the bookkeeper’s work ends and the tax adviser’s begins. If a bookkeeper hands over a ledger and a tax adviser finds a missing invoice, decide who updates the books, who checks the effect on the tax return, and who approves the final figures. This matters particularly when the parent company's finance team keeps its own ledger or when a new provider is taking over partway through the year. [Monthly close routine](/blog/foundations/monthly-rhythm) · [Accountant handover checklist](/blog/foundations/switching-accountants)
 
 ## How to close the books step by step
 

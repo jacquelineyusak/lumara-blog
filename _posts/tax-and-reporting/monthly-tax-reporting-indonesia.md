@@ -48,6 +48,8 @@ The timing and evidence differ across taxes. A PKP generally files a VAT return 
 
 A PT PMA pays staff wages and a bonus, receives a local company's invoice for managing bookings and agrees to pay an overseas consultant for a one-off project. Its finance team collects the payroll register and employee details for PPh 21, checks the substance of the local management contract for PPh 23 and reviews the consultant's contract and residence documents for PPh 26. The team also checks the company's PKP status, the VAT treatment of its own services and whether it has a PPh 25 instalment due. Each check starts with a different set of records, even when the transactions appear in the same bank statement.
 
+If a [villa company’s monthly accounting report](/blog/foundations/monthly-accounting-report-bali-villas) includes a guest deposit, give the preparer both the payment date and the dates of the stay.
+
 If several of these situations apply to your company, Lumara can help you agree which records to prepare each month and which calculations and filings to include in your scope. [Lumara tax reporting services](https://lumara.id/services#tax-reporting)
 
 ## What to hand over each month

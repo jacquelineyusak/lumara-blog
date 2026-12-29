@@ -32,6 +32,8 @@ If you’re [choosing an accountant in Bali](/blog/foundations/choosing-accounti
 
 Confirm who can sign for the company and who will file the return in Coretax. Agree who will send you the filed return and the [electronic filing receipt](https://www.pajak.go.id/id/coretaxpedia/bukti-penerimaan-elektronik-bpe-spt-tahunan) alongside any proof of payment.
 
+Suppose two bank payments are still unmatched at year-end. When you [compare corporate tax return quotes](/blog/tax-and-reporting/corporate-tax-return-quote-bali), ask each provider who would investigate those payments and whether the fee covers that work.
+
 ## When is the corporate annual return due?
 
 The standard filing deadline is **four months after the end of the tax year**, or after the end of the part-year when a return is required for a part of a tax year. For the usual January–December tax year, the ordinary deadline is **30 April of the following year**. For a company using a tax year that ends on 30 June, the ordinary deadline is 31 October. Use the tax year that applies to the Indonesian company when setting its filing calendar, including when its foreign parent works to a different reporting cycle. [DJP Regulation PER-3/PJ/2026, Article 4](https://pajak.go.id/id/peraturan/tata-cara-penyampaian-penerimaan-dan-pengolahan-surat-pemberitahuan-0) · [DJP filing deadlines](https://pajak.go.id/id/batas-waktu-lapor)

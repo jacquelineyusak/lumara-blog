@@ -40,6 +40,8 @@ Make a similar pass through money collected or paid in advance. If a client pays
 
 Pull separate lists of overdue customer invoices and supplier bills. Review disputes, credit notes and whether an amount scheduled to be paid is actually due. Keep significant equipment and fit-out purchases visible for an accounting review. A supplier invoice may cover an asset, maintenance on an existing item and several locations. Tag each component and save any breakdown before deciding how it enters the accounts. That same detail helps when the project manager later asks for actual costs by site.
 
+A [villa operator’s monthly report](/blog/foundations/monthly-accounting-report-bali-villas) can flag a deposit for next month’s stay alongside a repair bill the company still owes.
+
 ## Clear shareholder transactions and reconcile foreign currency
 
 Start with a separate schedule for each shareholder or related company that moves money with the PT PMA. Record the counterparty, currency, opening balance, new movements, and closing balance. Add the agreement or approval reference and identify expected settlement dates. If the same owner has two entities, match balances to the specific entity named in the documents. Ask the other side for its ledger or confirmation when amounts build up or the expected balances disagree.

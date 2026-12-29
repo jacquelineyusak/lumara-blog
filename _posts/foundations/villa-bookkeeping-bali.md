@@ -63,6 +63,8 @@ Before issuing owner statements, sum each owner’s activity from the opening ba
 
 Give owners a short explanation when cash and performance differ materially. An owner might see less cash this month because an adjustment for an earlier booking reduced a payout. The operating statement can show the current month’s stays and costs under the agreed reporting basis, while the owner funds statement explains the cash movement and remaining balance. Include the bank transfer reference with each remittance. If the owner receives platform transfers directly, obtain the agreed access to settlement reports so the owner can reconcile the records against their own account.
 
+In a [monthly report for two villas](/blog/foundations/monthly-accounting-report-bali-villas), the director should be able to trace the total held for owners back to each owner’s statement.
+
 ## Allocate the costs you need to run the villas
 
 Tag a cost to the property that incurred it wherever the source record allows. Laundry, guest supplies, utilities and minor repairs commonly have a location, service period and supplier on the invoice. A shared security contract or a staff member who covers several villas may need a consistent allocation. Choose a basis that reflects the cost. A staff rota can support a wage allocation by hours worked. A shared booking system fee might follow the number of listings covered. Record the basis once and retain the data used each month. If the arrangement changes, explain the change so a margin comparison remains meaningful.

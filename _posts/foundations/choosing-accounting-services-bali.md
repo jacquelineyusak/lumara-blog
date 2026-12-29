@@ -49,6 +49,7 @@ Send each provider the same worksheet. Ask them to fill in the service they prop
 | Books and reconciliation | Entities, bank accounts, cash floats, sales systems, settlement sources, normal and peak volumes | Sources covered, transaction counting method, checks performed and open-item report |
 | Monthly close and reports | Reporting date, users, languages, currencies and location or project detail | Delivery date, statements, schedules, review call and revisions |
 | Recurring tax work | Registrations, currently filed returns, supporting records, person who approves payment | Returns and periods covered, preparation, review, signing, submission and receipts |
+| [Annual corporate tax return](/blog/tax-and-reporting/corporate-tax-return-quote-bali) | Tax year, last reconciled month and unresolved payments | Whether the fee covers cleanup, who prepares the return and who signs and files it |
 | Payroll | Headcount, pay cycle, typical staff changes and current payroll process | Inputs, cutoffs, calculations, employee tax and BPJS tasks, file delivery |
 | Company compliance | Relevant company records, reporting locations and upcoming obligations | Monitoring, preparation and submission responsibilities, evidence delivered |
 | Irregular work | Backlog, opening balances, year-end requirements and upcoming changes | One-off fees, extra work rates, approval threshold and proposed end date |
