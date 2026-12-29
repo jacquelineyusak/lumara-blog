@@ -66,9 +66,13 @@ Start with approved hours and rates for employees who work variable shifts. Incl
 
 Use the same period when comparing staffing and sales. A team could work the final weekend of a month and receive pay the following week. Ask the bookkeeper how the outstanding wages should be recorded at close. If a kitchen suddenly needs more paid hours, break the change down by shifts, opening hours and staffing levels. Added prep hours for a catering order and added cover for an absent employee call for different decisions. Where the venue collects service charges or tips for later distribution, keep them visible separately from wages, menu sales and petty cash, and confirm the applicable treatment with the payroll and accounting teams.
 
+If a manager corrects a shift after the cutoff, [trace the adjustment through payroll](/blog/foundations/monthly-payroll-bpjs-bali) to check that it appears only once.
+
 ## Prepare local tax records outlet by outlet
 
 Indonesia’s regional tax framework includes qualifying food and drink under PBJT, the tax on certain goods and services. Article 51 of Law No. 1 of 2022 describes covered restaurant and catering supplies and provides an exclusion tied to a turnover limit under the applicable local regulation. Identify the regency or city for each outlet, and confirm how its rules apply to the entity and its activities. A café that retails packaged products or caters across regency or city boundaries should review those revenue lines explicitly. Badung, for example, published its own local tax regulation and an amendment. [Indonesia’s regional financial relations law](https://peraturan.bpk.go.id/Download/189520/UU%20Nomor%201%20Tahun%202022.pdf) · [Badung’s local tax regulation](https://jdih.badungkab.go.id/index.php/produk-hukum/peraturan-perundang-undangan/peraturan-daerah/peraturan-daerah-kabupaten-badung-nomor-7-tahun-2023-tentang-pajak-daerah-dan-retribusi-daerah) · [Badung’s amendment](https://peraturan.bpk.go.id/Details/344913/perda-kab-badung-no-8-tahun-2025)
+
+If you [bill a villa guest separately for a meal](/blog/tax-and-reporting/pbjt-ppn-bali-villa-restaurant), match the receipt to the transfer from the villa. Link a refund to that order only if it changes the meal charge.
 
 For outlets in Badung or Denpasar, use the [local tax checklist for Bali restaurants](https://lumara.id/checklist/bali-local-tax) to review registration, collection and reporting.
 

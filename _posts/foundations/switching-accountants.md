@@ -34,7 +34,7 @@ Ask for an export format the new provider can actually use. A folder of final re
 
 ## Check the opening position
 
-Have the incoming provider identify which balances and periods can be relied on and which require clarification. Keep differences visible in a handover issues list. If cleanup is needed, agree its scope before treating it as part of routine monthly work.
+Have the incoming provider identify which balances and periods can be relied on and which require clarification. Keep differences visible in a handover issues list. If the new team needs to [clear a bookkeeping backlog](/blog/foundations/catch-up-bookkeeping-bali), agree on that work separately from the monthly service. Flag any figures already sent to a tax preparer.
 
 For a simple example, an unpaid supplier balance should be supported by an invoice list and any relevant payments. If that detail is missing, record the gap rather than assuming the total is correct because it appears in a report.
 

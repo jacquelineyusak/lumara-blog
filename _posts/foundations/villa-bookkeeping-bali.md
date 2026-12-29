@@ -79,6 +79,8 @@ Indonesia’s framework for **PBJT**, the tax on certain goods and services, inc
 
 Set up your reconciliation to preserve enough detail for that review. Save guest invoices, booking reports, fee invoices, refund approvals and evidence of any tax shown as collected, withheld or remitted. Record the property and entity on each file. When a platform report shows a tax line, identify the tax and what the line represents before treating it as settled. For several villas across different jurisdictions, keep the amounts attributable to each property visible in the reporting file. A useful handoff shows your tax preparer how to move from transactions to totals, including the treatment of cancellations and month-end timing.
 
+When you [review a villa stay and management fee in Badung](/blog/tax-and-reporting/pbjt-ppn-bali-villa-restaurant), match the guest’s invoice to the booking and the manager’s invoice to the owner agreement.
+
 For properties in Badung or Denpasar, use the [local tax checklist for Bali villas](https://lumara.id/checklist/bali-local-tax) to review each location separately.
 
 ## Use the same close each month

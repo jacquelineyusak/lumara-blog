@@ -36,7 +36,7 @@ Review tax and service charge codes on their own lines. Indonesia’s national f
 
 Check the rules in the property’s regency or city and confirm how they apply to the services you supply. For each component of a package or banquet, keep the invoice line or package breakdown, the supplying legal entity, the amount and any separately tracked tax or service charge. Keep later credits and the reason for them with the original invoice. Give the preparer the contract and invoice together so they can check the package as sold. [Badung Regulation 7/2023](https://jdih.badungkab.go.id/produk-hukum/peraturan-perundang-undangan/peraturan-daerah/peraturan-daerah-kabupaten-badung-nomor-7-tahun-2023-tentang-pajak-daerah-dan-retribusi-daerah) · [Badung amendment 8/2025](https://jdih.badungkab.go.id/index.php/produk-hukum/peraturan-perundang-undangan/peraturan-daerah/peraturan-daerah-kabupaten-badung-nomor-8-tahun-2025-tentang-perubahan-atas-peraturan-daerah-nomor-7-tahun-2023-tentang-pajak-daerah-dan-retribusi-daerah) · [Gianyar Regulation 7/2023](https://jdih.gianyarkab.go.id/produk/produk-hukum/detail/VlI0T1dMZEVWYkhLZ3hucjVnU1pXdz09)
 
-If your hotel runs a restaurant in Badung or Denpasar, use the [local tax checklist for Bali restaurants](https://lumara.id/checklist/bali-local-tax) to review the outlet’s food and drink sales.
+When [reviewing room and restaurant charges](/blog/tax-and-reporting/pbjt-ppn-bali-villa-restaurant), check which business invoiced the guest for each item. If your hotel runs a restaurant in Badung or Denpasar, use the [local tax checklist for Bali restaurants](https://lumara.id/checklist/bali-local-tax) to review the outlet’s food and drink sales.
 
 ## Track group deposits, guest balances and company invoices
 

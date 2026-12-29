@@ -33,7 +33,7 @@ These figures describe different services. Do not assume that a bookkeeping quot
 
 A larger transaction volume, more accounts, incomplete records or historical work can change the amount of work involved. The same applies when the company needs several services coordinated together. Ask the provider to separate recurring work from any initial cleanup or other work outside the monthly scope.
 
-For example, a company with two current accounts but several months of unresolved transactions should disclose that backlog when asking for a quote. The account count alone does not describe the work needed to establish reliable starting records.
+For example, a company with two current accounts but several months of unresolved transactions should disclose that backlog when asking for a quote. A [catch-up bookkeeping quote](/blog/foundations/catch-up-bookkeeping-bali) should specify which months need work and when the regular monthly fee begins.
 
 ## Five questions to ask before choosing a provider
 

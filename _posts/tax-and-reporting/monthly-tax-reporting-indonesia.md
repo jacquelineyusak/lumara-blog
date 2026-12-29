@@ -54,7 +54,7 @@ If several of these situations apply to your company, Lumara can help you agree 
 
 ## What to hand over each month
 
-1. **Close the transaction records.** Reconcile bank and cash activity to the ledger. Match supplier invoices to contracts and payments, and payroll totals to the payroll register.
+1. **Close the transaction records.** Reconcile bank and cash activity to the ledger. Match supplier invoices to contracts and payments, and payroll totals to the payroll register. Include a [monthly payroll change log](/blog/foundations/monthly-payroll-bpjs-bali) showing who approved any corrections to hours worked.
 2. **Set aside transactions that need a decision.** Flag new suppliers, overseas fees, unusual pay items, leases, construction invoices and contracts that bundle several services. Record who will confirm the tax treatment and by when.
 3. **Assign the work.** Agree who prepares the calculations, who authorises payments, who files the returns and who follows up on missing records. Track deadlines by obligation and period. [Monthly tax calendar template](/blog/tax-and-reporting/tax-calendar)
 4. **Save the evidence together.** Keep the relevant invoices, contracts, calculations, withholding certificates, payment confirmations and filing receipts with the period they support. [Tax-ready records checklist](/blog/tax-and-reporting/tax-ready)
