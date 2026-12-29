@@ -25,7 +25,7 @@ Ask how the provider counts transactions. A single bank deposit may represent do
 
 Financial reporting turns the books into information people can use. Name the decisions you want the reports to support. A general manager who checks margins by location needs a different view from a director who reviews the company’s overall cash position. Ask which statements and schedules are included, what detail each shows, and whether someone will walk you through unusual movements. If the report is meant for a lender, investor or parent company, share their requested format and timetable before you agree to the scope.
 
-An English-language management pack can be useful for a director overseas. Agree who will reconcile it to the local books and how adjustments or currency conversions will be shown. If you need year-end financial statements for a particular purpose, specify them separately. Confirm the preparation, review and delivery responsibilities. A monthly management pack and an assurance engagement have different deliverables and should have their own written terms.
+An English-language management pack can be useful for a director overseas. Agree who will reconcile it to the local books and how adjustments or currency conversions will be shown. If you need year-end financial statements for a particular purpose, specify them separately. Confirm the preparation, review and delivery responsibilities. If you’re [preparing for a financial audit](/blog/foundations/financial-audit-preparation-bali), agree who will supply the auditor’s schedules. A monthly management pack and an assurance engagement have different deliverables and should have their own written terms.
 
 ### Tax reporting and advice
 
@@ -91,7 +91,7 @@ There is still an operating choice to make. If the assistant goes on leave or ta
 
 A quote can list the same deliverables as another and still depend on more preparation by your staff. Ask each provider to describe what a complete set of inputs looks like. The consultancy’s assistant may be able to export a ledger in minutes. If the provider also needs an invoice register in a particular format, a reconciliation by currency and a separate schedule of charges from the parent company, producing the input will take longer. Put that time on the worksheet and name who will do the work when the assistant is away.
 
-Check how the arrangement will hold up in your busiest month. The café may process twice as many delivery orders during a holiday period. If the provider charges for extra volume, ask for the calculation at that level. If your own team is expected to review delivery adjustments before handing them over, work out when someone on shift can do it. This gives you a better basis for comparing the fees and deciding which jobs to keep in-house.
+Check how the arrangement will hold up in your busiest month. The café may process twice as many delivery orders during a holiday period. If the provider charges for extra volume, ask for the calculation at that level. Use the number of peak months to [compare the full year’s accounting costs](/blog/foundations/annual-accounting-budget-bali). If your own team is expected to review delivery adjustments before handing them over, work out when someone on shift can do it. This gives you a better basis for comparing the fees and deciding which jobs to keep in-house.
 
 ## Check who will do the work and who can act for you
 

@@ -15,7 +15,7 @@ A café with 80 bank deposits in a month could still exceed the 100 transactions
 
 The published [bookkeeping service](https://lumara.id/services#bookkeeping) includes daily income and expense recording, document organization, transaction categorization, bank and cash reconciliation, accounts-payable tracking, general-ledger maintenance, monthly financial closing and tax-ready records.
 
-Confirm which accounts the quote covers, when the work begins and what records you will receive after each close. For a company with foreign investment, see the [sample monthly handover for a PT PMA in Bali](/blog/foundations/pt-pma-accounting-services-bali).
+Confirm which accounts the quote covers, when the work begins and what records you will receive after each close. If you run several cafés, ask whether the fee includes [a profit report for each outlet](/blog/foundations/profit-by-outlet-bali). For a company with foreign investment, see the [sample monthly handover for a PT PMA in Bali](/blog/foundations/pt-pma-accounting-services-bali).
 
 ## Does Lumara’s bookkeeping fee cover tax filings?
 
@@ -52,7 +52,7 @@ Use the [scope worksheet for comparing accounting providers](/blog/foundations/c
 
 ## Prepare for a useful pricing conversation
 
-Share the company type, approximate monthly transactions, number of accounts, employee count and last month reconciled. Mention outstanding filings or earlier periods that need attention. Send sensitive supporting documents only through the agreed secure process.
+Share the company type, approximate monthly transactions, number of accounts, employee count and last month reconciled. Mention outstanding filings or earlier periods that need attention. For [an annual accounting budget](/blog/foundations/annual-accounting-budget-bali), include the number of busy months and any planned new accounts. Send sensitive supporting documents only through the agreed secure process.
 
 For example, “Our café in Bali has three employees and two bank accounts. We usually see 85 bank entries a month, including weekly payouts from a delivery app. Our books are closed through October. Can you price the November backlog, monthly reconciliation and tax filings separately?”
 

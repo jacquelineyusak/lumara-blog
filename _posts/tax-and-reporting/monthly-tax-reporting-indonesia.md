@@ -25,7 +25,7 @@ Monthly tax reporting in Indonesia can include payroll and other income tax with
 
 ## Which monthly tax obligations should your company check?
 
-Start with the transactions your company actually makes and its tax registration status. *Pajak Penghasilan* is income tax, abbreviated PPh. *Pajak Pertambahan Nilai*, or PPN, is VAT.
+Start with the transactions your company actually makes and its tax registration status. *Pajak Penghasilan* is income tax, abbreviated PPh. *Pajak Pertambahan Nilai*, or PPN, is VAT. If you haven’t registered for VAT, track qualifying sales against the [PKP registration threshold](/blog/tax-and-reporting/vat-registration-threshold-indonesia).
 
 | What happened this month | What to check | Records to start with |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ Start with the transactions your company actually makes and its tax registration
 | You paid an Indonesian company for management or other specified services | [PPh 23 on certain domestic payments](/blog/tax-and-reporting/pph-23-withholding-tax-indonesia). Check the service and the supplier's status. | Contract, itemised invoice and supplier tax details |
 | You owe a fee, royalty, interest or dividend to a non-resident | [PPh 26 on payments to non-residents](/blog/tax-and-reporting/pph-26-withholding-tax-foreign-payments-indonesia). Check income classification, tax residence and any applicable treaty. | Contract, invoice, payment terms and treaty documents where relevant |
 | You pay or receive rent for land or a building, or have a construction contract | [PPh 4(2) final income tax](/blog/tax-and-reporting/pph-4-2-final-income-tax-indonesia). Check whether the transaction qualifies and which party must remit the tax. | Lease or construction contract, invoices and applicable withholding evidence |
-| Your business is registered for VAT as a *Pengusaha Kena Pajak* (PKP) | [PPN and monthly VAT reporting](/blog/tax-and-reporting/ppn-vat-indonesia-business-guide). Reconcile VAT on sales with eligible VAT on purchases and review the return. | Sales and purchase ledgers, tax invoices and other supporting records |
+| Your business is registered for VAT as a *Pengusaha Kena Pajak* (PKP) | [PPN and monthly VAT reporting](/blog/tax-and-reporting/ppn-vat-indonesia-business-guide). Reconcile VAT on sales with [eligible VAT on purchases](/blog/tax-and-reporting/input-vat-invoice-checks-indonesia) and review the return. | Sales and purchase ledgers, tax invoices and other supporting records |
 | Your company has an income tax instalment due | [PPh 25 corporate income tax instalments](/blog/tax-and-reporting/pph-25-corporate-income-tax-instalments-indonesia). Check the instalment due and retain payment validation for the annual reconciliation. | Prior-year tax return, instalment schedule and validated payment evidence |
 
 The detailed guides explain the conditions for each tax. Indonesia's Directorate General of Taxes (*Direktorat Jenderal Pajak*, or DJP) publishes consolidated income tax and VAT legislation. Specific regulations cover final tax on land and building leases and on construction services. [DJP’s consolidated tax laws, 2023 edition](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf) · [PP 34/2017 on land and building leases](https://jdih.kemenkeu.go.id/dok/pp-34-tahun-2017/overview) · [PP 9/2022 on construction services](https://jdih.kemenkeu.go.id/dok/pp-9-tahun-2022)

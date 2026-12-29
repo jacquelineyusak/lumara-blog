@@ -62,6 +62,7 @@ For the rent and construction payments covered here, payment or remittance is ge
 
 - Treating guest accommodation and a property lease as the same kind of income.
 - Leaving lease-related charges out of the review because they appear on another invoice.
+- Applying the same withholding rate to [equipment hire and building rent](/blog/tax-and-reporting/pph-23-or-pph-4-2-rent-indonesia) without checking both agreements.
 - Applying one withholding treatment to every bill from a contractor.
 - Keeping only the net receipt and losing the tenant’s or customer’s withholding evidence.
 - Counting final tax paid as a credit against ordinary corporate income tax.

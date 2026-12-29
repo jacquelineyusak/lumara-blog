@@ -85,7 +85,7 @@ Yes, a month with covered payments can still require the PPh 21/26 return when t
 
 ### Why can withholding change in a bonus month?
 
-A bonus paid to a permanent employee generally forms part of gross income for the relevant tax period. In a month using the effective-rate method, the higher gross pay may move the employee into a different withholding band. Keep the bonus approval with the payroll records so the finance team can explain the change. [PMK 168/2023, Articles 5 and 15](https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf) · [Government Regulation PP 58/2023](https://jdih.kemenkeu.go.id/dok/pp-58-tahun-2023/overview)
+A bonus paid to a permanent employee generally forms part of gross income for the relevant tax period. In a month using the effective-rate method, the higher gross pay may move the employee into a different withholding band. Keep the bonus approval with the payroll records so the finance team can explain [why withholding rose in the bonus month](/blog/tax-and-reporting/pph-21-bonus-indonesia). [PMK 168/2023, Articles 5 and 15](https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf) · [Government Regulation PP 58/2023](https://jdih.kemenkeu.go.id/dok/pp-58-tahun-2023/overview)
 
 ## Get your payroll and tax records working together
 

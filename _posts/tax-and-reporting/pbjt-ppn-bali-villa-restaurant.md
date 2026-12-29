@@ -17,7 +17,7 @@ A guest in Badung pays IDR 5,400,000 at villa checkout. The bill includes dinner
 
 ## Where PBJT and PPN apply
 
-PBJT (*Pajak Barang dan Jasa Tertentu*) is a local tax on certain goods and services. In Badung, the categories include guest accommodation at villas and food and drink supplied by qualifying restaurants. Check each property’s address and the rules for the particular outlet. For example, the food and drink provisions have a local turnover exclusion. Applying that test to the villa’s room sales would mix two categories.
+PBJT (*Pajak Barang dan Jasa Tertentu*) is a local tax on certain goods and services. In Badung, the categories include guest accommodation at villas and food and drink supplied by qualifying restaurants. Check each property’s address and the rules for the particular outlet. For example, the food and drink provisions have a local turnover exclusion. Applying that test to the villa’s room sales would mix two categories. Check the [national VAT registration threshold](/blog/tax-and-reporting/vat-registration-threshold-indonesia) separately for activities that fall under VAT.
 
 See [Badung Regional Regulation 7/2023, Articles 18–20 and 22](https://jdih.badungkab.go.id/produk-hukum/peraturan-perundang-undangan/peraturan-daerah/peraturan-daerah-kabupaten-badung-nomor-7-tahun-2023-tentang-pajak-daerah-dan-retribusi-daerah) and its [2025 amendment](https://jdih.badungkab.go.id/produk-hukum/peraturan-perundang-undangan/peraturan-daerah/peraturan-daerah-kabupaten-badung-nomor-8-tahun-2025-tentang-perubahan-atas-peraturan-daerah-nomor-7-tahun-2023-tentang-pajak-daerah-dan-retribusi-daerah). For another regency or city, check the regulation that covers the site.
 
@@ -38,7 +38,7 @@ Assume both sales meet the local criteria and the restaurant is outside the smal
 
 The villa operator matches IDR 4,800,000 to the stay. It tracks the remaining IDR 600,000 as money due to the restaurant until the transfer clears. The restaurant matches that transfer to R-92. Recording another dinner sale when the transfer arrives would count the same meal twice.
 
-For a hotel with its own restaurant, check how a [room charge moves from the outlet to the guest’s account](/blog/foundations/hotel-revenue-reconciliation-bali). If one operator supplies a package that includes breakfast, take the package terms and sample invoice to the reviewer. The separate collection agreement in this example would no longer explain the meal.
+For a hotel with its own restaurant, check how a [room charge moves from the outlet to the guest’s account](/blog/foundations/hotel-revenue-reconciliation-bali). Where a guest signs just after midnight, [check which trading day includes the meal](/blog/foundations/hotel-night-audit-bali). If one operator supplies a package that includes breakfast, take the package terms and sample invoice to the reviewer. The separate collection agreement in this example would no longer explain the meal.
 
 ## Give the manager’s invoice a separate review
 
@@ -69,6 +69,6 @@ Copy one row per transaction into the month-end file. Add the seller’s legal n
 | Management fee | Accounts payable with the agreement and supplier invoice | What did the manager supply, and which PPN checks apply? |
 | Refund | Finance lead with the original return, approval and bank transfer | Which sale changed and how should the business document any correction? |
 
-Use the [restaurant bookkeeping guide](/blog/foundations/restaurant-bookkeeping-bali) to match outlet sales to payments. The [Bali local tax checklist](https://lumara.id/checklist/bali-local-tax) covers registration, collection and reporting in Badung and Denpasar.
+Use the [restaurant bookkeeping guide](/blog/foundations/restaurant-bookkeeping-bali) to match outlet sales to payments. For [food delivery payouts](/blog/foundations/food-delivery-payouts-bali), match the order to the platform’s statement and check who funded each discount. The [Bali local tax checklist](https://lumara.id/checklist/bali-local-tax) covers registration, collection and reporting in Badung and Denpasar.
 
 To discuss [tax reporting with Lumara](https://lumara.id/services#tax-reporting), describe your properties and outlets, who invoices guests and who collects each payment. Leave guest details and individual receipts out of the first enquiry.

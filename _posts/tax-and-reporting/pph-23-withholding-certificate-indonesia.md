@@ -31,7 +31,7 @@ The customer’s payment advice for invoice C-42 says it withheld IDR 1 million.
 | Less withholding reported by the customer | 1,000,000 |
 | **Balance to check with the customer** | **2,000,000** |
 
-The bookkeeper keeps the full IDR 50 million sale in the accounts. She flags IDR 1 million as awaiting a certificate and asks the finance lead to follow up on the other IDR 2 million. Treating the entire gap as tax would hide an unpaid bill.
+The bookkeeper keeps the full IDR 50 million sale in the accounts. She flags IDR 1 million as awaiting a certificate and asks the finance lead to follow up on the other IDR 2 million. Treating the entire gap as tax would hide an unpaid bill. Keep the outstanding balance on the [receivables ageing report](/blog/foundations/accounts-receivable-ageing-bali) until the customer settles it.
 
 ## Where to find the PPh 23 certificate in Coretax
 
@@ -66,7 +66,7 @@ Give the preparer the register, certificates and [year-end reconciliation](/blog
 
 The preparer compares the register with the amounts already shown in the draft [corporate income tax return](/blog/tax-and-reporting/corporate-income-tax-return-indonesia). The [Coretax guide for service companies](https://www.pajak.go.id/media/pelaporan-spt-tahunan-pph-badan-jasa-0-6646bdf1#page=76) shows where to check withholding by other parties in Appendix 3, section B.
 
-For C-42, the director asks the preparer to show where the IDR 1 million appears if it qualifies, or explain why it was left out. Adding a certificate already present in the draft would count it twice. Record the decision in the register and keep it with the approved figures.
+For C-42, the director asks the preparer to show where the IDR 1 million appears if it qualifies, or explain why it was left out. Adding a certificate already present in the draft would count it twice. Record the decision in the register and keep it for the [annual tax credit reconciliation](/blog/tax-and-reporting/corporate-tax-credit-reconciliation-indonesia).
 
 Ask the preparer which customer credits also enter the [PPh 25 instalment calculation after filing](/blog/tax-and-reporting/pph-25-after-annual-return-indonesia). Keep that calculation with the certificate register.
 

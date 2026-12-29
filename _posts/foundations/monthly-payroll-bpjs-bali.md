@@ -39,7 +39,7 @@ The table shows **approved take-home pay** in Indonesian rupiah after the payrol
 
 A05’s first payslip adds IDR 4,800,000 to the monthly payroll. A04’s pay falls by IDR 2,500,000 and A02’s rises by IDR 300,000. That explains the full IDR 2,600,000 increase.
 
-The bookkeeper then compares the bank’s payment preview with the latest approved June payroll. Two lines differ.
+Before payday, [reconcile the account that funds payroll](/blog/foundations/bank-reconciliation-bali). The bookkeeper then compares the bank’s payment preview with the latest approved June payroll. Two lines differ.
 
 | Staff ID | Earlier bank file | Approved June pay |
 | --- | ---: | ---: |
@@ -65,7 +65,7 @@ The bank confirmations cover staff transfers only. The café tracks contribution
 
 If A04 joins another company in July, the café can help the employee [find the June BPA1 alongside the new employer’s certificate](/blog/tax-and-reporting/two-employers-bpa1-indonesia) when preparing the annual return.
 
-If a question could change take-home pay, ask payroll to review it. Get fresh approval before releasing the affected payment. The [PPh 21 guide](/blog/tax-and-reporting/pph-21-employee-income-tax-indonesia) covers employee income tax calculations. Keep the reviewed figures with the records for [monthly tax reporting](/blog/tax-and-reporting/monthly-tax-reporting-indonesia).
+If a question could change take-home pay, ask payroll to review it. Get fresh approval before releasing the affected payment. The [PPh 21 guide](/blog/tax-and-reporting/pph-21-employee-income-tax-indonesia) covers employee income tax calculations. If a bonus appears on the payslip, [check how it changes the month’s withholding](/blog/tax-and-reporting/pph-21-bonus-indonesia). Keep the reviewed figures with the records for [monthly tax reporting](/blog/tax-and-reporting/monthly-tax-reporting-indonesia).
 
 ## A blank monthly payroll change log
 

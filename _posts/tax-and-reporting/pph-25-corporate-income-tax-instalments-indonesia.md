@@ -79,7 +79,7 @@ An eligible company may apply for a reduction when its circumstances change and 
 
 ### How do the instalments affect the annual corporate tax return?
 
-Include PPh 25 instalments paid for the relevant tax year among the company’s tax credits in its annual return. The annual calculation shows whether the company owes a balance after eligible credits. If a balance is payable, settle it before filing the annual return. [Indonesian Income Tax Law, Articles 28 and 29](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=247)
+Include PPh 25 instalments paid for the relevant tax year among the company’s [annual tax credits](/blog/tax-and-reporting/corporate-tax-credit-reconciliation-indonesia). The annual calculation shows whether the company owes a balance after eligible credits. If a balance is payable, settle it before filing the annual return. [Indonesian Income Tax Law, Articles 28 and 29](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=247)
 
 Use the return guide when you are ready to reconcile those credits against the year’s tax and complete the filing. [Corporate income tax return in Indonesia](/blog/tax-and-reporting/corporate-income-tax-return-indonesia)
 

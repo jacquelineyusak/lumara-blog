@@ -55,7 +55,7 @@ Start the [PPh 26 review](/blog/tax-and-reporting/pph-26-withholding-tax-foreign
 2. **What can the hotel do with the software?** Highlight terms covering staff access, copying, modification or distribution. Ask for a separate price for any setup, training or support bundled into the fee.
 3. **When and how will the hotel pay?** Include the invoice date, due date, automatic charge date, currency and any clause about who bears withholding tax.
 
-Ask the adviser to confirm the income classification, whether an [Indonesian tax treaty](https://www.pajak.go.id/id/pajak-internasional/tax-treaty) applies and what documents are needed. If the card has already been charged, share the actual payment date promptly.
+Ask the adviser to confirm the income classification, whether an [Indonesian tax treaty](https://www.pajak.go.id/id/pajak-internasional/tax-treaty) applies and which [supplier residence documents](/blog/tax-and-reporting/foreign-supplier-tax-residency-indonesia) are needed. If the card has already been charged, share the actual payment date promptly.
 
 ## A request to send before the next renewal
 

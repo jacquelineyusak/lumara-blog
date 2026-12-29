@@ -15,7 +15,7 @@ Organized business records let someone follow a transaction without relying on m
 
 Start by gathering the records currently spread across email, messaging apps, downloads and paper folders. Make an inventory of where records come from: sales software, payment providers, bank accounts, cash records and supplier emails.
 
-Keep the original records. If several people hold copies of the same file, decide which is the source copy before deleting or combining anything.
+Keep the original records. If several people hold copies of the same file, decide which is the source copy before deleting or combining anything. Check [which company records to keep at year-end](/blog/compliance/year-end-company-records-indonesia) before discarding originals.
 
 ## Use a small, repeatable folder structure
 
@@ -44,6 +44,6 @@ A weekly review keeps the list small. At month-end, confirm which accounts and d
 
 ## Prepare a clear handover
 
-The first handover to a bookkeeper should include the period covered, the account list, the available records and the known gaps. Agree how future files will be shared and who will answer questions from the business.
+The first handover to a bookkeeper should include the period covered, the account list, the available records and the known gaps. Agree how future files will be shared and who will answer questions from the business. If you are [switching bookkeeping software](/blog/foundations/bookkeeping-software-migration-bali), use an unpaid invoice to test the opening balances.
 
 Lumara’s [bookkeeping service](https://lumara.id/services#bookkeeping) includes record organization, transaction categorization, bank and cash reconciliation, and monthly financial closing within the agreed scope. If you are changing providers, use the [accountant handover checklist](/blog/foundations/switching-accountants).

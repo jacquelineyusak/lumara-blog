@@ -16,12 +16,12 @@ For a small business, consistency matters more than an elaborate process. Choose
 ## A five-step monthly close
 
 1. **Collect the period’s records.** Gather sales documents, purchases, payment records and statements for every account used by the business. Confirm that statement periods are complete.
-2. **Check completeness.** Compare the document list with the transaction records. Identify gaps, duplicates and transactions that belong to another period.
-3. **Reconcile.** Match the ledger with bank and cash records, and investigate differences. Keep a note of unresolved items rather than hiding them in an unexplained adjustment.
+2. **Check completeness.** Compare the document list with the transaction records. Identify gaps, duplicates and transactions that belong to another period. For a hotel, compare the [night audit and late restaurant checks](/blog/foundations/hotel-night-audit-bali) with the business date on each report.
+3. **Reconcile.** [Match each bank account to its statement](/blog/foundations/bank-reconciliation-bali), compare cash records with the ledger, and investigate differences. Keep a note of unresolved items rather than hiding them in an unexplained adjustment.
 4. **Review the open items.** Check unpaid customer invoices, supplier balances, unusual transactions and missing information. Give each follow-up an owner.
 5. **Save the close pack.** Store the final working files, reconciliation notes and a short summary of what changed. Make clear which items are complete and which remain open.
 
-The records you match depend on how customers pay. A café can [trace a delivery payout back to individual orders](/blog/foundations/restaurant-bookkeeping-bali). At a shop, [check which shifts a QRIS deposit covers](/blog/foundations/qris-settlement-reconciliation-bali). A hotel can [check a restaurant bill charged to a guest’s room](/blog/foundations/hotel-revenue-reconciliation-bali) to make sure the sale appears only once. At a yoga studio, [match prepaid class packs to attendance records](/blog/foundations/wellness-bookkeeping-bali) to count unused visits.
+The records you match depend on how customers pay. A café can [trace a delivery payout back to individual orders](/blog/foundations/restaurant-bookkeeping-bali). At a shop, [check which shifts a QRIS deposit covers](/blog/foundations/qris-settlement-reconciliation-bali). A hotel can [check a restaurant bill charged to a guest’s room](/blog/foundations/hotel-revenue-reconciliation-bali) to make sure the sale appears only once. At a yoga studio, [match prepaid class packs to attendance records](/blog/foundations/wellness-bookkeeping-bali) to count unused visits. Check any [class pack freezes and refunds](/blog/foundations/wellness-package-reconciliation-bali) before confirming the balance.
 
 ## Use a one-page close summary
 

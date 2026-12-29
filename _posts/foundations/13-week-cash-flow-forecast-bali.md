@@ -19,7 +19,7 @@ Start with the fictional company in our [monthly accounting report for two Bali 
 
 That leaves **IDR 10 million of company cash**. The report showed IDR 9 million after allowing for a repair. The technician is still waiting for payment, so the forecast starts at 10 and includes the repair in the first week. Starting at 9 and listing the repair again would count it twice.
 
-Keep a separate schedule for the owners and guest advances. When the company transfers an owner’s balance, the bank balance and the amount owed to that owner both fall. The company’s own cash stays the same.
+Keep a [separate schedule for the owners](/blog/foundations/villa-owner-statement-bali) and guest advances. When the company transfers an owner’s balance, the bank balance and the amount owed to that owner both fall. The company’s own cash stays the same.
 
 ## Why does the day of payment matter?
 
@@ -62,6 +62,8 @@ In this example, receipts are fees available to the manager. Regular payments in
 
 With the headings in row 1 and dates in column A, enter `=B2+C2-D2-E2` in F2 and `=F2` in B3. Fill both formulas down to row 14. Change a receipt date by moving the amount from one row to another. Check that the total receipts still agree.
 
+For a renovation, keep accepted deliveries that you still owe for in the payment plan, even after they leave the [estimate of what it will cost to finish the work](/blog/foundations/construction-cost-to-complete-bali).
+
 For your own forecast, separate payroll, taxes and supplier bills if they fall on different days. For example, a [commercial lease payment](/blog/tax-and-reporting/commercial-lease-payments-bali) can involve one transfer to the landlord and another to the tax authority. Use the dates and amounts your preparer confirms. The Australian government’s [cash flow worksheet](https://business.gov.au/finance/cash-flow/set-up-a-cash-flow-statement) offers a monthly layout if you want to start with more categories.
 
 ## What if the second fee arrives a week late?
@@ -72,7 +74,7 @@ Ask the supplier before ordering whether delivery and the balance payment can mo
 
 ## Keep the forecast useful after the first week
 
-Every Monday, replace last week’s estimates with bank movements. Record which receipts moved, who will follow up and when to check again. Start the new week with the actual company balance and add a new week at the far end. Check the daily low whenever a large receipt and payment fall close together.
+Every Monday, replace last week’s estimates with bank movements. Record which receipts moved, who will follow up and when to check again. Compare overdue amounts with the [receivables ageing report](/blog/foundations/accounts-receivable-ageing-bali) before contacting a customer. Start the new week with the actual company balance and add a new week at the far end. Check the daily low whenever a large receipt and payment fall close together.
 
 At the [month-end close](/blog/foundations/pt-pma-month-end-close-checklist), match unpaid bills and outstanding fees to the forecast. Use the [monthly accountant checklist](https://lumara.id/checklist/monthly-accountant) to collect the bank records, owner statements and payment dates.
 

@@ -37,7 +37,7 @@ The ordinary PPh 25 payment deadline is the 15th of the following month. If the 
 
 PPh 29 is the income tax still owed for the year just closed. The company has already deducted that year’s [PPh 25 instalments](/blog/tax-and-reporting/pph-25-corporate-income-tax-instalments-indonesia) when working out the balance. Those payments settled part of last year’s bill. Deducting them again when setting the new instalment would understate the amount due.
 
-Start both calculations with the tax due on the 2026 return. After the [fiscal reconciliation](/blog/tax-and-reporting/fiscal-reconciliation-indonesia), the company’s tax before credits comes to IDR 132 million. Apart from instalments, its only credits are [PPh 23 amounts withheld by customers](/blog/tax-and-reporting/pph-23-withholding-certificate-indonesia). The preparer has checked the certificates and confirmed that all IDR 12 million qualifies in both calculations.
+Start both calculations with the tax due on the 2026 return. After the [fiscal reconciliation](/blog/tax-and-reporting/fiscal-reconciliation-indonesia), the company’s tax before credits comes to IDR 132 million. Apart from instalments, its only credits are [PPh 23 amounts withheld by customers](/blog/tax-and-reporting/pph-23-withholding-certificate-indonesia). The preparer has [checked the certificates against the tax credit schedule](/blog/tax-and-reporting/corporate-tax-credit-reconciliation-indonesia) and confirmed that all IDR 12 million qualifies in both calculations.
 
 | Calculation | 2026 annual balance | New monthly instalment |
 | --- | ---: | ---: |

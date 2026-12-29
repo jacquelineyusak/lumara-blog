@@ -25,7 +25,7 @@ For your own transfers, record the date, sending and receiving outlets, item, nu
 
 Use one unit throughout the sheet. The supplier delivers cases of ten 500 g bags, so each case contains 5 kg. Sanur received five cases and Renon received two. The opening stock and all deliveries cost IDR 100,000 per kg in this example.
 
-Sanur returned two damaged bags. The supplier issued credit note C7 for IDR 100,000. The stock sheet starts with the full delivery of 25 kg and deducts the 1 kg returned. If your receiving report already shows 24 kg after the return, leave the return row empty. Keep C7 with the invoice either way. A [supplier credit for an overcharge](https://docs.restaurant365.com/docs/ap-credit-memo-overview) changes the cost without changing the quantity on the shelf.
+Sanur returned two damaged bags. The supplier issued credit note C7 for IDR 100,000. The stock sheet starts with the full delivery of 25 kg and deducts the 1 kg returned. If your receiving report already shows 24 kg after the return, leave the return row empty. Keep C7 with the invoice and [check the credit against the supplier’s statement](/blog/foundations/supplier-statement-reconciliation-bali) before paying. A [supplier credit for an overcharge](https://docs.restaurant365.com/docs/ap-credit-memo-overview) changes the cost without changing the quantity on the shelf.
 
 Start with opening stock. Add deliveries and transfers in, then subtract supplier returns, transfers out and the closing count. The balance is the quantity used. The [monthly food cost chapter in Basic Kitchen and Food Service Management](https://pressbooks.atlanticoer-relatlantique.ca/basickitchenandfoodservicemanagement/chapter/monthly-food-costs/) explains how transfers and staff meals affect the calculation.
 
@@ -59,11 +59,11 @@ The stock calculation already includes the cheese used for staff meals and the c
 
 Half a kilo is exactly one bag. **Did Sanur count the small fridge beside the sandwich station?** Before the next service, the supervisor finds a sealed 500 g bag there. The count sheet covered only the main fridge and no stock has moved since the count. She signs a correction, increasing closing stock from 5 kg to 5.5 kg.
 
-That brings Sanur’s usage to 19.5 kg. The two cafés used **31.5 kg costing IDR 3,150,000**. The transfer correction changed which café carried the cost. The recount reduced the company total by IDR 50,000. Without evidence of a missed bag, that difference would stay open for review.
+That brings Sanur’s usage to 19.5 kg. The two cafés used **31.5 kg costing IDR 3,150,000**. The transfer correction changed which café carried the cost. That matters when you [compare profit across the two cafés](/blog/foundations/profit-by-outlet-bali). The recount reduced the company total by IDR 50,000. Without evidence of a missed bag, that difference would stay open for review.
 
 ## A food cost worksheet for your next count
 
-Copy a column for each outlet and use a fresh sheet for each ingredient. Put the stock unit, cost per unit and count time at the top. Keep quantities and prices separate so you can tell a change in portion size from a change in supplier cost.
+Copy a column for each outlet and use a fresh sheet for each ingredient. Put the stock unit, cost per unit and count time at the top. Keep quantities and prices separate so you can tell a change in portion size from a change in supplier cost. If you count before year-end, [track stock movements up to the closing date](/blog/foundations/year-end-stocktake-bali).
 
 | Check | Outlet A | Outlet B | Calculation or evidence |
 | --- | --- | --- | --- |

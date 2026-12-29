@@ -89,7 +89,7 @@ It can be relevant. Review the domestic treatment of the service fee, the recipi
 
 ### What documents does a foreign company need to claim treaty treatment?
 
-For a typical supplier, ask for the completed Form DGT covering the relevant period. If the supplier uses a certificate of residence to meet the official certification requirement, check that the certificate qualifies. Keep the contract and invoice alongside the form, any residence certificate and the relevant submission receipt. [PMK 112/2025, Articles 8–10 and 16](https://jdih.kemenkeu.go.id/api/download/8830a44a-12f5-4717-84c0-fed0e6239bdf/2025pmkeuangan112.pdf)
+For a typical supplier, ask for the [completed Form DGT covering the relevant period](/blog/tax-and-reporting/foreign-supplier-tax-residency-indonesia). If the supplier uses a certificate of residence to meet the official certification requirement, check that the certificate qualifies. Keep the contract and invoice alongside the form, any residence certificate and the relevant submission receipt. [PMK 112/2025, Articles 8–10 and 16](https://jdih.kemenkeu.go.id/api/download/8830a44a-12f5-4717-84c0-fed0e6239bdf/2025pmkeuangan112.pdf)
 
 ### Do I still have to report the payment if a treaty eliminates withholding?
 

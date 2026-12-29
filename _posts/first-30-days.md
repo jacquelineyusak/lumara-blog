@@ -30,7 +30,7 @@ The important part is not the folder names. It is deciding where the business ke
 
 Do not wait until month-end to understand what happened. A short weekly check-in keeps the workload small and makes missing information visible while it is still easy to recover.
 
-Review the previous week’s income, expenses, invoices, and payments. For [company purchases paid from a personal account](/blog/foundations/pt-pma-director-reimbursement-bali), note who paid, what the company approved and how much it has already repaid. Mark anything that needs a follow-up.
+Review the previous week’s income, expenses, invoices, and payments. For [company purchases paid from a personal account](/blog/foundations/pt-pma-director-reimbursement-bali), note who paid, what the company approved and how much it has already repaid. Mark anything that needs a follow-up. For money a founder transfers into the company, keep the records that distinguish [share capital from a shareholder loan](/blog/foundations/pt-pma-shareholder-funding-bali).
 
 ## Keep deadlines visible
 
@@ -40,7 +40,7 @@ Recurring tax and compliance deadlines should live somewhere you will actually l
 
 ## Finish the month with a short close
 
-At the end of the first month, set aside time to reconcile your records, gather missing documents, and note anything that changed. The close does not need to be elaborate. It is simply a moment to turn a month of activity into a useful picture of the business.
+At the end of the first month, set aside time to reconcile your records, gather missing documents, and note anything that changed. The close does not need to be elaborate. It is simply a moment to turn a month of activity into a useful picture of the business. Keep a running sales total across locations so your preparer can check whether sales approach [Indonesia’s VAT registration threshold](/blog/tax-and-reporting/vat-registration-threshold-indonesia).
 
 That picture becomes much more valuable when you repeat it every month.
 

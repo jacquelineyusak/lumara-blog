@@ -64,4 +64,6 @@ After the cut-off, the director checks the role list again and updates the [comp
 
 > 3 May · Outgoing adviser’s access ended. Finance officer confirmed both drafting roles. Director checked signing code. April return awaiting review of invoice S-42. New accountant to report back by 5 May.
 
+At the [next mid-year review](/blog/compliance/pt-pma-mid-year-review-bali), check that the team resolved S-42 and that everyone on the access list still needs their role.
+
 Use the [monthly handover checklist](https://lumara.id/checklist/monthly-accountant) to gather [the records your preparer needs](/blog/tax-and-reporting/tax-ready). To discuss a switch, [tell Lumara the last period filed and who will sign the next return](https://lumara.id/contact). We can agree which reconciliations and tax work to include in the quote. Keep personal identifiers and tax documents out of the enquiry form.

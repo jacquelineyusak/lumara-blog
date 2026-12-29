@@ -13,7 +13,7 @@ editorial:
 
 Your till shows IDR 2,400,000 in QRIS payments on 31 March. The bank credits IDR 2,383,200 that day and the payment provider lists IDR 16,800 in fees. The figures add up. Can you sign off the shift?
 
-**Check which payments make up the deposit.** To reconcile a QRIS settlement, match each receipt to a successful payment in your merchant account. Then group those payments by the provider’s payout reference, deduct the fees shown for that group and match the net amount to the bank. One deposit can include payments from more than one shift.
+**Check which payments make up the deposit.** To reconcile a QRIS settlement, match each receipt to a successful payment in your merchant account. Then group those payments by the provider’s payout reference, deduct the fees shown for that group and match the net amount to the bank. One deposit can include payments from more than one shift. If a delivery app collected the money, [match the order to the app’s payout](/blog/foundations/food-delivery-payouts-bali) before looking for a direct QRIS deposit.
 
 ## Find the sale missing from the till
 
@@ -58,12 +58,12 @@ Use one row per payment for each outlet. Here are the shop’s two outstanding p
 | 31 March · P19 | …7042 · successful | IDR 150,000 | IDR 1,050 | B · 1 April | IDR 148,950 |
 | | | | | | |
 
-For a [restaurant bill split between cash and QRIS](/blog/foundations/restaurant-bookkeeping-bali), enter only the QRIS portion here. For a [hotel guest paying at reception](/blog/foundations/hotel-revenue-reconciliation-bali), include the guest account reference and the hotel’s business date.
+For a [restaurant bill split between cash and QRIS](/blog/foundations/restaurant-bookkeeping-bali), enter only the QRIS portion here. [Check the cash portion against the drawer](/blog/foundations/restaurant-cash-up-bali) separately. For a [hotel guest paying at reception](/blog/foundations/hotel-revenue-reconciliation-bali), include the guest account reference and the hotel’s business date.
 
 1. **At shift close**, compare the count and value of payments in both directions. Give the shift manager the receipt numbers and merchant references that still need an explanation.
 2. **When the provider pays out**, total the rows for that reference. If the provider shows only one fee for the batch, deduct it once from the group total and leave the individual fee cells empty.
 3. **At month-end**, list each unpaid batch, its expected date and who will check it. If the date has passed, check the destination account and give the provider the payout reference and amount to trace.
 
-Add the completed sheet and any open items to your [monthly handover to the accountant](https://lumara.id/checklist/monthly-accountant).
+If a studio issues a partial refund on a prepaid pack, [match the refund to the unused visits](/blog/foundations/wellness-package-reconciliation-bali). Add the completed sheet and any open items to your [monthly handover to the accountant](https://lumara.id/checklist/monthly-accountant).
 
 If you’d like help with the monthly reconciliation, [tell Lumara how many outlets and QRIS providers you use](https://lumara.id/contact) and which month last balanced. A short description of the difference is enough. Keep customer receipts and bank statements out of the first enquiry.

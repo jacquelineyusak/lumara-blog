@@ -19,7 +19,7 @@ Start your catch-up bookkeeping with **the last month you can prove**. Save a co
 
 In this fictional example, a Bali homeware shop sells in person and through one marketplace. The director and bookkeeper agree on 31 October as their starting point. The bank statement and reconciled ledger both show IDR 18 million. They also have the October supplier list, a signed till count and a report showing which platform orders still await payment.
 
-Check each account separately. A bank reconciliation through October tells you little about a cash drawer last counted in August. If the dates differ, write down the starting date and opening balance for each account. Include any older items that explain the difference between the statement and your books.
+Check each account separately. A [bank reconciliation](/blog/foundations/bank-reconciliation-bali) through October tells you little about a cash drawer last counted in August. If the dates differ, write down the starting date and opening balance for each account. Include any older items that explain the difference between the statement and your books.
 
 If you’re [switching accountants](/blog/foundations/switching-accountants), ask for the transaction export and the working files behind those balances. A closing figure on its own leaves the next bookkeeper guessing which invoices a later payment settles.
 
@@ -43,7 +43,7 @@ The shop paid a packaging supplier IDR 2,400,000 on 14 November. The bank refere
 
 The buyer sends the supplier the delivery reference, payment date and amount. The supplier returns a copy of invoice PK-184. The bookkeeper finds PK-184 in the October list of unpaid bills. The cartons arrived in October and the shop had already recorded the purchase.
 
-The bookkeeper matches the November payment to that open bill and attaches the copy. The reviewer checks that PK-184 has dropped off the unpaid list and that the purchase appears once. If the supplier cannot confirm a match, leave the item open and give the buyer a follow-up date.
+The bookkeeper matches the November payment to that open bill and attaches the copy. The reviewer checks that PK-184 has dropped off the unpaid list and that the purchase appears once. If the supplier cannot confirm a match, leave the item open and give the buyer a date to [check the supplier statement against the ledger](/blog/foundations/supplier-statement-reconciliation-bali).
 
 ### December orders explain the January deposit
 

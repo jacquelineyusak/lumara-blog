@@ -56,7 +56,7 @@ At the second site, check for late invoices and ask the site lead when work stop
 
 The [PT PMA month-end close checklist](/blog/foundations/pt-pma-month-end-close-checklist) shows how to trace one fit-out invoice to two project locations.
 
-Once both sites are trading, [reconcile the quarter’s purchases by location](/blog/compliance/lkpm-quarterly-reconciliation-bali). If both managers send the same invoice, check the delivery notes to see what each site received.
+Once both sites are trading, [reconcile the quarter’s purchases by location](/blog/compliance/lkpm-quarterly-reconciliation-bali). If both managers send the same invoice, check the delivery notes to see what each site received. If a site is operating but made no purchases, check [what to include in an LKPM with no new investment](/blog/compliance/lkpm-no-new-investment-indonesia).
 
 ## Agree who approves and follows up
 

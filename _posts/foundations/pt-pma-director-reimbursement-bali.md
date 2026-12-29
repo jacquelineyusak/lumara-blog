@@ -43,7 +43,7 @@ If the studio has already repaid Maya in full when her card receives the credit,
 
 ## A reimbursement record you can copy
 
-Use one row per claim. Add a dated line for each repayment or refund if there are several. Keep the [invoice and payment evidence](/blog/tax-and-reporting/tax-ready) together under the claim reference.
+Use one row per claim. Add a dated line for each repayment or refund if there are several. Keep the [invoice and payment evidence](/blog/tax-and-reporting/tax-ready) together under the claim reference. If the purchase was equipment, link the claim to the [fixed asset register](/blog/tax-and-reporting/fixed-asset-depreciation-indonesia) so the accountant can check depreciation separately.
 
 | Claim and payer | Supplier invoice and business purpose | Approved by and amount | Company transfers | Refund date, recipient and amount | Still due |
 | --- | --- | --- | --- | --- | ---: |
@@ -54,7 +54,7 @@ Before releasing a payment, ask the reviewer to find the original invoice in the
 
 ## What if a founder transferred money into the company?
 
-A transfer to fund the studio’s bank account needs a different record. Ask for the funding agreement and any repayment terms. Have your accountant check whether the money represents a loan, capital or another arrangement before including it in [the PT PMA’s accounts](/blog/foundations/pt-pma-accounting-services-bali).
+A transfer to fund the studio’s bank account needs a different record. Ask for the funding agreement and any repayment terms. Have your accountant check whether the transfer represents [a shareholder loan or share capital](/blog/foundations/pt-pma-shareholder-funding-bali), or falls under another arrangement, before recording it in [the PT PMA’s accounts](/blog/foundations/pt-pma-accounting-services-bali).
 
 An approved claim establishes what the studio has agreed to repay. Ask your tax adviser separately about deductions, VAT documents and any withholding on the underlying purchase.
 

@@ -31,7 +31,7 @@ Under [Government Regulation 34/2017, Articles 2–4](https://pajak.go.id/id/per
 
 The landlord is responsible for security and maintenance of the shared areas. The IDR 10 million it charges for those services forms part of the gross rental amount even though the landlord issues a separate bill. The regulation’s [service charge example on pages 11–12](https://jdih.kemenkeu.go.id/api/download/fulltext/2017/34TAHUN2017PP.pdf#page=11) shows how this works even when a building manager collects the money on the landlord’s behalf.
 
-The rule covers related amounts the tenant pays or recognises as a debt. The retailer’s tax adviser confirms that only the first six months’ charges qualify at this stage. If you pay the full year in advance or already owe the full amount, check the withholding period with your adviser before using an instalment schedule.
+The rule covers related amounts the tenant pays or recognises as a debt. The retailer’s tax adviser confirms that only the first six months’ charges qualify at this stage. If you pay the full year in advance or already owe the full amount, check the withholding period with your adviser before using an instalment schedule. If you also hire equipment for the shop, check [which withholding rule applies to each rental](/blog/tax-and-reporting/pph-23-or-pph-4-2-rent-indonesia).
 
 ## Compare the two payment instructions
 

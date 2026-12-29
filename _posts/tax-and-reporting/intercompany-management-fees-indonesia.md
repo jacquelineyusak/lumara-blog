@@ -45,13 +45,13 @@ For services between related companies, Indonesia’s [Finance Ministry Regulati
 
 For R14, keep the original request, the dates the rooms were unavailable and the test booking that shows guests could book them again. If the hotel also pays a software vendor for support, compare the vendor’s responsibilities with the work the parent did. Ask the reservations manager to explain any overlap.
 
-The regulation specifically identifies the [parent’s consolidated reporting costs](https://static.pajak.go.id/sites/default/files/2025-05/REGULATION%20OF%20THE%20MoF%20No.172%20year%202023%20-%20English.pdf#page=21) as a shareholder activity. Keep those costs separate even if the parent asks Bali to send figures for the report.
+The regulation specifically identifies the [parent’s consolidated reporting costs](https://static.pajak.go.id/sites/default/files/2025-05/REGULATION%20OF%20THE%20MoF%20No.172%20year%202023%20-%20English.pdf#page=21) as a shareholder activity. Keep those costs separate even if the parent asks Bali to send figures for [year-end group reporting](/blog/foundations/year-end-group-reporting-indonesia).
 
 Ask a transfer pricing adviser to check the arrangement when you agree the terms. The ticket log helps explain the service. The adviser still needs to assess the price against what independent parties would agree and confirm what documentation the company must prepare. [Articles 3–4 of the regulation](https://static.pajak.go.id/sites/default/files/2025-05/REGULATION%20OF%20THE%20MoF%20No.172%20year%202023%20-%20English.pdf#page=8) describe that analysis.
 
 ## What if the invoice is already due?
 
-Send the original invoice, agreement, due date and disputed amount to the tax preparer as soon as you spot the issue. **An internal payment hold may leave a tax deadline unchanged.** For income covered by [Article 26 of Indonesia’s Income Tax Law](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=242), payment, making the income available or reaching its due date can trigger withholding.
+Send the original invoice, agreement, due date and disputed amount to the tax preparer as soon as you spot the issue. If you rely on a treaty for repeat charges, check that the [Form DGT receipt](/blog/tax-and-reporting/foreign-supplier-tax-residency-indonesia) covers the parent company and the period in question. **An internal payment hold may leave a tax deadline unchanged.** For income covered by [Article 26 of Indonesia’s Income Tax Law](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=242), payment, making the income available or reaching its due date can trigger withholding.
 
 Ask the preparer to check [PPh 26 withholding and treaty eligibility](/blog/tax-and-reporting/pph-26-withholding-tax-foreign-payments-indonesia), the period affected by any correction and whether Indonesian VAT (PPN) applies. If the invoice includes a separate licence, send the [software terms and VAT records](/blog/tax-and-reporting/foreign-software-invoices-indonesia) too.
 

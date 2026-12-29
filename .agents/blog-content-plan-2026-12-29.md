@@ -1,8 +1,10 @@
 # Lumara Notes • What to write next
 
-**29 December 2026 · Internal editorial plan · January to May 2027**
+**29 December 2026 · Internal editorial plan · January to December 2027**
 
-**All 22 Saturdays from 2 January through 29 May 2027 are scheduled.** The next open Saturday is 5 June. The January quote comparison addresses a specific gap in the existing corporate filing guide. It shows how two providers can price different amounts of work for the same company. In the latest 28 days, the blog homepage received 14 of the domain’s 16 impressions for that service query. The other two impressions went to the local-business page. Neither page earned a click. [Search Console query and landing pages](https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Alumara.id&breakdown=page&metrics=CLICKS%2CIMPRESSIONS%2CCTR%2CPOSITION&num_of_days=28&compare_date=PREV&query=!annual%20corporate%20tax%20return%20service%20bali)
+**All 52 Saturdays from 2 January through 25 December 2027 are scheduled.** The [June to December calendar](#june-to-december-2027) completes the year. The next open Saturday is 1 January 2028.
+
+**January search opportunity.** The January quote comparison addresses a specific gap in the existing corporate filing guide. It shows how two providers can price different amounts of work for the same company. In the latest 28 days, the blog homepage received 14 of the domain’s 16 impressions for that service query. The other two impressions went to the local-business page. Neither page earned a click. [Search Console query and landing pages](https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Alumara.id&breakdown=page&metrics=CLICKS%2CIMPRESSIONS%2CCTR%2CPOSITION&num_of_days=28&compare_date=PREV&query=!annual%20corporate%20tax%20return%20service%20bali)
 
 **Deployment update, 29 December.** All [28 redirects](blog-url-checks-2026-12-29.md) passed in production and Google started validating the 404 fixes. All 32 sitemap URLs returned 200 with matching canonicals. The 27 articles now have 84 links to one another, every article receives at least one, and 11 links reach all seven main-site checklists. The blog home and tax archive now point directly to the corporate return guide. The [corporate return guide](https://lumara.id/blog/tax-and-reporting/corporate-income-tax-return-indonesia) explains quote scope, [PPh 26](https://lumara.id/blog/tax-and-reporting/pph-26-withholding-tax-foreign-payments-indonesia) has a supplier request and the [LKPM guide](https://lumara.id/blog/compliance/lkpm-notes) compares two projects.
 
@@ -75,6 +77,53 @@ The [commercial lease checklist](https://lumara.id/checklist/bali-commercial-lea
 All five simulated releases passed checks for HTML, Markdown, canonicals, the sitemap and incoming links. The 29 May build contains all 49 articles in the RSS feed and both text indexes.
 
 Official sources checked on 29 December 2026. Recheck Coretax procedures and applicable tax rules before publication. After each release check the live article, its referring pages and the checklist. Review the first 28 days of Search Console queries and relevant enquiries on or after 29 May, then 5, 12, 19 and 26 June respectively, allowing for processing time.
+
+## June to December 2027
+
+The remaining 30 Saturdays connect monthly bookkeeping with decisions owners make before the end of the year. We prioritised the effect on the reader’s decision and the fit with Lumara’s recurring services, using search evidence and the work needed to check each example as secondary considerations.
+
+- **Hospitality.** In the December sample of three search assistants, all three pointed to another publisher for villa payouts. We start with the owner’s side of a repair payment. Later guides follow a cancellation and a New Year stay into the next settlement. The earlier villa guide still covers routine bookings.
+- **Tax and compliance.** PPh 26 generated two of the three recent blog clicks. The new guide checks a repeat supplier’s residence evidence. The September LKPM guide handles a quarter with no investment additions, a different question from allocating an invoice across projects.
+- **Bookkeeping and management reports.** The search data below suggests interest in monthly reporting and property accounts. The new examples move from one bank error to supplier balances, contracts and outlet profitability. The final eight weeks cover preparation for the annual close and next year’s service budget.
+
+These observations concern related topics. They do not predict traffic for a new article. Each worked example is fictional. The [monthly handover](https://lumara.id/checklist/monthly-accountant) is the default next step. The [commercial lease](https://lumara.id/checklist/bali-commercial-lease), [PT PMA handover](https://lumara.id/checklist/pt-pma-handover), [first payday](https://lumara.id/checklist/first-payday) and [annual return](https://lumara.id/checklist/annual-tax-return) checklists cover more specific tasks. The dated December 2026 checklist would be out of season.
+
+| Saturday and guide | Reader’s decision | Review after 28 days |
+| --- | --- | --- |
+| [5 Jun · Villa owner statements](../_posts/foundations/villa-owner-statement-bali.md) | Match an owner’s top-up to a pump repair before withholding reserve money again. | 3 Jul |
+| [12 Jun · Replacement VAT invoices](../_posts/tax-and-reporting/input-vat-invoice-checks-indonesia.md) | Decide which supplier document to request when a purchase quantity or buyer identity is wrong. | 10 Jul |
+| [19 Jun · PT PMA mid-year review](../_posts/compliance/pt-pma-mid-year-review-bali.md) | Find an old invoice behind two unchanged totals before extending more credit. | 17 Jul |
+| [26 Jun · Bank reconciliation](../_posts/foundations/bank-reconciliation-bali.md) | Spot the duplicated transfer behind a payroll shortfall even though total cash agrees. | 24 Jul |
+| [3 Jul · Food delivery payouts](../_posts/foundations/food-delivery-payouts-bali.md) | Check each party’s share of a promotion and trace a separate advertising charge. | 31 Jul |
+| [10 Jul · PPh 23 or PPh 4(2) on rent](../_posts/tax-and-reporting/pph-23-or-pph-4-2-rent-indonesia.md) | Compare the studio lease, service charge and camera hire before paying two suppliers. | 7 Aug |
+| [17 Jul · Shareholder funding](../_posts/foundations/pt-pma-shareholder-funding-bali.md) | Separate a capital contribution from outstanding loan principal and a reimbursement. | 14 Aug |
+| [24 Jul · Receivables ageing](../_posts/foundations/accounts-receivable-ageing-bali.md) | Reassign a customer payment before chasing the wrong invoice. | 21 Aug |
+| [31 Jul · Hotel night audit](../_posts/foundations/hotel-night-audit-bali.md) | Check which business day and guest account should include a split dinner bill. | 28 Aug |
+| [7 Aug · Foreign supplier residence documents](../_posts/tax-and-reporting/foreign-supplier-tax-residency-indonesia.md) | Test the entity and period on a Form DGT receipt after the supplier changes. | 4 Sept |
+| [14 Aug · Foreign currency transfers](../_posts/foundations/multi-currency-bank-reconciliation-bali.md) | Trace a Friday USD payment into a Monday rupiah deposit and explain both charges. | 11 Sept |
+| [21 Aug · Supplier statements](../_posts/foundations/supplier-statement-reconciliation-bali.md) | Agree what to pay when the buyer and supplier each hold different documents. | 18 Sept |
+| [28 Aug · Wellness class packs](../_posts/foundations/wellness-package-reconciliation-bali.md) | Rebuild the remaining visits after a freeze, cancellation and refund. | 25 Sept |
+| [4 Sept · VAT registration threshold](../_posts/tax-and-reporting/vat-registration-threshold-indonesia.md) | Combine two stores’ sales and identify the transaction that changes the registration timetable. | 2 Oct |
+| [11 Sept · LKPM without new investment](../_posts/compliance/lkpm-no-new-investment-indonesia.md) | Check which operating figures still need updating in a quarter with no investment additions. | 9 Oct |
+| [18 Sept · Construction cost to complete](../_posts/foundations/construction-cost-to-complete-bali.md) | Remove a delivery already on site and price a change before confirming the margin. | 16 Oct |
+| [25 Sept · Villa booking cancellations](../_posts/foundations/villa-booking-cancellations-bali.md) | Match a refund against two later payouts, including one with no bank deposit. | 23 Oct |
+| [2 Oct · PPh 21 on a bonus](../_posts/tax-and-reporting/pph-21-bonus-indonesia.md) | Explain the change in take-home pay using the employee’s full monthly income. | 30 Oct |
+| [9 Oct · Bookkeeping software migration](../_posts/foundations/bookkeeping-software-migration-bali.md) | Catch a customer balance swap in a parallel run before switching systems. | 6 Nov |
+| [16 Oct · Profit by outlet](../_posts/foundations/profit-by-outlet-bali.md) | Compare an equal split of kitchen costs with what the owner could actually save. | 13 Nov |
+| [23 Oct · Restaurant cash-up](../_posts/foundations/restaurant-cash-up-bali.md) | Follow change from a staff advance through two shifts and the safe. | 20 Nov |
+| [30 Oct · Financial audit preparation](../_posts/foundations/financial-audit-preparation-bali.md) | Find two missing purchases before sending the auditor a report. | 27 Nov |
+| [6 Nov · Tax depreciation](../_posts/tax-and-reporting/fixed-asset-depreciation-indonesia.md) | Identify two asset groups on one supplier invoice and compare the tax and book schedules. | 4 Dec |
+| [13 Nov · Annual accounting budget](../_posts/foundations/annual-accounting-budget-bali.md) | Price the busy months and the extra account before comparing annual proposals. | 11 Dec |
+| [20 Nov · Group booking deposits](../_posts/foundations/hotel-group-booking-deposits-bali.md) | Apply both event deposits and return a personal spa charge to the guest’s bill. | 18 Dec |
+| [27 Nov · Year-end stocktake](../_posts/foundations/year-end-stocktake-bali.md) | Use another shop’s confirmation to check which goods the retailer controls. | 25 Dec |
+| [4 Dec · Corporate income tax credits](../_posts/tax-and-reporting/corporate-tax-credit-reconciliation-indonesia.md) | Reconcile two January transfers and a duplicate certificate before calculating the balance due. | 1 Jan 2028 |
+| [11 Dec · Company records at year-end](../_posts/compliance/year-end-company-records-indonesia.md) | Check the retention rules and recover a complete supplier transaction from backup. | 8 Jan 2028 |
+| [18 Dec · New Year villa bookings](../_posts/foundations/year-end-villa-bookings-bali.md) | Split a four-night stay by the actual rates and trace the January payout. | 15 Jan 2028 |
+| [25 Dec · Reporting to an overseas parent](../_posts/foundations/year-end-group-reporting-indonesia.md) | Find an account mapped to the wrong group line before posting another journal. | 22 Jan 2028 |
+
+**Release checks.** Each guide has at least three links from articles scheduled before June. There are 91 such links across 45 articles. The 30 guides also contain 16 links to one another. Links become active as their destination goes live and referring pages refresh. The blog should contain 79 published articles by the end of December.
+
+**Before publication**, revisit the primary sources for any changes since 29 December 2026, especially the tax rules, LKPM guidance, Coretax procedures and the service limits in the budget example. For each release, check the canonical URL, referring pages and sitemap after the cache refresh. Request indexing once the URL is public. Use the dates in the table for the first Search Console review, allowing for processing delays. Compare queries, clicks and relevant enquiries with the related guides.
 
 ## Earlier search checks
 

@@ -24,7 +24,7 @@ Start with the company’s current documents and existing reporting position. As
 | Date and source | Record the verified deadline or next review date and its basis |
 | Completion evidence | Link the final document, submission acknowledgement or review note |
 
-Keep a separate status for an item awaiting professional review. “Not yet confirmed” is more useful than an unsupported green tick.
+Keep a separate status for an item awaiting professional review. “Not yet confirmed” is more useful than an unsupported green tick. At the [mid-year review](/blog/compliance/pt-pma-mid-year-review-bali), ask which decisions are still waiting on those answers.
 
 ## Review changes as they happen
 
@@ -38,13 +38,13 @@ When you change accountants, record [who still has access to the company in Core
 
 A document folder answers “what do we hold?” The register answers “what happens next?” Link the two. If a file is missing, name the person obtaining it. If a submission needs a response, record the follow-up separately from the initial submission.
 
-If you prepare [quarterly investment activity reports (LKPM) for two locations](/blog/compliance/lkpm-quarterly-reconciliation-bali), give each site its own entry so a request for corrections at one location stays visible.
+If you prepare [quarterly investment activity reports (LKPM) for two locations](/blog/compliance/lkpm-quarterly-reconciliation-bali), give each site its own entry so a request for corrections at one location stays visible. For a site with [no new investment this quarter](/blog/compliance/lkpm-no-new-investment-indonesia), check staffing changes against the previous report.
 
 Maintain a version history for significant changes. Keep the final approved document distinct from working drafts so that the wrong version is not reused later.
 
 ## Set a repeatable review
 
-Choose a regular internal review suitable for the business. Check open items, upcoming dates and changes since the previous review. Close completed tasks only when their evidence is saved, and give unresolved tasks a specific next action.
+Choose a regular internal review suitable for the business. Check open items, upcoming dates and changes since the previous review. Close completed tasks only when their evidence is saved, and give unresolved tasks a specific next action. At year-end, ask a second person to [retrieve a complete transaction from the backup](/blog/compliance/year-end-company-records-indonesia).
 
 For company activity and licensing guidance, use the relevant current material in the [official OSS guide directory](https://oss.go.id/id/panduan). This register is an organizational tool; the company’s exact legal obligations require confirmation for its circumstances.
 

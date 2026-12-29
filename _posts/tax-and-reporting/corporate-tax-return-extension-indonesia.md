@@ -19,7 +19,7 @@ A corporate tax return extension gives you more time to file. **Pay any shortfal
 
 An Indonesian company can seek up to two extra months if its financial statements or their audit are unfinished. The ordinary corporate deadline is four months after the tax year ends. Submit the notice after year-end and before that deadline expires.
 
-Consider a fictional furniture exporter in Bali. It operates through a PT PMA, an Indonesian company with foreign investment. Its tax year ended on 31 December 2026, so its ordinary deadline is **30 April 2027**. The auditor expects to finish on 9 June. The director wants until **30 June 2027** to review and file the return.
+Consider a fictional furniture exporter in Bali. It operates through a PT PMA, an Indonesian company with foreign investment. Its tax year ended on 31 December 2026, so its ordinary deadline is **30 April 2027**. The auditor expects to finish on 9 June. The finance lead checks the [lists and supporting records the auditor requested](/blog/foundations/financial-audit-preparation-bali) for anything the company still needs to provide. The director wants until **30 June 2027** to review and file the return.
 
 Check the dates for your tax year with your preparer. Once DJP accepts a notice, the company cannot submit another one for that year. [DJP corporate extension guide, pages 3–5](https://www.pajak.go.id/media/tutorial-perpanjangan-penyampaian-spt-tahunan-badan-portal-00d8de28#page=3)
 

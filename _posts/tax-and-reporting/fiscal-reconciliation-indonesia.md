@@ -40,7 +40,7 @@ The fine stays in the accounts. This is a permanent difference, so there’s not
 
 ## Why the computer reduces fiscal profit
 
-The consultancy bought an office computer for IDR 20 million in January 2026 and started using it that month. The bookkeeper matches the invoice to asset PC-04 and traces IDR 4 million of depreciation to ledger account 6520.
+The consultancy bought an office computer for IDR 20 million in January 2026 and started using it that month. The bookkeeper matches the invoice to PC-04 in the [fixed asset register](/blog/tax-and-reporting/fixed-asset-depreciation-indonesia) and traces IDR 4 million of depreciation to ledger account 6520.
 
 The company expects to use the computer for five years and assumes no residual value. Its preparer finds office computers on the [Group 1 asset list](https://jdih.kemenkeu.go.id/api/download/46cededa-86ae-4cc9-93e5-b6bef8892074/2023pmkeuangan072.pdf#page=24) and confirms a four-year tax life under [Ministry of Finance Regulation 72/2023, Articles 2–5](https://jdih.kemenkeu.go.id/api/download/46cededa-86ae-4cc9-93e5-b6bef8892074/2023pmkeuangan072.pdf#page=3). Both schedules use straight-line depreciation, spreading the cost evenly over the relevant period.
 

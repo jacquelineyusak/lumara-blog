@@ -30,7 +30,7 @@ List work in progress separately. For each open task, record its status, the nex
 | Company administration | The company documents and compliance records relevant to the agreed new scope |
 | Open issues | Missing documents, unfinished corrections and questions requiring a business decision |
 
-Ask for an export format the new provider can actually use. A folder of final reports may not include the transaction-level records needed to continue the books.
+Ask for an export format the new provider can actually use. A folder of final reports may not include the transaction-level records needed to continue the books. If you are also [moving to new bookkeeping software](/blog/foundations/bookkeeping-software-migration-bali), test the import with a customer invoice that is still unpaid.
 
 ## Check the opening position
 
@@ -48,6 +48,6 @@ Before the cut-off, [check the Coretax handover against the next return](/blog/t
 
 ## Review the first handover together
 
-At the first review, confirm the account list, opening position, outstanding tasks and upcoming internal deadlines. Agree how documents will be shared, who answers questions and what the business receives after each close.
+At the first review, confirm the account list, opening position, outstanding tasks and upcoming internal deadlines. Agree how documents will be shared, who answers questions and what the business receives after each close. Compare the first invoice with your [annual accounting budget](/blog/foundations/annual-accounting-budget-bali) and separate any one-off handover charges.
 
 Lumara can scope [bookkeeping](https://lumara.id/services#bookkeeping), [tax reporting](https://lumara.id/services#tax-reporting) and [compliance support](https://lumara.id/services#compliance) separately or together. Start by sharing the business type, intended handover date and known gaps. The [bookkeeping cost guide](/blog/foundations/bookkeeping-costs-bali) explains the published starting scope and what to clarify in a quote.

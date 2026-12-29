@@ -24,7 +24,7 @@ Check the business activity number (*Nomor Kegiatan Usaha*, or NKU) and project 
 
 ## Trace three monthly closes to the equipment register
 
-The finance team takes the supplier invoices and asset register from each [month-end close](/blog/foundations/pt-pma-month-end-close-checklist). The figures below cover only replacement equipment. The preparer has checked the costs and confirmed that these purchases belong in this quarter. The replacements leave capacity unchanged.
+The finance team takes the supplier invoices and [asset register](/blog/tax-and-reporting/fixed-asset-depreciation-indonesia) from each [month-end close](/blog/foundations/pt-pma-month-end-close-checklist). The figures below cover only replacement equipment. The preparer has checked the costs and confirmed that these purchases belong in this quarter. The replacements leave capacity unchanged.
 
 | Month and invoice | Evidence from the hotels | Badung | Gianyar |
 | --- | --- | ---: | ---: |
@@ -51,7 +51,7 @@ For fixed capital, the [operational LKPM instructions in Annex XXVII](https://pe
 
 The company paid equipment suppliers **IDR 47 million** during the quarter. That covers all three purchases above plus IDR 5 million paid in January on a December invoice. The bookkeeper finds that invoice in Badung’s previous LKPM working papers. Its value is already in the IDR 460 million opening figure. The January transfer clears the supplier balance.
 
-The hotels also earned **IDR 2.8 billion in room revenue**. The managers check that amount against their [hotel sales records](/blog/foundations/hotel-revenue-reconciliation-bali). They give the preparer the operating figures separately, along with staffing changes and any issues at each site. The equipment schedule increases by **IDR 42 million**.
+The hotels also earned **IDR 2.8 billion in room revenue**. The managers check that amount against their [hotel sales records](/blog/foundations/hotel-revenue-reconciliation-bali). They give the preparer the operating figures separately, along with staffing changes and any issues at each site. The equipment schedule increases by **IDR 42 million**. In [a quarter without new investment](/blog/compliance/lkpm-no-new-investment-indonesia), check staff arrivals and departures even if the final headcount is unchanged.
 
 ## A worksheet for the quarterly handover
 

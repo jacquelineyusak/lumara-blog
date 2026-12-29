@@ -18,11 +18,11 @@ Being organized does not by itself determine the tax treatment of a transaction.
 Start with a complete list of accounts and sources used by the business. A bank statement alone may not explain cash payments, unpaid invoices or the context of a transfer.
 
 - **Sales:** invoices, credit notes, sales summaries and records of payment.
-- **Purchases:** supplier invoices, receipts and explanations for unclear items.
+- **Purchases:** supplier invoices, receipts and explanations for unclear items. For input VAT, [match the tax invoice to the purchase](/blog/tax-and-reporting/input-vat-invoice-checks-indonesia) and flag any replacement.
 - **Bank and cash:** complete period statements, cash records and reconciliation notes.
 - **People:** the relevant payroll or payment schedules, with access restricted to those who need them.
 - **Prior reporting:** working balances, earlier submissions and unresolved questions that affect the current handover.
-- **Changes:** new accounts, unusual transactions, corrections and changes in business activity.
+- **Changes:** new accounts, unusual transactions, corrections and changes in business activity. If another shop holds your goods, include a [stock count by location and owner](/blog/foundations/year-end-stocktake-bali).
 
 The [monthly handover checklist](https://lumara.id/checklist/monthly-accountant) gives you a starting point. Agree the exact list with the preparer. Different services and company circumstances require different inputs.
 
@@ -34,7 +34,7 @@ A simple transaction register can use these fields:
 | --- | --- |
 | Date and reference | Transaction date plus an invoice or document identifier |
 | Counterparty and description | Who was paid and what the payment relates to |
-| Amount and currency | The amount shown on the supporting record |
+| Amount and currency | The amount shown on the supporting record and, for [a transfer between currencies](/blog/foundations/multi-currency-bank-reconciliation-bali), both bank amounts |
 | Payment status | Paid, part-paid, unpaid or awaiting clarification |
 | Source document | A link to the invoice or receipt |
 | Review note | The specific question and the person who can answer it |

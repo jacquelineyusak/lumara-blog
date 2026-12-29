@@ -35,7 +35,7 @@ Keep VAT separate from sales revenue in the ledger so the sales total and the ta
 
 ## Who needs to check PKP status?
 
-*Pengusaha Kena Pajak* (PKP) is the status of a business registered with Indonesia’s Directorate General of Taxes (DJP) for VAT. If your company makes taxable supplies, check its turnover against the applicable registration rules and confirm when any registration takes effect. Eligible small businesses can choose to register voluntarily. A PT PMA uses the same starting questions about what it supplies, its turnover and its registration status. [Ministry of Finance Regulation PMK 164/2023, Articles 17–21](https://jdih.kemenkeu.go.id/dok/pmk-164-tahun-2023), [Indonesian VAT Law, Article 3A](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf)
+*Pengusaha Kena Pajak* (PKP) is the status of a business registered with Indonesia’s Directorate General of Taxes (DJP) for VAT. If your company makes taxable supplies, check its turnover against the [VAT registration threshold](/blog/tax-and-reporting/vat-registration-threshold-indonesia) and confirm when any registration takes effect. Eligible small businesses can choose to register voluntarily. A PT PMA uses the same starting questions about what it supplies, its turnover and its registration status. [Ministry of Finance Regulation PMK 164/2023, Articles 17–21](https://jdih.kemenkeu.go.id/dok/pmk-164-tahun-2023), [Indonesian VAT Law, Article 3A](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf)
 
 Businesses with several income streams should classify each one. For example, food and drink served by a qualifying restaurant and certain hotel or villa accommodation services may fall under local tax rules. A company that also supplies equipment or provides separately contracted services should check those transactions on their own facts. [Ministry of Finance Regulation PMK 70/2022 on supplies outside PPN](https://jdih.kemenkeu.go.id/dok/70-pmk-03-2022)
 
@@ -43,7 +43,7 @@ Businesses with several income streams should classify each one. For example, fo
 
 1. **Classify sales.** Review what the business supplied and how VAT applies to it. Use the contract, order or service description when the invoice combines several items.
 2. **Issue the required tax invoice.** Check the invoice timing and customer details, and match each tax invoice to the sale it supports.
-3. **Review purchase VAT.** Match supplier tax invoices or recognised equivalents to recorded purchases. Flag missing or inaccurate documents and mark credits that need an eligibility check.
+3. **Review purchase VAT.** [Match supplier tax invoices](/blog/tax-and-reporting/input-vat-invoice-checks-indonesia) or recognised equivalents to recorded purchases. Flag missing or inaccurate documents and mark credits that need an eligibility check.
 4. **Reconcile and calculate.** Compare the VAT working papers with the sales and purchases in the ledger. Review adjustments such as returns or cancelled invoices before you work out the balance.
 5. **Pay and report.** Arrange any payment due and file the applicable return. Keep the final calculation, related evidence and filing receipt together. [DJP Regulation PER-11/PJ/2025 on tax invoices and VAT reporting](https://static.pajak.go.id/sites/default/files/lampiran/PER-11_PJ_2025_0.pdf), [DJP’s guide to preparing a monthly VAT return in Coretax](https://pajak.go.id/id/coretaxpedia/cara-buat-spt-masa-ppn)
 

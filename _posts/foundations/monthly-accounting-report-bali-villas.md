@@ -52,13 +52,13 @@ The bookkeeper starts with IDR 8 million. Guests paid IDR 60 million for complet
 
 The manager kept its IDR 6 million fee from the money collected for the owners. Adding a second IDR 6 million receipt for that fee would make the bank reconciliation fail. If finance moved the fee between accounts, match both sides of the transfer before combining the balances.
 
-For bookings paid through a platform, start one step earlier. Use the [villa bookings and payouts example](/blog/foundations/villa-bookkeeping-bali) to trace a refund and platform deduction through to the bank.
+For bookings paid through a platform, start one step earlier. Use the [villa bookings and payouts example](/blog/foundations/villa-bookkeeping-bali) to trace a refund and platform deduction through to the bank. If the platform [recovers a refund from a later payout](/blog/foundations/villa-booking-cancellations-bali), keep both booking references.
 
 ## Check each owner’s balance before releasing money
 
 Villa Garden’s owner is due IDR 16 million. Villa Bay’s owner is due IDR 8 million. Suppose the bookkeeper posts IDR 2 million of Garden’s transfer to Bay by mistake. Garden’s statement would show IDR 18 million due and Bay’s would show IDR 6 million. The total would still be IDR 24 million.
 
-Before approving transfers, check the payee and bank reference against each owner’s statement. Match the fee to the signed agreement and the list of completed stays. Carry the two closing balances into January separately.
+Before approving transfers, [check the payee and bank reference against each owner’s statement](/blog/foundations/villa-owner-statement-bali). Match the fee to the signed agreement and the list of completed stays. Carry the two closing balances into January separately. For a [booking that spans December and January](/blog/foundations/year-end-villa-bookings-bali), keep the price for each night with the stay dates.
 
 The reservations lead also checks the IDR 6 million advance against Villa Bay’s January booking. Keep the booking reference, arrival date and cancellation terms with that amount. If the guest cancels, record the agreed refund or credit against the booking before calculating the next owner payment.
 
