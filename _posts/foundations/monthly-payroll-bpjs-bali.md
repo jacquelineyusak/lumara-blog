@@ -53,6 +53,8 @@ The owner rejects the earlier file. The bookkeeper creates a new one from the ap
 
 The bookkeeper matches each successful transfer to a staff ID. The five payments add up to IDR 24,600,000. Keep the approved payroll version and payment references together so you can trace any one payslip to the bank.
 
+The owner can use the total and transfer date to [check the daily cash balance in the weekly forecast](/blog/foundations/13-week-cash-flow-forecast-bali). Keep individual payslips and account details in the payroll folder.
+
 ## Who follows up on BPJS and PPh 21?
 
 The bank confirmations cover staff transfers only. The café tracks contributions to Indonesia’s BPJS health and employment programmes separately from employee income tax withholding (PPh 21). The reviewers have checked the amounts used in June payroll. Two questions about the paperwork remain open.

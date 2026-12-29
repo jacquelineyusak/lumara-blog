@@ -32,6 +32,8 @@ Add a review whenever the business changes an activity, location, staffing arran
 
 For example, opening another operating location should trigger a check of what the company already holds, what the planned activity requires and who will confirm the next steps. Record that review before assuming an existing document covers the new situation.
 
+When you change accountants, record [who still has access to the company in Coretax](/blog/tax-and-reporting/coretax-access-handover-indonesia). If a tax adviser’s appointment ends, keep the evidence with the review and name the person handling any open correspondence.
+
 ## Separate records from actions
 
 A document folder answers “what do we hold?” The register answers “what happens next?” Link the two. If a file is missing, name the person obtaining it. If a submission needs a response, record the follow-up separately from the initial submission.

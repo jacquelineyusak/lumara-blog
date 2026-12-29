@@ -36,7 +36,7 @@ These are [Lumara’s published starting prices](https://lumara.id/services) as 
 
 ## What can change the quote?
 
-A larger transaction volume, more accounts, incomplete records or historical work can change the amount of work involved. The same applies when the company needs several services coordinated together. Ask the provider to separate recurring work from any initial cleanup or other work outside the monthly scope.
+A larger transaction volume, more accounts, incomplete records or historical work can change the amount of work involved. The same applies when the company needs several services coordinated together. Ask the provider to separate recurring work from any initial cleanup or other work outside the monthly scope. If your cafés share a kitchen, ask whether the quote covers [reconciling stock transfers and food costs by outlet](/blog/foundations/restaurant-food-cost-bali).
 
 For example, a company with two current accounts but several months of unresolved transactions should disclose that backlog when asking for a quote. A [catch-up bookkeeping quote](/blog/foundations/catch-up-bookkeeping-bali) should specify which months need work and when the regular monthly fee begins.
 

@@ -44,6 +44,8 @@ Inventory the systems involved, the account owner and the level of access requir
 
 Use [DJP’s guide to delegating Coretax access](https://pajak.go.id/id/coretaxpedia/ketentuan-pendelegasian-wewenang) to check which permissions the outgoing accountant still holds and which the new accountant needs.
 
+Before the cut-off, [check the Coretax handover against the next return](/blog/tax-and-reporting/coretax-access-handover-indonesia). A finance officer who can draft withholding certificates may still need a separate role to draft the monthly return.
+
 ## Review the first handover together
 
 At the first review, confirm the account list, opening position, outstanding tasks and upcoming internal deadlines. Agree how documents will be shared, who answers questions and what the business receives after each close.

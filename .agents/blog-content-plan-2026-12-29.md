@@ -1,8 +1,8 @@
 # Lumara Notes • What to write next
 
-**29 December 2026 · Internal editorial plan · January to April 2027**
+**29 December 2026 · Internal editorial plan · January to May 2027**
 
-**All 17 Saturdays from 2 January through 24 April 2027 are scheduled.** The next open Saturday is 1 May. The January quote comparison addresses a specific gap in the existing corporate filing guide. It shows how two providers can price different amounts of work for the same company. In the latest 28 days, the blog homepage received 14 of the domain’s 16 impressions for that service query. The other two impressions went to the local-business page. Neither page earned a click. [Search Console query and landing pages](https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Alumara.id&breakdown=page&metrics=CLICKS%2CIMPRESSIONS%2CCTR%2CPOSITION&num_of_days=28&compare_date=PREV&query=!annual%20corporate%20tax%20return%20service%20bali)
+**All 22 Saturdays from 2 January through 29 May 2027 are scheduled.** The next open Saturday is 5 June. The January quote comparison addresses a specific gap in the existing corporate filing guide. It shows how two providers can price different amounts of work for the same company. In the latest 28 days, the blog homepage received 14 of the domain’s 16 impressions for that service query. The other two impressions went to the local-business page. Neither page earned a click. [Search Console query and landing pages](https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Alumara.id&breakdown=page&metrics=CLICKS%2CIMPRESSIONS%2CCTR%2CPOSITION&num_of_days=28&compare_date=PREV&query=!annual%20corporate%20tax%20return%20service%20bali)
 
 **Deployment update, 29 December.** All [28 redirects](blog-url-checks-2026-12-29.md) passed in production and Google started validating the 404 fixes. All 32 sitemap URLs returned 200 with matching canonicals. The 27 articles now have 84 links to one another, every article receives at least one, and 11 links reach all seven main-site checklists. The blog home and tax archive now point directly to the corporate return guide. The [corporate return guide](https://lumara.id/blog/tax-and-reporting/corporate-income-tax-return-indonesia) explains quote scope, [PPh 26](https://lumara.id/blog/tax-and-reporting/pph-26-withholding-tax-foreign-payments-indonesia) has a supplier request and the [LKPM guide](https://lumara.id/blog/compliance/lkpm-notes) compares two projects.
 
@@ -53,6 +53,28 @@ The earlier search data points to two needs among Bali businesses, annual compan
 The first two posts use the [annual return checklist](https://lumara.id/checklist/annual-tax-return). The last two use the [monthly handover checklist](https://lumara.id/checklist/monthly-accountant). The instalment example links back to both April tax guides. Thirteen links from earlier guides and two within April passed simulated releases. All four appear in the 24 April sitemap, feed and text indexes.
 
 Official sources checked on 29 December 2026. Recheck any changes to the tax rules or Coretax process before relying on an example. After each release, confirm the article and incoming links on the live site. Review the first 28 days of search performance on or after 1, 8, 15 and 22 May respectively, allowing for processing time.
+
+## May 2027
+
+The first week follows the April filing guides. A director changing providers needs to recover the last filing receipt and test access for the next monthly return. The other four articles start with decisions directors already have to make when approving rent, reviewing café costs, paying a parent company or placing an order.
+
+The December Search Console snapshot below gives us evidence about related pages. PPh 26 earned two clicks on 41 impressions. The monthly financial management query had 11 blog impressions and the property bookkeeping query had three. Demand for the individual May topics is unmeasured. Scores use the same editorial weights as the January shortlist.
+
+| Saturday and article | What the reader can check | Incoming links from earlier guides | Inputs · Score |
+| --- | --- | --- | --- |
+| [1 May · Coretax access](../_posts/tax-and-reporting/coretax-access-handover-indonesia.md) | Can the employee who prepares certificates also draft the return? Test both roles before the old adviser leaves and check who can sign. | Switching accountants, tax-ready records, compliance register | 9/10/6/6 · 8.4 |
+| [8 May · Commercial lease payments](../_posts/tax-and-reporting/commercial-lease-payments-bali.md) | Why does a payment equal to the quoted rent also settle a service charge? Compare two clauses and trace both transfers. | PPh 4(2), property records, PT PMA accounting | 9/9/6/6 · 8.1 |
+| [15 May · Restaurant food cost](../_posts/foundations/restaurant-food-cost-bali.md) | Does a stock transfer explain both cafés’ costs? Fix the units, then check the half-kilo difference that remains. | Restaurant bookkeeping, monthly routine, bookkeeping costs | 8/9/5/8 · 7.7 |
+| [22 May · Intercompany management fees](../_posts/tax-and-reporting/intercompany-management-fees-indonesia.md) | Which support tickets belong to the Bali hotel? Recalculate the charge and match a USD 1,200 credit to both statements. | Overseas software, PPh 26, monthly tax reporting | 8/8/7/5 · 7.5 |
+| [29 May · 13-week cash flow forecast](../_posts/foundations/13-week-cash-flow-forecast-bali.md) | When can January’s villa manager order linen? Compare two payment dates with identical weekly balances and test a delayed receipt. | Villa management report, PT PMA close, monthly payroll | 8/8/5/8 · 7.4 |
+
+The [commercial lease checklist](https://lumara.id/checklist/bali-commercial-lease) supports 8 May. The other four use the [monthly accountant checklist](https://lumara.id/checklist/monthly-accountant). The lease guide also points to the Coretax role check, and the forecast links to the split lease payment. These two links connect the May guides in addition to the 15 from earlier articles.
+
+**Search comparison.** The [guide to selecting a corporate tax consultant](https://www.aurelion.co.id/insights/how-to-choose-a-tax-consultant-for-an-indonesian-company/) and [commercial lease overview](https://www.dfdl.com/insights/content-hub/articles/commercial-lease-agreements-indonesia-legal-risks) cover broader decisions. Our guides let the reader test one handover and verify one payment. The [food cost calculator](https://tools.truecountservices.com/food-cost-variance-calculator) compares totals. Our two-outlet worksheet shows a transfer error that cancels out in the total. The [management fee review](https://jakartalegalid.com/intercompany-management-fees-indonesia/) explains the evidence needed. Our example follows the correction back into the ledger. The [13-week planning example](https://villa-tax.operium.store/services/accounting/cash-flow-planning-13-week-forecast) shows a weekly shortfall. Our worksheet tests a shortfall between two dates in a week that closes above the minimum.
+
+All five simulated releases passed checks for HTML, Markdown, canonicals, the sitemap and incoming links. The 29 May build contains all 49 articles in the RSS feed and both text indexes.
+
+Official sources checked on 29 December 2026. Recheck Coretax procedures and applicable tax rules before publication. After each release check the live article, its referring pages and the checklist. Review the first 28 days of Search Console queries and relevant enquiries on or after 29 May, then 5, 12, 19 and 26 June respectively, allowing for processing time.
 
 ## Earlier search checks
 

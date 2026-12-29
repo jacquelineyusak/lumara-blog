@@ -78,7 +78,7 @@ It can apply where the arrangement qualifies as a lease of land or a building. A
 
 ### Who pays final tax on a commercial lease?
 
-A tenant that is required to act as a withholding party handles the deduction and remittance. If the tenant is outside those rules, the party receiving or earning the qualifying rent pays the tax directly. Confirm the tenant’s status and document who will handle payment and reporting before the first settlement. [PP 34/2017, Article 3](https://www.pajak.go.id/id/peraturan/pajak-penghasilan-atas-penghasilan-dari-persewaan-tanah-danatau-bangunan)
+A tenant that is required to act as a withholding party handles the deduction and remittance. If the tenant is outside those rules, the party receiving or earning the qualifying rent pays the tax directly. Confirm the tenant’s status and document who will handle payment and reporting before [the first commercial lease payment](/blog/tax-and-reporting/commercial-lease-payments-bali). [PP 34/2017, Article 3](https://www.pajak.go.id/id/peraturan/pajak-penghasilan-atas-penghasilan-dari-persewaan-tanah-danatau-bangunan)
 
 ### Do all renovation and maintenance payments attract construction final tax?
 

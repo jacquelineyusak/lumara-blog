@@ -31,6 +31,8 @@ Give the bookkeeper the start and end dates of both plans so they can assign the
 
 If a director used a personal card, check where the credit landed before you [reimburse the director](/blog/foundations/pt-pma-director-reimbursement-bali).
 
+If an overseas parent bills the hotel for support, compare the work with the support already included in the subscription. Ask for the service tickets behind the [parent company’s management fee](/blog/tax-and-reporting/intercompany-management-fees-indonesia).
+
 ## Where can you find evidence of PPN?
 
 **Start with the marketplace receipt.** Indonesia appoints certain digital sellers and platforms to collect PPN under its electronic commerce rules (PMSE). Check the exact legal entity and the date its appointment took effect. Look for a paid invoice, billing record or order receipt that confirms both collection and payment. The Directorate General of Taxes (DJP) publishes [the collector list and evidence requirements](https://pajak.go.id/id/tentang-pajak/digital).

@@ -44,6 +44,8 @@ All amounts in the report are in **millions of Indonesian rupiah**. The example 
 
 **The director puts the linen order on hold.** Operations will ask for revised terms. Finance will check when payroll falls due and how much cash the company needs until its next fee comes in.
 
+Before agreeing to a deposit, [test the supplier’s proposed dates in a 13-week cash flow forecast](/blog/foundations/13-week-cash-flow-forecast-bali). A Friday receipt can leave the week looking comfortable even when Tuesday’s payroll leaves too little in the bank.
+
 ## Check the IDR 40 million against the bank
 
 The bookkeeper starts with IDR 8 million. Guests paid IDR 60 million for completed stays and IDR 6 million in advance for January. The company transferred IDR 30 million to owners and paid staff IDR 4 million. The closing balance across the accounts is IDR 40 million.

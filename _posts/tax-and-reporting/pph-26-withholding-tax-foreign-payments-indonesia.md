@@ -29,6 +29,8 @@ Review overseas consulting and other professional service fees, software or bran
 
 For [overseas software subscriptions](/blog/tax-and-reporting/foreign-software-invoices-indonesia), check who earns the fee each time the billing arrangement changes. A VAT line on the receipt leaves the withholding question open.
 
+If the supplier is your overseas parent, [check how it calculated the intercompany management fee](/blog/tax-and-reporting/intercompany-management-fees-indonesia). Tell the preparer about a disputed charge as soon as you identify it, even if the parent has yet to issue a credit note.
+
 ## What to check before an overseas payment
 
 1. **Confirm who earns the income.** Record the contracting party, its tax residence and applicable tax identification details. Ask about any office, personnel or other business activity in Indonesia that needs review.

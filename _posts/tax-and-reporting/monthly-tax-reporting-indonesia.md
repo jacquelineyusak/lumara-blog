@@ -50,6 +50,8 @@ A PT PMA pays staff wages and a bonus, receives a local company's invoice for ma
 
 If a [villa company’s monthly accounting report](/blog/foundations/monthly-accounting-report-bali-villas) includes a guest deposit, give the preparer both the payment date and the dates of the stay.
 
+If the company also pays for support from its overseas parent, [match the parent’s invoice and any credit note](/blog/tax-and-reporting/intercompany-management-fees-indonesia) to the work the villa team received. Include the original due date in the handover.
+
 If several of these situations apply to your company, Lumara can help you agree which records to prepare each month and which calculations and filings to include in your scope. [Lumara tax reporting services](https://lumara.id/services#tax-reporting)
 
 ## What to hand over each month

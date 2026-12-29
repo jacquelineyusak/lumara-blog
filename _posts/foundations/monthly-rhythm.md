@@ -27,7 +27,7 @@ The records you match depend on how customers pay. A café can [trace a delivery
 
 A simple summary can contain the period, accounts included, documents received, reconciliation status and open questions. Add the responsible person and next action for each exception.
 
-For example, an entry such as “supplier invoice missing” should identify the payment date and amount, who will request the invoice and when the issue will be reviewed again. It then becomes a manageable task instead of a vague reminder.
+For example, an entry such as “supplier invoice missing” should identify the payment date and amount, who will request the invoice and when the issue will be reviewed again. For a café, a note to [check a difference in the stock count](/blog/foundations/restaurant-food-cost-bali) could name the ingredient, the outlet and the manager who will recount it before service.
 
 ## Keep bookkeeping and tax reporting connected
 
