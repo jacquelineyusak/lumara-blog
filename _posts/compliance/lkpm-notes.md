@@ -1,71 +1,67 @@
 ---
-title: "LKPM reporting checklist for a PT PMA"
-excerpt: "Compare a café fit-out with a project on hold. Check new spending against the previous LKPM and gather records for each site, even before the first sale."
+title: "LKPM reporting checklist for a PT PMA in Bali"
+excerpt: "Gather the OSS project details, previous LKPM, investment records and staffing changes for each site. Check a café fit-out alongside a project on hold."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-07-10"
 author:
   name: "Jacqueline Yusak"
   picture: "/assets/blog/jacqueline.jpg"
 updated: "2026-12-29"
+editorial:
+  sourcesChecked: "2026-12-29"
 ---
 
-A café can have a stack of invoices for a kitchen fit-out before it serves its first customer. Keep those invoices handy when you prepare your investment activity report, or *Laporan Kegiatan Penanaman Modal* (LKPM).
+To prepare an LKPM for a PT PMA in Bali, **gather one set of records for each reportable business activity and location**. Start with the project details in Indonesia’s Online Single Submission system (OSS) and the last approved report. Add investment records, staffing changes, operating figures where applicable, licensing updates and any obstacles to progress.
 
-If you run a PT PMA, an Indonesian limited liability company with foreign investment, start with the records for each business activity and location. The checklist below helps you show your preparer what changed during the period.
+An LKPM (*Laporan Kegiatan Penanaman Modal*) is Indonesia’s investment activity report. A PT PMA is an Indonesian limited liability company with foreign investment. Even before a café serves its first customer, the company may have a kitchen fit-out to report.
 
-## Confirm the reporting context first
+## Which activities and locations should you check in OSS?
 
-Record the company’s business identification number (NIB), the activity, its location and the reporting period. Ask your preparer to check the business classification, project stage and reporting obligation in Indonesia’s Online Single Submission system (OSS). The [OSS guide directory](https://oss.go.id/id/panduan) has instructions for different stages.
+Check main and supporting activities with your preparer. Two activities at the same address can have separate records. For each, check the company’s business identification number (NIB), business activity number (NKU), business classification code (KBLI) and project address against OSS. [BKPM Regulation 5/2025, Article 285](https://jdih-storage.bkpm.go.id/jdih/jdih/2025Permeninvesthil005-.pdf#page=185) · [LKPM preparation form, Annex XXVII](https://jdih-storage.bkpm.go.id/jdih/jdih/2025Permeninvesthil005-.pdf#page=585)
 
-For medium and large businesses, [Article 286 of BKPM Regulation 5/2025, as amended by Regulation 7/2026](https://jdih-storage.bkpm.go.id/jdih/jdih/2026Permeninveshil007-.pdf#page=61) distinguishes the preparation stage from the operational or commercial stage. Sales alone cannot tell you which stage applies.
+Indonesia classifies a PT PMA as a [large business under Article 26(1)](https://jdih-storage.bkpm.go.id/jdih/jdih/2026Permeninveshil007-.pdf#page=16). A PT PMA subject to LKPM reporting [files quarterly under Article 286](https://jdih-storage.bkpm.go.id/jdih/jdih/2026Permeninveshil007-.pdf#page=61). Check the stage for each activity. A café fitting out its kitchen and a café ready to open could both have zero sales but need different forms.
 
-Keep a copy of the previous submission and any follow-up comments beside the current working file. That makes changes easier to identify and helps avoid treating a cumulative figure as a new amount for the current period.
+- **During preparation or construction**, ask the site lead what work has been completed, what equipment has arrived and what is holding up the opening. Match those answers to the [OSS preparation-stage guide](https://s3.oss.go.id/oss/cms/Laporan-Kegiatan-Penanaman-Modal---Non-Usaha-Mikro-dan-Kecil-%28LKPM---Non-UMK%29-Tahap-Konstruksi_Persiapan-a583d1e62d974a9f93e1d74d6922cab5.pdf).
+- **Once ready for operations or commercial activity**, check the readiness declaration in OSS. Use the [OSS operational-stage guide](https://s3.oss.go.id/oss/cms/Laporan-Kegiatan-Penanaman-Modal---Non-Usaha-Mikro-dan-Kecil-%28LKPM---Non-UMK%29-Tahap-Operasional-dan_atau-Komersial-913097d05bc73150be09165bb43b22ac.pdf) to identify the production or service figures the form requests.
 
-## Build one preparation folder
+## What records should you give your LKPM preparer?
 
-Keep these records together in a folder for each period.
+Use this checklist to gather supporting records. The fields and attachments to submit depend on your activity and stage.
 
-| Section | What to gather | What to check before handover |
+[Download the LKPM project worksheet (Excel)](/blog/worksheets/lkpm-project-reconciliation.xlsx). Replace the two example rows with your figures. It adds each period’s new spending to the previous total and flags differences against the ledger. Use it to prepare for review. You still submit the report through OSS.
+
+| Who to ask | Records to gather for each activity and location | Check before handover |
 | --- | --- | --- |
-| Company and project | Current company identifiers, activity and project-location details | Do the working records match the information held in OSS? |
-| Investment activity | A schedule of relevant expenditure and its supporting documents | Can each entry be traced to a document and the correct period? |
-| Staffing | The working headcount record and changes during the period | Has the person responsible for staffing checked the information? |
-| Business activity | A summary of operational changes, project progress and relevant business records | Are explanations clear enough for someone outside daily operations? |
-| Open issues | Missing documents, questions and previous reviewer comments | Does each issue have an owner and a next action? |
-| Submission record | The final approved figures and evidence of submission or follow-up | Can the next preparer see what was submitted and what remains open? |
+| OSS account administrator | Project details, reporting period, last approved LKPM and any correction requests | Do the previous totals in OSS match the approved report for this activity? |
+| Bookkeeper | Investment plan, ledger, asset register, invoices, payment records and any working capital calculation | Which amounts are planned, which were reported earlier and which are new this period? |
+| Payroll lead | Previous headcount, arrivals and departures, with the breakdown requested in OSS | Does the opening headcount plus arrivals less departures match the closing roster? |
+| Site manager | Progress reports, delivery notes and any production or service records | Can the manager explain a delay or confirm when the site was ready to open? |
+| Compliance lead | Permit status, evidence of applicable commitments and unresolved issues | What changed this period, and who will follow up? |
 
-This folder structure is a suggested internal process. It is not a claim that every business must attach the same documents or complete the same fields.
+For a first report, flag that there is no previous LKPM. Give the preparer the project start date and records of earlier spending so they can check the opening figures. If a previous report exists but you cannot find it, [request the handover records](/blog/foundations/switching-accountants) before assuming the opening amount was zero.
 
-## Reconcile before handing over
+## How do you check fit-out costs before the first sale?
 
-Compare the working schedule with the supporting records. Flag unexplained differences, duplicate entries and transactions that belong to another period. Keep uncertain items visible in an exceptions list rather than silently changing a figure to make totals match.
+Suppose a company is fitting out a café in Badung and has paused work at a second site in Gianyar. Neither has opened. The preparer has confirmed both are at the preparation stage. This example covers only the fit-out portion of each site’s investment.
 
-### How to check two projects with no sales
-
-Suppose a company is fitting out a café and has paused work on a second site. Neither has opened. Start with the cumulative fit-out costs in each site’s previous LKPM, then check what changed in the ledger.
-
-| Fit-out costs | Café before opening | Second site on hold |
+| Fit-out costs | Badung café | Gianyar site on hold |
 | --- | --- | --- |
 | Total in the previous LKPM | IDR 60 million | IDR 40 million |
 | New costs this period | IDR 25 million | IDR 0 |
 | Total to check against the ledger | IDR 85 million | IDR 40 million |
 
-The café contractor’s statement shows IDR 85 million of work to date. Match the IDR 25 million increase to the new invoice and payment record. Counting the full statement again would duplicate the IDR 60 million already reported.
+The Badung contractor’s statement shows IDR 85 million of work to date. The preparer checks the new invoice, work completed and payment record against the ledger. The amount to review as *Tambahan Realisasi* (investment added this period) is **IDR 25 million**. Entering the full statement would count the earlier IDR 60 million twice.
 
-At the second site, check for late invoices and ask the site lead when work stopped and why. The zero in the worksheet refers only to new fit-out costs. Confirm any staffing changes at both sites and ask your preparer what to report for each one.
+In Gianyar, check for late invoices and ask the site lead when work stopped and why. The zero in the worksheet refers only to new fit-out costs. If someone moved from Gianyar to Badung, ask payroll to check both sites even if the company’s total headcount stayed the same.
 
 The [PT PMA month-end close checklist](/blog/foundations/pt-pma-month-end-close-checklist) shows how to trace one fit-out invoice to two project locations.
 
 Once both sites are trading, [reconcile the quarter’s purchases by location](/blog/compliance/lkpm-quarterly-reconciliation-bali). If both managers send the same invoice, check the delivery notes to see what each site received. If a site is operating but made no purchases, check [what to include in an LKPM with no new investment](/blog/compliance/lkpm-no-new-investment-indonesia).
 
-## Agree who approves and follows up
+## When should you check the filing window and approval?
 
-Assign one person to provide missing information, one to review the completed working figures and one to monitor the submission status. Save the final version separately from drafts. After submission, keep the receipt and check OSS for any requests to clarify or correct the report.
+1. **Before setting the review date**, check the [OSS announcements for your period](https://oss.go.id/id/pengumuman). OSS can adjust the window. For example, the [fourth-quarter 2026 notice](https://oss.go.id/id/pengumuman/penyampaian-lkpm-triwulan-iv-dan-semester-ii-tahun-2026) gives **1–10 January 2027** for that quarter. Check for later notices before filing.
+2. **Before submission**, list each unresolved difference, the document needed and who will supply it. Agree who will approve the figures for each project. Leave time for corrections within the reporting window.
+3. **After submission**, save the submitted report and OSS receipt. Check OSS for a separate approval or request for corrections. Record the outcome and who will follow up in your [company compliance register](/blog/compliance/compliance-checklist). [Articles 286–287 as amended by BKPM Regulation 7/2026](https://jdih-storage.bkpm.go.id/jdih/jdih/2026Permeninveshil007-.pdf#page=62)
 
-The [official OSS LKPM preparation-stage guide](https://s3.oss.go.id/oss/cms/Laporan-Kegiatan-Penanaman-Modal---Non-Usaha-Mikro-dan-Kecil-%28LKPM---Non-UMK%29-Tahap-Konstruksi_Persiapan-a583d1e62d974a9f93e1d74d6922cab5.pdf) describes the reporting workflow for that specific stage. Use the guide that matches your business rather than assuming this one applies to every company.
-
-## Check the current reporting window
-
-Do not reuse an old reporting date without checking it. Confirm the current period and window in OSS and the relevant official announcement. This preparation guide does not set a statutory deadline or determine whether a particular company must report.
-
-Lumara offers [LKPM and business compliance support](https://lumara.id/services#compliance). Share the business type, current reporting position and any outstanding questions to establish the scope. Use a [company compliance register](/blog/compliance/compliance-checklist) to track who will follow up.
+[Lumara’s LKPM preparation and submission service](https://lumara.id/services#compliance) starts at **IDR 900,000 per report** as of 29 December 2026. For a quote, [tell us how many activities and locations you have](https://lumara.id/contact), which are still preparing to open, the last approved period and whether OSS has asked for a correction. A short description is enough for the first enquiry.

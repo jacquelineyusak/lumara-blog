@@ -1,6 +1,6 @@
 ---
 title: "PT PMA accounting services in Bali"
-excerpt: "Compare monthly bookkeeping and tax reporting for a PT PMA in Bali. See starting fees, a sample handover and how to scope payroll and LKPM reports separately."
+excerpt: "Compare Lumara’s bookkeeping, monthly tax reporting and LKPM fees for a PT PMA in Bali. See what a director can ask for at month-end."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-11-21"
 updated: "2026-12-29"
@@ -9,15 +9,42 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-For a PT PMA in Bali, start with the monthly handover. Ask your accountant for a reconciled ledger, unpaid supplier balances and a list of decisions for the directors. [Lumara’s bookkeeping fee](https://lumara.id/services#bookkeeping) covers the monthly close. Tax filings are quoted separately, so name each return and agree who will sign and submit it.
+Lumara provides [monthly bookkeeping and tax reporting for PT PMAs in Bali](https://lumara.id/pt-pma-accounting-bali). A PT PMA is an Indonesian limited liability company with foreign investment. You can ask Lumara to close the books, handle agreed tax returns or do both. **Lumara quotes tax filings separately from bookkeeping.** Ask whether your quote includes preparing and filing the annual corporate return.
+
+## How much does PT PMA accounting cost in Bali?
+
+Lumara’s bookkeeping starts at **IDR 2,000,000 per month for up to 100 transactions and two accounts**. When comparing [Lumara’s published fees](https://lumara.id/services) with another quote, check who prepares the records and which returns each provider will file. We checked these prices on 29 December 2026.
+
+| Service | Published starting price | Scope to confirm |
+| --- | --- | --- |
+| Bookkeeping | IDR 2,000,000 per month | Up to 100 transactions and two accounts at the starting scope. Tax filings are quoted separately. |
+| Monthly company tax reporting | IDR 1,000,000 per month | For straightforward companies without VAT registration (non-PKP) with up to three employees. You supply reconciled records and agree the filing types in advance. |
+| Company compliance monitoring | IDR 750,000 per month | Confirm which documents, licences and renewal dates are covered. |
+| Investment activity report (LKPM) preparation and submission | IDR 900,000 per report | Confirm the projects, reporting periods and follow-up work in the quote. |
+| BPJS or NPWP registration | IDR 750,000 per registration | Confirm which registrations and workers are included. |
+| Payroll and BPJS payment administration | Payroll is quoted by scope. BPJS payment administration is IDR 100,000 per month. | Confirm the payroll cycle, employee count and how contributions are authorised. |
+
+A villa operator with two accounts might see a single bank deposit for several reservations. Ask how the provider counts the underlying bookings, fees and refunds against the [monthly bookkeeping limit](/blog/foundations/bookkeeping-costs-bali). Use the [quote comparison worksheet](/blog/foundations/choosing-accounting-services-bali) to price the same work with each provider.
+
+## What will a PT PMA receive at month-end?
+
+Ask for a sample handover before you sign. Here is what an overseas director of a Bali villa business might agree with the bookkeeper.
+
+| Monthly record | What the director can check | Who follows up in this example |
+| --- | --- | --- |
+| Reconciled ledger and payout details | Which [villa bookings make up the last bank deposit](/blog/foundations/villa-bookkeeping-bali)? | The bookkeeper matches the settlement to the bookings and lists deductions. |
+| Unpaid supplier balances | Does the contractor still need paying? | The director confirms which invoices they paid personally. |
+| Open questions | Which payment still needs an invoice? | The site manager gets a copy and tells the bookkeeper when it arrives. |
+
+Lumara can record and categorise transactions, reconcile bank and cash balances, track unpaid bills and close the ledger. Agree which accounts, booking platforms and payment gateways the quote covers. If earlier months need work, ask for a separate cleanup estimate. [Lumara bookkeeping scope](https://lumara.id/services#bookkeeping) · [Monthly close checklist](/blog/foundations/monthly-rhythm)
+
+## What your PT PMA needs to manage
 
 A foreign-owned company can have reporting work before it makes its first sale. A founder pays for the fit-out, the company [signs a commercial lease](https://lumara.id/checklist/bali-commercial-lease), or the first employee joins. Each event creates records the company may need for a different purpose. The fit-out can feed into the books and an investment report. The lease can trigger withholding tax. Hiring can bring payroll, employee tax and social security obligations.
 
-In Indonesia, a PT PMA is an Indonesian limited liability company with foreign investment. Its bookkeeping, tax and corporate obligations belong to the Indonesian entity. A shareholder’s personal tax position depends on their own facts, including where they live, what they earn and how they receive it. For founders managing a company from abroad or living and working in Bali, it helps to establish both positions early. [Investment Law No. 25 of 2007, Article 5](https://peraturan.bpk.go.id/Download/29494/UU%20Nomor%2025%20Tahun%202007.pdf)
+The company’s bookkeeping, tax and corporate obligations belong to the Indonesian entity. A shareholder’s personal tax position depends on their own facts, including where they live, what they earn and how they receive it. For founders managing a company from abroad or living and working in Bali, it helps to establish both positions early. [Investment Law No. 25 of 2007, Article 5](https://peraturan.bpk.go.id/Download/29494/UU%20Nomor%2025%20Tahun%202007.pdf)
 
-The rules and ordinary reporting dates below were checked on 21 November 2026. The calendar for your company depends on its financial year, tax registrations, transactions, employees and projects recorded in the government’s Online Single Submission system, known as OSS.
-
-## What your PT PMA needs to manage
+We checked the general rules and reporting dates on 21 November 2026 and the LKPM reporting window on 29 December 2026. Your calendar depends on your financial year, tax registrations, transactions, employees and projects recorded in the government’s Online Single Submission system (OSS).
 
 ### Books that explain how money moved
 
@@ -69,9 +96,11 @@ For 2026, Indonesia has a temporary government-borne Article 21 income tax incen
 
 ### LKPM and ongoing company compliance
 
-**LKPM**, short for *Laporan Kegiatan Penanaman Modal*, is the investment activity report submitted through OSS. Under the current investment licensing rules, a PT PMA is classified as a large business and generally reports quarterly. Once the company has its business identification number, or NIB, check its reportable activities and locations in OSS. Prepare the applicable report for each. During fit-out or other pre-operational work, a company can have a preparation-stage report even with no revenue. The report changes to the operational or commercial stage after the relevant readiness declaration in OSS. [Investment Ministry/BKPM Regulation 5/2025, Articles 26 and 284–287](https://peraturan.go.id/filespengundangan/peraturan-bkpm-no-5-tahun-2025.pdf)
+**LKPM**, short for *Laporan Kegiatan Penanaman Modal*, is the investment activity report submitted through OSS. A PT PMA is [classified as a large business](https://jdih-storage.bkpm.go.id/jdih/jdih/2026Permeninveshil007-.pdf#page=16) and generally reports quarterly. Once the company has its business identification number (NIB), check its reportable activities and locations in OSS. Prepare the applicable report for each. During fit-out or other pre-operational work, a company can have a preparation-stage report even with no revenue. The report changes to the operational or commercial stage after the relevant readiness declaration in OSS. [BKPM Regulation 5/2025, Articles 284–285](https://jdih-storage.bkpm.go.id/jdih/jdih/2025Permeninvesthil005-.pdf#page=185) · [Amended Article 286](https://jdih-storage.bkpm.go.id/jdih/jdih/2026Permeninveshil007-.pdf#page=61)
 
-Quarterly reports are ordinarily due by **15 April, 15 July, 15 October and 15 January of the following year**. On that timetable, the fourth quarter of 2026 is due by 15 January 2027, subject to any official adjustment. BKPM confirmed that the third-quarter 2026 window ran from 1 to 15 October and that the KBLI 2025 adjustment did not affect submissions for that window. Prepare investment realisation, workforce and project information, plus any operational data and issues the form requests. Reconcile this quarter’s figures with supporting documents and prior reports. Keep the OSS receipt and follow up on requests to correct or clarify the report. [Investment Ministry/BKPM Regulation 5/2025, Articles 285–287](https://peraturan.go.id/filespengundangan/peraturan-bkpm-no-5-tahun-2025.pdf) · [BKPM’s third-quarter 2026 announcement](https://bkpm.go.id/id/info/pengumuman/penyampaian-lkpm-periode-triwulan-iii-2026)
+For **the fourth quarter of 2026**, OSS announced a filing window of **1–10 January 2027**. Check the notice for the period you are filing. OSS can announce adjustments to the ordinary timetable. [OSS announcement for Q4 and the second half of 2026](https://oss.go.id/id/pengumuman/penyampaian-lkpm-triwulan-iv-dan-semester-ii-tahun-2026) · [Amended Article 286, paragraphs 5–8](https://jdih-storage.bkpm.go.id/jdih/jdih/2026Permeninveshil007-.pdf#page=62)
+
+Use the [LKPM preparation checklist](/blog/compliance/lkpm-notes) to reconcile investment, workforce and operating figures by activity and location. Keep the OSS receipt and check for requests to clarify or correct the report.
 
 Outside LKPM, review your **KBLI** business activity codes, the actual activities and locations, and the permits and commitments that apply to each. OSS uses activity and risk level to determine the licensing requirements. Indonesia moved to KBLI 2025 during 2026. The official transition guidance distinguishes code changes that can be handled automatically from changes to the substance of a business activity that need review. Compare what appears in OSS against what the company does after it adds a business line, opens a location or changes how it operates. [OSS licensing portal](https://oss.go.id/id) · [BKPM guidance on the transition to KBLI 2025](https://bkpm.go.id/id/info/siaran-pers/seb-kementerian-investasi-dan-hilirisasi-kepala-bkpm-tentang-implementasi-penyesuaian-kbli)
 
@@ -93,7 +122,7 @@ Indonesian residents generally account for worldwide income. A limited rule allo
 
 ## Which accounting services can a PT PMA arrange with Lumara?
 
-Lumara works with PT PMAs in Bali on bookkeeping, monthly tax reporting and company compliance. You can start with one service or combine them with registration, payroll or employee administration. At the outset, we agree which records you’ll provide, what we’ll prepare, which returns are in scope, and who reviews, pays and signs. That matters most when a company has an internal team, an overseas accountant or a specialist already handling part of the work. [Lumara’s services and pricing](https://lumara.id/services)
+You can combine bookkeeping, monthly tax reporting and company compliance with registration, payroll or employee administration. At the outset, we agree which records you’ll provide, what we’ll prepare, which returns are in scope, and who reviews, pays and signs. That matters most when a company has an internal team, an overseas accountant or a specialist already handling part of the work. [Lumara’s services and pricing](https://lumara.id/services)
 
 ### What do we need before our first sale?
 
@@ -106,18 +135,6 @@ We can explain the Indonesian terms that show up in the work, from PPh and PPN t
 Yes. Your overseas accountant can continue looking after the parent company’s books while Lumara handles the agreed local work. For example, when a parent company pays a supplier on behalf of the PT PMA, both teams can use the same invoice reference to compare the balance each has recorded. Agree who will investigate any difference. For [year-end group reporting](/blog/foundations/year-end-group-reporting-indonesia), check that both teams included the last adjustments.
 
 If your overseas accountant needs a monthly handover, agree the deadline, currencies, files and account detail they need. If you have operations outside Bali, share the project locations and relevant reporting requirements so we can assess the scope before you engage us. [Lumara’s approach to client support](https://lumara.id/about#jacqueline) · [Lumara’s service area and FAQ](https://lumara.id/faq)
-
-### What will we receive at month-end?
-
-Ask for a sample handover before you sign. A director reviewing the books from abroad might agree on these three items with the bookkeeper.
-
-| Monthly record | What the director can check | Who follows up in this example |
-| --- | --- | --- |
-| Reconciled ledger and payout details | Which bookings make up the last bank deposit? | The bookkeeper matches the settlement to the bookings and lists deductions. |
-| Unpaid supplier balances | Does the contractor still need paying? | The director confirms which invoices they paid personally. |
-| Open questions | Which payment still needs an invoice? | The site manager gets a copy and tells the bookkeeper when it arrives. |
-
-Lumara can record and categorise transactions, reconcile bank and cash balances, track unpaid bills and close the ledger. Agree which accounts, booking platforms and payment gateways the quote covers. If earlier months need work, ask for a separate cleanup estimate. [Lumara bookkeeping scope](https://lumara.id/services#bookkeeping) · [Monthly close checklist](/blog/foundations/monthly-rhythm)
 
 ### Which tax returns are covered each month?
 
@@ -135,7 +152,7 @@ Lumara can help get the company’s records ready for the annual return by closi
 
 Lumara’s LKPM support includes preparation and submission. Ask what the team needs for each project and who will respond if OSS requests a revision. We can review the NIB, the business activity and location, the stage shown in OSS and the previous reports. We can then organise actual investment spending, reconcile current-period amounts with the earlier reports, and collect the workforce and operational information the report requires.
 
-The best time to raise mismatches is before submission. A supplier invoice may cover work at two locations, or a fit-out schedule may include costs already reported in a previous quarter. We can work through the records with your team, agree the figures for approval and help track any OSS follow-up in the agreed scope. [Lumara LKPM support](https://lumara.id/services#compliance) · [LKPM preparation checklist](/blog/compliance/lkpm-notes)
+The best time to raise mismatches is before submission. A supplier invoice may cover work at two locations, or a fit-out schedule may include costs already reported in a previous quarter. We can work through the records with your team, agree the figures for approval and help track any OSS follow-up in the agreed scope. [Lumara LKPM support](https://lumara.id/services#compliance)
 
 ### Payroll and BPJS services in Bali
 
@@ -161,21 +178,6 @@ Lumara can help monitor company documents, review KBLI entries, track regulatory
 
 If you are opening a second location, adding a service or replacing a signatory, tell us early so we can review the records affected by the change. For the annual company report, we can help organise the underlying financial records for your directors and notary. The notary handles the SABH submission. Where a statutory audit applies, agree the document handover with the public accountant early enough for the year-end timetable. [Lumara’s compliance services](https://lumara.id/services#compliance)
 
-## How much does PT PMA accounting cost in Bali?
-
-Lumara’s [bookkeeping starts at IDR 2,000,000 a month](/blog/foundations/bookkeeping-costs-bali) for up to 100 transactions and two accounts. Tax filings are separate. We checked the [published fees](https://lumara.id/services) on 29 December 2026. Your quote depends on the number of transactions, bank and payment accounts, employees, tax types, locations and the condition of the existing records.
-
-| Service | Published starting price | Scope to confirm |
-| --- | --- | --- |
-| Bookkeeping | IDR 2,000,000 per month | Up to 100 transactions and two accounts at the starting scope. Tax filings are quoted separately. |
-| Monthly company tax reporting | IDR 1,000,000 per month | Starting scope covers straightforward non-PKP companies with up to three employees. You provide reconciled records and agree the filing types in advance. |
-| Company compliance monitoring | IDR 750,000 per month | Confirm which documents, licences and renewal dates are covered. |
-| LKPM preparation and submission | IDR 900,000 per report | Confirm the projects, reporting periods and follow-up work in the quote. |
-| BPJS or NPWP registration | IDR 750,000 per registration | Confirm which registrations and workers are included. |
-| Payroll and BPJS payment administration | Payroll is quoted by scope. BPJS payment administration is IDR 100,000 per month. | Confirm the payroll cycle, employee count and how contributions are authorised. |
-
-To compare quotes, use the [accounting services worksheet](/blog/foundations/choosing-accounting-services-bali) to list recurring fees and one-off work for the same period.
-
 ## What to bring to a first conversation
 
 You can start with a short description of your company, the Bali locations or projects it operates, and the work you want help with. If there’s a deadline or a notice already pending, lead with that. For a useful first review, have these details on hand.
@@ -188,4 +190,4 @@ You can start with a short description of your company, the Bali locations or pr
 
 If you’ve just incorporated, use the [PT PMA handover checklist](https://lumara.id/checklist/pt-pma-handover) to organise your files. For the first enquiry, a summary is enough. Keep bank records, tax identifiers and employee details private until you agree on a secure way to share them.
 
-If you’re comparing providers, see [what Lumara’s monthly PT PMA support can cover](https://lumara.id/pt-pma-accounting-bali).
+When you [ask Lumara for a PT PMA quote](https://lumara.id/contact), a short example can clarify the split of work. “We operate two villas in Bali. Our team records bookings and payroll. Can you reconcile two accounts, close November and quote separately for monthly tax filings and the next LKPM? Our overseas accountant needs a ledger by the tenth.”

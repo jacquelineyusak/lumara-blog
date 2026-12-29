@@ -1,6 +1,7 @@
 ---
 title: "Bookkeeping costs in Bali: what Lumara’s starting price covers"
-excerpt: "Lumara’s bookkeeping in Bali starts at IDR 2,000,000 per month for up to 100 transactions and two accounts. Tax filings are quoted separately."
+seoTitle: "Monthly Bookkeeping Costs for a PT PMA in Bali"
+excerpt: "Lumara’s bookkeeping for a PT PMA in Bali starts at IDR 2,000,000 a month for up to 100 transactions and two accounts. Tax filings are quoted separately."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-11-09"
 updated: "2026-12-29"
@@ -9,11 +10,15 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-A café with 80 bank deposits in a month could still exceed the 100 transactions covered by Lumara’s **starting fee of IDR 2,000,000 per month** for up to two accounts. One deposit can represent dozens of orders. Ask which sales, refunds and fees count towards the limit and what a busier month would cost.
+## How much does monthly bookkeeping cost for a PT PMA in Bali?
+
+[Lumara’s bookkeeping](https://lumara.id/services#bookkeeping) for a PT PMA or local business in Bali starts at **IDR 2,000,000 per month for up to 100 transactions and two accounts**. Tax filings are quoted separately. A PT PMA is an Indonesian limited liability company with foreign investment.
+
+A café with 80 bank deposits could still exceed 100 transactions. One deposit can represent dozens of orders. A villa manager can face the same question when [two bookings and a refund appear in one payout](/blog/foundations/villa-bookkeeping-bali). Give the provider both the bank entry count and the volume behind those deposits. Ask which records count towards the limit and how a busy month changes the fee.
 
 ## What the starting bookkeeping scope covers
 
-The published [bookkeeping service](https://lumara.id/services#bookkeeping) includes daily income and expense recording, document organization, transaction categorization, bank and cash reconciliation, accounts-payable tracking, general-ledger maintenance, monthly financial closing and tax-ready records.
+Lumara records and categorises daily income and expenses, organises documents, reconciles bank and cash balances and tracks unpaid bills. The bookkeeper maintains the general ledger and closes each month so the records are ready for the tax preparer.
 
 Confirm which accounts the quote covers, when the work begins and what records you will receive after each close. If you run several cafés, ask whether the fee includes [a profit report for each outlet](/blog/foundations/profit-by-outlet-bali). For a company with foreign investment, see the [sample monthly handover for a PT PMA in Bali](/blog/foundations/pt-pma-accounting-services-bali).
 
@@ -32,7 +37,7 @@ These are [Lumara’s published starting prices](https://lumara.id/services) as 
 | Bookkeeping | IDR 2,000,000 per month | Up to 100 transactions and two accounts. Tax filings are quoted separately. |
 | Tax reporting | IDR 1,000,000 per month | Straightforward non-PKP companies with up to three employees. The client supplies reconciled records and agrees the filing types in advance. |
 | Compliance monitoring | IDR 750,000 per month | The company documents and obligations included in monitoring |
-| Investment activity report (LKPM) | IDR 900,000 per report | Preparation and submission for the agreed projects and reporting period |
+| [Investment activity report (LKPM)](/blog/compliance/lkpm-notes) | IDR 900,000 per report | Preparation and submission for the agreed projects and reporting period |
 
 ## What can change the quote?
 

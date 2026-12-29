@@ -48,7 +48,7 @@ The timing and evidence differ across taxes. A PKP generally files a VAT return 
 
 A PT PMA pays staff wages and a bonus, receives a local company's invoice for managing bookings and agrees to pay an overseas consultant for a one-off project. Its finance team collects the payroll register and employee details for PPh 21, checks the substance of the local management contract for PPh 23 and reviews the consultant's contract and residence documents for PPh 26. The team also checks the company's PKP status, the VAT treatment of its own services and whether it has a PPh 25 instalment due. Each check starts with a different set of records, even when the transactions appear in the same bank statement.
 
-If a [villa company’s monthly accounting report](/blog/foundations/monthly-accounting-report-bali-villas) includes a guest deposit, give the preparer both the payment date and the dates of the stay.
+If a [villa company’s monthly accounting report](/blog/foundations/monthly-accounting-report-bali-villas) includes a guest deposit, give the preparer both the payment date and the dates of the stay. When a platform settles several stays together, include the [breakdown of bookings, refunds and fees for that payout](/blog/foundations/villa-bookkeeping-bali).
 
 If the company also pays for support from its overseas parent, [match the parent’s invoice and any credit note](/blog/tax-and-reporting/intercompany-management-fees-indonesia) to the work the villa team received. Include the original due date in the handover.
 

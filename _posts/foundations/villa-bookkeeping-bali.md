@@ -1,6 +1,7 @@
 ---
-title: "How to reconcile villa bookings and payouts in Bali"
-excerpt: "Match each villa booking to the platform’s payout report, then match the payout to the bank. Track refunds, fees and transfers still due at month-end."
+title: "How to reconcile Bali villa bookings and OTA payouts"
+seoTitle: "Bali Villa Bookkeeping and OTA Payout Reconciliation"
+excerpt: "Follow two villa bookings to one bank deposit. See which Airbnb, Booking.com and Agoda records explain fees, refunds and transfers still due at month-end."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-11-28"
 updated: "2026-12-29"
@@ -9,11 +10,55 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-Two guests check out of a Bali villa on the last day of the month. One paid through a booking platform, which sends the proceeds a few days later. The other booked directly and paid a deposit weeks earlier. The bank statement shows cash from both guests, but at different points in the booking cycle. If you use the bank feeds alone to prepare the accounts, you can put a stay in the wrong month, lose sight of a fee, or pay out money that should still be available for a refund.
+Two November stays at different Bali villas add up to IDR 8,000,000. The manager sees one deposit of IDR 7,300,000 on 2 December. What explains the IDR 700,000 difference, and how much belongs to each villa?
 
-For a single-villa business, good bookkeeping explains what the villa earned and how much cash is available for operating bills. For multiple villas, it also shows which properties are carrying their costs. A management company has another job. It needs to account for what it earned under each agreement and explain what happened to the money it handled for each owner. The same reconciliation can supply much of the information for all three situations.
+To reconcile monthly payouts from an online travel agency (OTA), **match each booking ID to the platform’s settlement report, then match each payout ID to the bank**. Record the fees and refunds against the stays they relate to. Carry any transfer still in transit into the next month.
 
-If you also lease a villa to a long-term tenant, keep [rent and tenant deposits](/blog/tax-and-reporting/property-investment-records-bali) separate from guest bookings.
+## How do I match several villa bookings to one bank deposit?
+
+Group the reservations by payout reference and keep a row for each stay. Start with the villa’s charges, excluding any fee the platform billed the guest on its own account. Deduct refunds and host fees taken from this payout. Check any other adjustments against the statement before comparing the total with the bank credit.
+
+In this fictional example, the platform issued payout P-08 on 30 November. The manager checks both reservations, the refund approval for stay 57 and the fees on the payout statement. All figures are in Indonesian rupiah (IDR). The example leaves out taxes and currency conversion.
+
+| Booking | Charges | Refund | Host fee | Net due |
+| --- | ---: | ---: | ---: | ---: |
+| Villa A, stay 41 | 3,400,000 | 0 | 200,000 | 3,200,000 |
+| Villa B, stay 57 | 4,600,000 | 200,000 | 300,000 | 4,100,000 |
+| **P-08** | **8,000,000** | **200,000** | **500,000** | **7,300,000** |
+
+Only Villa B funded the refund. Dividing the IDR 700,000 difference equally would charge Villa A an extra IDR 150,000 and leave Villa B’s deduction short by the same amount. The bank total would still match.
+
+[Download the villa payout worksheet (Excel)](/blog/worksheets/villa-payout-reconciliation.xlsx). It compares each booking with the platform statement and shows what was still in transit at month-end. Replace the example rows with booking references and amounts, leaving out guest names. Use a separate sheet for each payout.
+
+### What stays open at month-end?
+
+For each bank account and currency, start with transfers already in transit. Add the payouts the platform issued during the month and subtract the transfers that reached the bank, accounting for documented bank fees and conversions. Check the balance against the payout references still open. Keep bookings awaiting their first payout on a separate list.
+
+| November transfer check | IDR |
+| --- | ---: |
+| P-07 still in transit on 1 November | 1,200,000 |
+| Less P-07 received on 3 November | (1,200,000) |
+| Add P-08 issued on 30 November | 7,300,000 |
+| **Still in transit on 30 November** | **7,300,000** |
+
+On 2 December the bookkeeper clears P-08 against the IDR 7,300,000 bank credit and saves the bank reference against both stays. Recording the deposit as a new booking would count the same stays twice.
+
+## Which records do I need from Airbnb, Booking.com and Agoda?
+
+Check who collected the guest’s money before looking for a platform transfer. A reservation made online can still be paid at the villa.
+
+| Channel | Record to open | What to match |
+| --- | --- | --- |
+| Airbnb | Filter [Earnings](https://www.airbnb.com/help/article/416) by listing and dates. Export the [earnings CSV](https://www.airbnb.com/help/article/3632). | Compare gross earnings, host fees and any taxes withheld with the payout. Open the [transaction details](https://www.airbnb.com/help/article/304) for changes to a stay. |
+| Booking.com | Check the [reservation payment details](https://developers.booking.com/connectivity/docs/payments-api/managing-payment-and-payout-details) and [payout terms](https://developers.booking.com/connectivity/docs/payments-by-booking-onboarding-api/understanding-payouts). | A net bank transfer already reflects commission and payment fees. With a gross transfer, trace the separate invoice payment. For a guest paying at the villa, check the villa’s receipt. |
+| Agoda | In the Partner Portal, find the booking under Finance → All transactions. Use its payout ID to open [Past payouts](https://partnerhub.agoda.com/how-do-i-view-booking-transactions-and-past-payments-for-epass-payments/). | Check every booking in the group. For an [individual Unique Payment Card](https://partnerhub.agoda.com/how-do-i-charge-a-upc/), trace the card transaction through your processor instead. |
+| Direct | Save the guest invoice or deposit request and the receipt. | Follow a card payment through the processor’s batch to the bank. For a direct transfer, match the guest’s reference and amount. |
+
+### What if the bank credit is smaller than expected?
+
+First check the settlement for deductions from older bookings. [Airbnb’s adjustment rules](https://www.airbnb.com/help/article/366) explain how a refund can [reduce a later payout for another booking](/blog/foundations/villa-booking-cancellations-bali). Record the original reservation and the payout that funded the refund. Ask the bookkeeper to review any change to a closed period.
+
+For a foreign currency transfer, keep the platform amount, the bank’s conversion details, any transfer fee and the IDR credit. If a difference remains, record the reference, expected amount, amount received and who will ask the platform or bank for evidence. Keep it open until the figures agree.
 
 ## Give every reservation an accounting record
 
@@ -27,35 +72,11 @@ An export that only shows confirmed bookings can miss later changes. Save a regu
 
 If guests can charge meals or spa visits to their room, the [hotel reconciliation guide](/blog/foundations/hotel-revenue-reconciliation-bali) shows how to trace each charge back to the outlet that made the sale.
 
-## How do I match several villa bookings to one bank deposit?
+If you also lease a villa to a long-term tenant, keep [rent and tenant deposits](/blog/tax-and-reporting/property-investment-records-bali) separate from guest bookings.
 
-Use the payout reference to group bookings on the platform’s settlement report. Keep each reservation on its own line, then compare the total for that payout with the bank credit. If the transfer arrives next month, keep it on the list of outstanding payouts until it clears.
+## How does a cleaning charge affect the payout?
 
-Suppose an online travel agency (OTA) sends one transfer for two stays. Both guests checked out in November. Here’s how the manager could record the payout after the platform deducted its fees.
-
-| Booking | Payout reference | Net amount due |
-| --- | --- | ---: |
-| Villa A, stay 41 | P-08 | IDR 3,200,000 |
-| Villa B, stay 57 | P-08 | IDR 4,100,000 |
-| **Expected bank credit** | **P-08** | **IDR 7,300,000** |
-
-At the November close, the manager lists P-08 as outstanding and keeps the two property amounts with it. On 2 December the bookkeeper clears P-08 against a single bank credit of IDR 7,300,000. Recording the deposit as a new booking would count the same stays twice.
-
-### Which fees and refunds explain the difference?
-
-A reservation report and a bank statement serve different purposes. Use a payout or processor report between them. Start with the amounts attributable to the operation for each booking as shown in the reservation records. Identify discounts, operator-borne refunds, platform fees and any tax amounts shown separately. A platform may charge the guest a separate fee, so check which amount belongs to the business before building your reconciliation. Airbnb’s earnings reports, for example, show gross earnings, adjustments, host service fees, taxes withheld and net pay, and can be filtered by listing and payout method. [Airbnb’s guide to earnings reports](https://www.airbnb.com/help/article/3632)
-
-If a payout includes a deduction from an earlier stay, record the reference for that stay on the adjustment row. Airbnb describes how certain changes and refunds can [reduce a later payout for another booking](/blog/foundations/villa-booking-cancellations-bali). If the earlier reservation is already closed, send that item to whoever reviews prior-period changes and retain the link between both records. [Airbnb’s payout tracking guide](https://www.airbnb.com/help/article/304) · [Airbnb’s guide to earnings adjustments](https://www.airbnb.com/help/article/366)
-
-Confirm how each channel collects and pays. Booking.com, for example, describes bank-transfer configurations that deduct commission and payment fees from the payout and configurations that settle gross, with commission paid separately. It also distinguishes bookings collected through its payments service from bookings paid at the property. Check the settlement setting and the individual reservation before deciding which bank receipt or commission invoice to match. [Booking.com’s guide to payouts](https://developers.booking.com/connectivity/docs/payments-by-booking-onboarding-api/understanding-payouts) · [Booking.com’s guide to payment and payout details](https://developers.booking.com/connectivity/docs/payments-api/managing-payment-and-payout-details)
-
-For direct bookings, apply the same principle when a card processor settles several payments together. Match the guest invoice or deposit request to the processor transaction, then trace the processor batch to the bank. For a guest who pays by bank transfer, match the reference and amount directly. Where a payout and your bank account use different currencies, preserve the original amounts and the IDR amount the bank credited. Identify an exchange difference or bank charge using the available settlement evidence so it can be recorded separately from a booking adjustment.
-
-Keep a running list of items that still need a match. For each item, note the booking or payout reference, expected amount, due date and person following up. Plausible timing differences include a payout initiated near month-end or a card settlement due after a holiday. An unexplained difference should stay visible until you can trace it to a fee, adjustment, exchange difference, failed payment or missing record. If you use a clearing account to track payouts in transit, compare its balance to the open items and carry the unresolved details into the next close.
-
-### How does one booking turn into a net payout?
-
-Assume the villa operator supplies the accommodation. In this illustration it has an IDR 8,000,000 room charge and an IDR 400,000 cleaning charge after the stay. The operator agrees to an IDR 600,000 partial refund on the room. The platform deducts an IDR 400,000 host fee and sends the rest in one settlement. The example excludes tax, guest-paid platform fees and currency conversion so that you can follow the money through the records.
+In this separate example the villa operator supplies the accommodation and bills the guest IDR 8,000,000 for the room and IDR 400,000 for cleaning. The operator agrees to an IDR 600,000 partial refund on the room. The platform deducts an IDR 400,000 host fee and sends the rest in one settlement. The example excludes tax, guest-paid platform fees and currency conversion so that you can follow the money through the records.
 
 | Item from the booking or payout report | IDR |
 | --- | ---: |
@@ -100,12 +121,10 @@ For properties in Badung or Denpasar, use the [local tax checklist for Bali vill
 
 ## Use the same close each month
 
-At the start of the close, collect the reservation exports, platform payouts, bank statements, processor reports, supplier invoices and owner agreements or amendments. Set a cutoff for property managers to submit missing invoices and explain adjustments. A single villa can use the same process as a portfolio, with fewer files. Give each document a consistent name and have one person confirm that each channel and bank account is represented before reconciliation begins.
+1. **Collect the month’s records.** Gather reservation exports, payout and processor reports, bank statements, supplier invoices and changes to owner agreements. Check each channel and bank account against the list you used last month.
+2. **Reconcile each property.** Match stays to payouts and bank receipts. Check advances, damage deposits, refunds and supplier bills. Give each unresolved item a value and a person to follow up. Review anything that affects an owner payment or tax report before using the figures.
+3. **Prepare the owner statements.** Compare the closing owner balances and outstanding payouts with the books. Carry open items into the next month by reference. Before sending funds, have a second person review the owner’s bank details against the approved record.
 
-Match reservations to settlements and bank receipts. Review open advances, damage deposits, refunds, outstanding payouts and amounts due to owners. Then check whether the month’s supplier costs are complete and whether any expenses were recorded against the wrong property. Keep a short list of unresolved items with their value and who will respond. Where the amounts could affect an owner remittance or a tax report, settle the classification or obtain a review before using the figures for that decision.
+Use the [monthly bookkeeping schedule](/blog/foundations/monthly-rhythm) to agree when managers will send missing invoices and explain outstanding items.
 
-Finish by producing the property results and any owner statements due. Have a second person review owner bank details against the approved record before sending funds. Check that the closing owner balances and the list of unsettled payouts agree with the books, then carry forward the underlying detail. When you can follow a booking from the guest record all the way to the bank and the owner statement, the figures can answer practical questions about a disputed refund, a missing transfer or a period of unusually high costs.
-
-Use this close alongside a regular schedule for collecting and reviewing the rest of your business records. [Lumara’s guide to a monthly bookkeeping rhythm](/blog/foundations/monthly-rhythm)
-
-For a [villa bookkeeping enquiry](https://lumara.id/contact), tell us how many properties you run, who collects guest payments and which month you last reconciled. For example, “We manage two villas. One platform pays us for both, and the owners take direct bookings. We’ve reconciled through October and need a November statement for each owner.” Save guest names, bank statements and booking exports for an agreed secure handover.
+For a [villa bookkeeping quote from Lumara](https://lumara.id/contact), tell us how many properties you run, which channels collect payments and which month you last reconciled. For example, “We manage two villas with about 40 bookings a month. Airbnb pays us for both villas and the owners collect direct bookings. We’ve reconciled through October and need a November statement for each owner.” Save guest names, bank statements and booking exports for an agreed secure handover.

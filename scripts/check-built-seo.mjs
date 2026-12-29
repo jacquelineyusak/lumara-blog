@@ -42,6 +42,12 @@ for (const filename of outputRoots.flatMap((directory) => htmlFiles(directory)))
       `Missing /blog prefix on ${href} in ${page.pathname}`);
     // The text index and Markdown alternates are route handlers, not HTML pages.
     if (link.pathname === "/blog/llms.txt" || link.pathname.endsWith("/markdown")) continue;
+    if (link.pathname.startsWith("/blog/worksheets/") && link.pathname.endsWith(".xlsx")) {
+      const worksheet = path.join("public", link.pathname.slice("/blog/".length));
+      assert.ok(fs.statSync(worksheet, { throwIfNoEntry: false })?.isFile(),
+        `Missing worksheet from ${page.pathname}: ${link.pathname}`);
+      continue;
+    }
     if (link.pathname.startsWith("/blog/")) {
       blogLinks.set(link.pathname, page.pathname);
     }
