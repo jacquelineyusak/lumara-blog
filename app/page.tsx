@@ -47,9 +47,13 @@ export default function HomePage() {
           <div className="notes-intro">
             <div>
               <p className="eyebrow">Start here</p>
-              <h2>Ideas that make the next step <em>clearer.</em></h2>
+              <h2>What are you <em>working on?</em></h2>
             </div>
-            <p>From setting up good habits early to staying ahead of recurring obligations, these notes are designed to be useful before you need them.</p>
+            <p>
+              Set up a <Link href="/foundations/monthly-rhythm">monthly bookkeeping routine</Link>,{" "}
+              <Link href="/foundations/choosing-accounting-services-bali">compare accountants in Bali</Link> or check
+              what a <Link href="/tax-and-reporting/corporate-income-tax-return-indonesia">corporate tax return</Link> quote covers.
+            </p>
           </div>
           <CategoryNav categories={categories} />
 

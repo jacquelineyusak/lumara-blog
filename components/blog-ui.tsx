@@ -8,7 +8,11 @@ export function PageContainer({ children, className = "" }: { children: React.Re
 }
 
 export function Logo({ light = false }: { light?: boolean }) {
-  return <Link href="/" className={`brand-logo${light ? " brand-logo--light" : ""}`} aria-label="Lumara Notes home"><img src="/blog/lumara-logo.svg" alt="Lumara" /></Link>;
+  return (
+    <Link href="/" className={`brand-logo${light ? " brand-logo--light" : ""}`} aria-label="Lumara Notes home">
+      <Image src="/blog/lumara-logo.svg" alt="Lumara" width={960} height={144} unoptimized />
+    </Link>
+  );
 }
 
 export function Header() {

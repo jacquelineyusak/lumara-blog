@@ -1,9 +1,9 @@
 ---
 title: "Corporate Income Tax Return in Indonesia for PT PMA"
-excerpt: "Learn when Indonesia’s corporate income tax return is due, how to reconcile the accounts and claim eligible credits, and what to save after filing in Coretax."
+excerpt: "Check what a corporate tax return quote covers, when your Indonesian company needs to file and which records to keep after filing in Coretax."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-11-23"
-updated: "2026-11-23"
+updated: "2026-12-29"
 author:
   name: "Jacqueline Yusak"
   picture: "/assets/blog/jacqueline.jpg"
@@ -24,7 +24,13 @@ The *Surat Pemberitahuan Tahunan Pajak Penghasilan Badan* (SPT Tahunan PPh Badan
 
 ## Who files an Indonesian corporate income tax return?
 
-An Indonesian company subject to the corporate filing obligation, including a PT PMA, files a return in the company’s name. Its annual tax calculation is separate from the personal income tax returns of its directors or shareholders. A company with an active tax registration generally still files when it has no operations or when its calculation shows no balance to pay. If operations have ceased, confirm the company’s status with Indonesia’s Directorate General of Taxes (DJP) and the filing obligations for the relevant period. [DJP Regulation PER-3/PJ/2026, Articles 3–4](https://pajak.go.id/id/peraturan/tata-cara-penyampaian-penerimaan-dan-pengolahan-surat-pemberitahuan-0) · [DJP guidance for inactive businesses with active tax registration](https://pajak.go.id/id/berita/bersama-ta-radio-pajak-jateng-ii-ingatkan-pelaporan-spt-badan)
+An Indonesian company subject to the corporate filing obligation, including a PT PMA, files a return in the company’s name. Its annual tax calculation is separate from the [personal income tax returns](/blog/tax-and-reporting/individual-income-tax-return-indonesia) of its directors or shareholders. A company with an active tax registration generally still files when it has no operations or when its calculation shows no balance to pay. If operations have ceased, confirm the company’s status with Indonesia’s Directorate General of Taxes (DJP) and the filing obligations for the relevant period. [DJP Regulation PER-3/PJ/2026, Articles 3–4](https://pajak.go.id/id/peraturan/tata-cara-penyampaian-penerimaan-dan-pengolahan-surat-pemberitahuan-0) · [DJP guidance for inactive businesses with active tax registration](https://pajak.go.id/id/berita/bersama-ta-radio-pajak-jateng-ii-ingatkan-pelaporan-spt-badan)
+
+## What does a corporate tax return quote cover?
+
+If you’re [choosing an accountant in Bali](/blog/foundations/choosing-accounting-services-bali), check whether the quote covers year-end bookkeeping or assumes you’ll supply reconciled accounts. Ask who will prepare the tax calculation and draft return. Name the reviewer and the person who approves any payment.
+
+Confirm who can sign for the company and who will file the return in Coretax. Agree who will send you the filed return and the [electronic filing receipt](https://www.pajak.go.id/id/coretaxpedia/bukti-penerimaan-elektronik-bpe-spt-tahunan) alongside any proof of payment.
 
 ## When is the corporate annual return due?
 

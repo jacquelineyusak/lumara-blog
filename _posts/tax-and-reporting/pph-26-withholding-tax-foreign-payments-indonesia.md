@@ -3,7 +3,7 @@ title: "PPh 26 in Indonesia: Withholding tax on payments to non-residents"
 excerpt: "Understand when Indonesian withholding tax may apply to overseas payments, how to check treaty eligibility and what your company needs to document."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-11-23"
-updated: "2026-11-23"
+updated: "2026-12-29"
 author:
   name: "Jacqueline Yusak"
   picture: "/assets/blog/jacqueline.jpg"
@@ -41,7 +41,15 @@ Indonesia calls its double tax agreements *Persetujuan Penghindaran Pajak Bergan
 
 ## Illustrative example of a Bali company hiring an overseas consultant
 
-A PT PMA hires an overseas consulting firm to set up a revenue management system for its hotel. The invoice bundles remote implementation and a software licence. The finance manager requests the signed agreement, a breakdown of the charges and details of any work the consultants will do in Indonesia. They confirm the supplier’s tax residence and request treaty documents if the supplier claims relief. With those records, the company can review the service and licence components, confirm the relevant period and agree the amount to pay before releasing the transfer.
+A PT PMA hires an overseas consulting firm to set up a revenue management system for its hotel. The invoice bundles remote implementation and a software licence. The finance manager could send the supplier this request.
+
+> Hi [name], we’re reviewing invoice [number] for the hotel’s revenue management system. Could you send the signed agreement and a breakdown showing the implementation fee and software licence fee separately?
+>
+> Please confirm where your team worked and whether the project involves any visits to Indonesia. Where is your company resident for tax purposes?
+>
+> If you’re claiming treaty relief, include a completed Form DGT covering the relevant period. Please use our agreed secure channel for all documents.
+
+With those records, the company can review the service and licence components, confirm the relevant period and agree the amount to pay before releasing the transfer.
 
 If an overseas invoice is already in your payment queue, Lumara can discuss the records and tax reporting support your team may need. [Lumara tax reporting services](https://lumara.id/services#tax-reporting)
 
