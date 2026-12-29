@@ -1,20 +1,22 @@
 ---
-title: "A bookkeeping routine for restaurants and cafés in Bali"
-excerpt: "Reconcile POS sales to cash, QRIS, cards and delivery payouts, then use kitchen stock counts and payroll records to explain your margins."
+title: "Restaurant bookkeeping in Bali from the till to the bank"
+seoTitle: "Bali Restaurant Bookkeeping for POS, QRIS and Delivery"
+excerpt: "Reconcile a café shift across cash, QRIS, cards and delivery apps. Check late payouts, stock, wages and the gap between sales and bank deposits."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-12-19"
+updated: "2026-12-29"
 author:
   name: "Jacqueline Yusak"
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-At closing, the point-of-sale system shows a busy night. There is cash in the drawer, a batch total on the card terminal, several QRIS payments in the merchant app and delivery orders marked complete. The bank will tell you what arrived over the next few days. To explain how much the restaurant sold and what it cost to serve those orders, you also need the shift and supplier records.
+For a restaurant or café in Bali, close each shift by splitting point-of-sale (POS) sales into cash, QRIS, cards and delivery orders collected by the platform. Count the cash, check electronic payments against merchant records and match each payout to the bank after deductions. Carry unsettled batches into the next shift or month.
 
-A bookkeeping routine for a Bali restaurant starts with three questions. Can you match each sale to a payment or explain why the amount is still outstanding? Can you show how much food the kitchen used during the same period? Can you connect the shifts people worked to the wages paid or owed? The answers give a café owner a way to investigate a disappointing margin even in a month when sales look strong.
+In the worked shift below, IDR 5,400,000 of sales produces IDR 3,717,000 in expected electronic payouts. Cash accounts for IDR 1,400,000 of the difference and provider deductions explain the remaining IDR 283,000. That still leaves a separate question for the closing manager. Does the cash count agree with the till?
 
 ## Close the shift around a single sales record
 
-Choose the source you use to count sales. For many restaurants that is a point-of-sale system, or POS, together with an export for orders the POS cannot capture. Give each location and selling channel a distinct code. Preserve completed orders, refunds, voids, discounts, payment methods and who approved an adjustment. If a delivery integration already sends orders into the POS, use the delivery export to match the orders and reconcile payment. Importing its sales again would count those orders twice.
+Start with the POS and add an export for any orders it cannot capture. Give each location and selling channel a distinct code. Preserve completed orders, refunds, voids, discounts, payment methods and who approved an adjustment. If a delivery integration already sends orders into the POS, use the delivery export to match the orders and reconcile payment. Importing its sales again would count those orders twice.
 
 Set one business-day cutoff and apply it consistently. A bar that stays open past midnight might assign the entire shift to one trading date in its operating report. Its terminal could settle after midnight, and its provider export may use a different cutoff. Record the trading date, payment timestamp and settlement date separately. If the POS and payout reports disagree about the date, search by transaction reference before assuming a sale is missing. At month-end, give your bookkeeper the cutoff rules for each system so they can review transactions close to the boundary.
 
@@ -32,7 +34,7 @@ For delivery, start by matching the platform order reference to the POS or suppl
 
 Keep electronic receipts that are still due in a separate reconciliation schedule, often supported by a clearing account in the ledger. Each open row should have the payment channel, order or batch reference, amount, expected settlement and the person following up. A balance can make sense when a provider batches evening transactions for the next processing day. An overdue balance requires a check for a failed or disputed payment, a fee amendment, a deposit to another account or a missing export. Carry the open rows into the next period and clear them against the matching bank entry. That prevents a late-arriving deposit from looking like sales for the new month.
 
-### A shift reconciliation in rupiah
+## How does a café reconcile IDR 5,400,000 in shift sales?
 
 Suppose the menu value of completed orders is IDR 5,600,000 and the restaurant funded IDR 200,000 of discounts. The sales total for this example is IDR 5,400,000, with tax, service charges and tips left out for clarity. The tender report allocates the balance to cash, QRIS, card and platform-collected delivery. The provider statements show the following fees and expected payouts. The amounts are illustrative and the actual charges come from each provider’s statement and agreement.
 
@@ -47,6 +49,14 @@ Suppose the menu value of completed orders is IDR 5,600,000 and the restaurant f
 The team can trace IDR 4,000,000 in electronic payments to IDR 3,717,000 in expected bank credits and IDR 283,000 in deductions. The delivery statement shows that its IDR 260,000 deduction includes IDR 240,000 in commission and IDR 20,000 in advertising. Recording those separately helps the owner see how much was spent promoting the channel. When the three payouts clear, match them with their own batch references. If the IDR 940,000 arrives in a larger transfer, use the provider’s batch detail to confirm that the amount is included.
 
 The till began with a float of IDR 500,000. The IDR 1,400,000 in cash takings and a documented IDR 100,000 produce purchase give an expected drawer total of IDR 1,800,000. A count of IDR 1,790,000 leaves a shortage of IDR 10,000. The manager records it for follow-up, seals IDR 1,290,000 for deposit and signs off on the remaining IDR 500,000 float. Retain the cash count and note who makes the deposit. A second manager reviewing it tomorrow can trace the sale, purchase, variance and deposit separately.
+
+### What if one delivery payout arrives next month?
+
+Suppose the QRIS and card batches clear by 31 December. The bank shows IDR 2,777,000 in electronic receipts for this shift. Subtract that from IDR 3,717,000 expected and the IDR 940,000 delivery payout is still due. The closing manager can leave this note for the bookkeeper.
+
+> Delivery batch D31, December close. Orders total IDR 1,200,000. Commission and advertising total IDR 260,000. Expect IDR 940,000 on 2 January per the transfer report. The bookkeeper will check the next bank statement and follow up with the platform if overdue.
+
+If the bank credits IDR 1,540,000 on 2 January, look for the other IDR 600,000 in the platform’s batch detail. Clear D31 only when the transfer includes those December orders. The January deposit then settles the outstanding balance without creating another sale.
 
 ## Use the stock count to explain ingredient cost
 
@@ -84,4 +94,4 @@ Bring five records to the review. Use the daily sales summary, the till and safe
 
 Start with one recent trading week when you set up the process. Have the manager close each shift and send the files while the payments and orders are still easy to trace. At the end of the week, choose one cash deposit, one QRIS batch and one delivery payout and walk each of them back to its orders. If you add another outlet, make sure its identifiers follow the same files through to the bank and keep separate results so you can [compare profit by outlet](/blog/foundations/profit-by-outlet-bali).
 
-If you want help organising the monthly books, describe your locations, POS setup, payment providers and stock records. Those details give your bookkeeper a way to estimate the work and agree who will collect and review each set of records. [Lumara’s bookkeeping scope](https://lumara.id/services#bookkeeping) · [Support for Indonesian-owned businesses in Bali](https://lumara.id/local-business-accounting-bali)
+To [request a restaurant bookkeeping quote](https://lumara.id/contact), describe your outlets, till system, approximate monthly orders and payment providers. Say whether delivery orders feed into the till and who does the stock count. Ask which [transactions count towards the monthly fee](/blog/foundations/bookkeeping-costs-bali) and who will chase a missing payout. [Lumara’s bookkeeping scope](https://lumara.id/services#bookkeeping) · [Support for Indonesian-owned businesses in Bali](https://lumara.id/local-business-accounting-bali)

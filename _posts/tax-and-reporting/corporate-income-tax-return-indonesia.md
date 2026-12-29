@@ -18,7 +18,7 @@ editorial:
   sourcesChecked: "2026-11-23"
 ---
 
-Your Indonesian company has closed its books and paid income tax instalments during the year. To prepare its annual return, the finance team must work out how the tax rules apply to the figures in the accounts, check which payments and withholdings count as credits, and establish whether the company owes a balance.
+To prepare a corporate income tax return in Indonesia, start with the company’s reconciled accounts. Adjust the accounting profit or loss under Indonesian tax rules, calculate the tax and deduct eligible credits. If you’re asking for a quote in Bali, confirm who will do that work and who will submit the return in Coretax.
 
 The *Surat Pemberitahuan Tahunan Pajak Penghasilan Badan* (SPT Tahunan PPh Badan) is Indonesia’s annual corporate income tax return. This guide follows the return from the year-end figures to the filing acknowledgement, with particular attention to foreign-investment companies (PT PMA). [DJP Regulation PER-11/PJ/2025, Articles 80 and 84–85](https://static.pajak.go.id/sites/default/files/lampiran/PER-11_PJ_2025_0.pdf)
 
@@ -26,13 +26,18 @@ The *Surat Pemberitahuan Tahunan Pajak Penghasilan Badan* (SPT Tahunan PPh Badan
 
 An Indonesian company subject to the corporate filing obligation, including a PT PMA, files a return in the company’s name. Its annual tax calculation is separate from the [personal income tax returns](/blog/tax-and-reporting/individual-income-tax-return-indonesia) of its directors or shareholders. A company with an active tax registration generally still files when it has no operations or when its calculation shows no balance to pay. If operations have ceased, confirm the company’s status with Indonesia’s Directorate General of Taxes (DJP) and the filing obligations for the relevant period. [DJP Regulation PER-3/PJ/2026, Articles 2–3 and 20](https://pajak.go.id/id/peraturan/XD3LOZQlkm-per-3-pj-2026) · [DJP guidance on inactive status and filing obligations](https://pajak.go.id/id/coretaxpedia/pengajuan-status-nonaktif)
 
-## What does a corporate tax return quote cover?
+## What should an annual corporate tax return quote in Bali include?
 
-If you’re [choosing an accountant in Bali](/blog/foundations/choosing-accounting-services-bali), check whether the quote covers year-end bookkeeping or assumes you’ll supply reconciled accounts. Ask who will prepare the tax calculation and draft return. Name the reviewer and the person who approves any payment.
+When [choosing an accountant in Bali](/blog/foundations/choosing-accounting-services-bali), request a quote for a specific company and tax year. Ask the provider to mark each step as included, separately priced or handled by your team.
 
-Confirm who can sign for the company and who will file the return in Coretax. Agree who will send you the filed return and the [electronic filing receipt](https://www.pajak.go.id/id/coretaxpedia/bukti-penerimaan-elektronik-bpe-spt-tahunan) alongside any proof of payment.
+| Stage | What to ask for | Who is responsible? |
+| --- | --- | --- |
+| Year-end accounts | A list of outstanding reconciliations and the cost of clearing them | Who supplies the final balances? |
+| Return preparation | Fiscal reconciliation from book profit to taxable income, credit checks, tax calculation and draft return | Who prepares the figures and who reviews them? |
+| Approval and payment | A summary of any balance due, payment instructions and proof of payment | Who approves the calculation and who pays? |
+| Filing in Coretax | A copy of the filed return, attachments and the [electronic filing receipt](https://www.pajak.go.id/id/coretaxpedia/bukti-penerimaan-elektronik-bpe-spt-tahunan) | Who has authority to sign, who submits and who sends the copies? |
 
-Suppose two bank payments are still unmatched at year-end. When you [compare corporate tax return quotes](/blog/tax-and-reporting/corporate-tax-return-quote-bali), ask each provider who would investigate those payments and whether the fee covers that work.
+Suppose two December bank payments are still unmatched. One provider’s fee starts once you supply a reconciled trial balance. Another includes investigating the payments. Before you [compare corporate tax return quotes](/blog/tax-and-reporting/corporate-tax-return-quote-bali), ask the first provider to price that work or assign it to your bookkeeper.
 
 ## When is the corporate annual return due?
 
@@ -60,7 +65,7 @@ A shortfall after eligible credits is Article 29 income tax, or *Pajak Penghasil
 
 DJP directs annual returns for tax year 2025 onward to Coretax DJP. Confirm that the person handling the return has the correct company access and signing authority. Check that the financial statements and applicable schedules are complete, reconcile any prefilled withholding or payment data against the company’s records and verify the tax year before signing and filing. [DJP announcement on annual income tax returns](https://www.pajak.go.id/id/pengumuman/pelaporan-surat-pemberitahuan-tahunan-pajak-penghasilan) · [DJP Regulation PER-3/PJ/2026, Articles 7–8 and 11](https://pajak.go.id/id/peraturan/XD3LOZQlkm-per-3-pj-2026)
 
-Save the *Bukti Penerimaan Elektronik* (BPE), the electronic filing acknowledgement, with the submitted return, attachments and any payment confirmations. If the acknowledgement is missing, check the submission status and resolve any outstanding validation. [DJP Regulation PER-3/PJ/2026, Articles 13–14](https://pajak.go.id/id/peraturan/XD3LOZQlkm-per-3-pj-2026)
+Save the *Bukti Penerimaan Elektronik* (BPE), the electronic filing acknowledgement, with the submitted return, attachments and any payment confirmations. If the annual return appears under *SPT Dilaporkan* (filed returns) but the email is missing, use the envelope icon beside that return to [resend the receipt](https://www.pajak.go.id/id/coretaxpedia/bukti-penerimaan-elektronik-bpe-spt-tahunan). If the return is missing too, check the submission status and resolve any outstanding validation. [DJP Regulation PER-3/PJ/2026, Articles 13–14](https://pajak.go.id/id/peraturan/XD3LOZQlkm-per-3-pj-2026)
 
 ### Illustrative example of a foreign-owned trading company
 
@@ -104,6 +109,6 @@ A company whose audit is unfinished may extend the filing period by up to two mo
 
 Lumara can help reconcile the company books and organise the records that support the return. If you need help with the fiscal reconciliation, tax calculation or filing, ask which tasks can be included in the agreed scope. [Annual tax reporting guide](/blog/tax-and-reporting/annual-tax-reporting-indonesia) · [Monthly tax reporting guide](/blog/tax-and-reporting/monthly-tax-reporting-indonesia)
 
-To discuss your company’s return, message Lumara on WhatsApp at **+62 851 90983196**. [Contact Lumara](https://lumara.id/contact)
+For a first enquiry, tell us the company’s year-end, the last month reconciled and whether you need help preparing the return, submitting it or both. Keep tax identifiers and financial statements for an agreed secure transfer. [Contact Lumara](https://lumara.id/contact) or message **+62 851 90983196** on WhatsApp.
 
 *This guide provides general information. Confirm the rules that apply to your company and its tax year.*

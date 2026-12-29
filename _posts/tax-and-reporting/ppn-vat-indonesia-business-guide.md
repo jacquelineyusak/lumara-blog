@@ -3,7 +3,7 @@ title: "PPN in Indonesia: VAT, Invoices and Monthly Reporting"
 excerpt: "Understand how Indonesia’s VAT works, when a PT PMA may need PKP registration, and how to reconcile tax invoices, input VAT and a monthly PPN return."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-11-23"
-updated: "2026-11-23"
+updated: "2026-12-29"
 author:
   name: "Jacqueline Yusak"
   picture: "/assets/blog/jacqueline.jpg"
@@ -18,13 +18,13 @@ editorial:
   sourcesChecked: "2026-11-23"
 ---
 
-A Bali company sells and services espresso machines for cafés. Its customers start asking for VAT invoices, and its supplier already charges VAT on spare parts. Before changing how it bills customers, the finance team needs to know which sales and services attract VAT, whether the company needs to register and which purchases may give it a VAT credit.
+PPN (*Pajak Pertambahan Nilai*) is Indonesia’s value added tax. A VAT-registered business (PKP) using the ordinary credit mechanism generally pays the excess of VAT on taxable sales over eligible VAT on purchases. Check what the business supplies, its registration status and the tax invoices behind each figure.
 
-Indonesia’s value added tax is called *Pajak Pertambahan Nilai* (PPN). This guide is for owners and finance teams at businesses operating in Indonesia, including foreign-investment companies (PT PMA). It explains how VAT registration, invoices and bookkeeping come together in the monthly return. [DJP consolidated Indonesian tax legislation](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf)
+A Bali company sells and repairs espresso machines for cafés. Its supplier charges VAT on spare parts. How much of that VAT can the company deduct when preparing its monthly return?
 
-## What is PPN in Indonesia?
+## What is the difference between input and output VAT?
 
-PPN applies to certain transactions involving taxable goods and services. A business registered for VAT generally charges and accounts for VAT on its taxable domestic sales. Under the ordinary credit mechanism it can offset eligible VAT on purchases against VAT due on sales for the relevant tax period. If output VAT exceeds the input VAT it can credit, the business generally pays the difference. Specific rules can apply to imports and other transactions. [Indonesian VAT Law, Articles 4 and 9](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf)
+A business registered for VAT generally charges output VAT on taxable domestic sales. For purchases, identify the input VAT and check how much qualifies for a credit in the relevant tax period. Specific rules can apply to imports and other transactions. [DJP consolidated Indonesian tax legislation, VAT Law Articles 4 and 9](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf)
 
 | VAT term | What it means in the books | What to reconcile |
 | --- | --- | --- |
@@ -35,9 +35,9 @@ Keep VAT separate from sales revenue in the ledger so the sales total and the ta
 
 ## Who needs to check PKP status?
 
-*Pengusaha Kena Pajak* (PKP) is the status of a business registered with Indonesia’s Directorate General of Taxes (DJP) for VAT. If your company makes taxable supplies, check its turnover against the [VAT registration threshold](/blog/tax-and-reporting/vat-registration-threshold-indonesia) and confirm when any registration takes effect. Eligible small businesses can choose to register voluntarily. A PT PMA uses the same starting questions about what it supplies, its turnover and its registration status. [Ministry of Finance Regulation PMK 164/2023, Articles 17–21](https://jdih.kemenkeu.go.id/dok/pmk-164-tahun-2023), [Indonesian VAT Law, Article 3A](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf)
+*Pengusaha Kena Pajak* (PKP) is the status of a business registered with Indonesia’s Directorate General of Taxes (DJP) for VAT. If your company makes taxable supplies, check its turnover against the [VAT registration threshold](/blog/tax-and-reporting/vat-registration-threshold-indonesia) and confirm when any registration takes effect. Eligible small businesses can choose to register voluntarily. A foreign-investment company (PT PMA) uses the same starting questions about what it supplies, its turnover and its registration status. [Ministry of Finance Regulation PMK 164/2023, Articles 17–21](https://jdih.kemenkeu.go.id/dok/pmk-164-tahun-2023), [Indonesian VAT Law, Article 3A](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf)
 
-Businesses with several income streams should classify each one. For example, food and drink served by a qualifying restaurant and certain hotel or villa accommodation services may fall under local tax rules. A company that also supplies equipment or provides separately contracted services should check those transactions on their own facts. [Ministry of Finance Regulation PMK 70/2022 on supplies outside PPN](https://jdih.kemenkeu.go.id/dok/70-pmk-03-2022)
+Businesses with several income streams should classify each one. For example, food and drink served by a qualifying restaurant and certain hotel or villa accommodation services may fall under [local tax rules](/blog/tax-and-reporting/pbjt-ppn-bali-villa-restaurant). A company that also supplies equipment or provides separately contracted services should check those transactions on their own facts. [Ministry of Finance Regulation PMK 70/2022 on supplies outside PPN](https://jdih.kemenkeu.go.id/dok/70-pmk-03-2022)
 
 ## How monthly VAT works in practice
 
@@ -47,13 +47,21 @@ Businesses with several income streams should classify each one. For example, fo
 4. **Reconcile and calculate.** Compare the VAT working papers with the sales and purchases in the ledger. Review adjustments such as returns or cancelled invoices before you work out the balance.
 5. **Pay and report.** Arrange any payment due and file the applicable return. Keep the final calculation, related evidence and filing receipt together. [DJP Regulation PER-11/PJ/2025 on tax invoices and VAT reporting](https://static.pajak.go.id/sites/default/files/lampiran/PER-11_PJ_2025_0.pdf), [DJP’s guide to preparing a monthly VAT return in Coretax](https://pajak.go.id/id/coretaxpedia/cara-buat-spt-masa-ppn)
 
-### Illustrative example of a business servicing café equipment
+### How much PPN is payable if a supplier invoice names the wrong buyer?
 
-A VAT-registered PT PMA in Bali sells and services coffee equipment for cafés and buys replacement parts from a local supplier. Assume the domestic equipment sales and repair services attract PPN and the company uses the ordinary input VAT credit mechanism. The finance manager matches the month’s sales and service fees to VAT invoices and records the output VAT separately from revenue. When spare-parts invoices arrive, the manager matches them to orders and checks whether the VAT qualifies for a credit.
+Suppose the Bali equipment company is a VAT-registered PT PMA. Its domestic sales and repairs attract PPN. It uses the ordinary credit mechanism and has no prior credits or other adjustments. The figures below are VAT amounts for one month, excluding the price of the equipment and parts.
 
-One supplier tax invoice lists the wrong buyer details. The manager asks the supplier to cancel it and issue a new tax invoice with the correct buyer details. The working papers show which sales generated output VAT, which purchases supported a credit and which invoice needs follow-up. [DJP Regulation PER-11/PJ/2025, Articles 49 and 122](https://static.pajak.go.id/sites/default/files/lampiran/PER-11_PJ_2025_0.pdf)
+| VAT in the records | Amount | Treatment in this example |
+| --- | --- | --- |
+| Output VAT on equipment sales and repairs | IDR 4,400,000 | Match to sales and tax invoices |
+| Eligible input VAT on spare parts | IDR 1,100,000 | Deduct once |
+| VAT on a separate invoice naming another buyer | IDR 220,000 | Leave out of this calculation pending correction |
 
-If your VAT figures are hard to trace back to the ledger, Lumara can help review how your sales and purchase records feed into your monthly VAT calculations. [Lumara bookkeeping services](https://lumara.id/services#bookkeeping)
+The provisional balance is **IDR 3,300,000** (IDR 4,400,000 less IDR 1,100,000). Deducting the VAT on both sets of invoices would give IDR 3,080,000. The difference points to the invoice the buyer needs to resolve.
+
+The finance manager asks the supplier to cancel the invoice with the incorrect buyer identity and issue a new one. Keep both references together and check eligibility and the credit period before including the corrected invoice. [DJP Regulation PER-11/PJ/2025, Articles 49 and 122](https://static.pajak.go.id/sites/default/files/lampiran/PER-11_PJ_2025_0.pdf)
+
+Include a list of invoices awaiting correction with the monthly [bookkeeping records](https://lumara.id/services#bookkeeping). Name the person who will follow up with each supplier.
 
 ## Paying PPN and filing the monthly return
 
@@ -69,7 +77,7 @@ A PKP generally files a monthly VAT return (*SPT Masa PPN*) by the end of the fo
 
 ## How Lumara can help
 
-Lumara can reconcile your sales and purchases, organise supporting tax invoices and flag differences between the ledger and VAT records. Depending on the agreed engagement, we can assist with VAT calculations and reporting and identify documents your team needs to obtain before closing the month. [Lumara tax reporting and compliance services](https://lumara.id/services#tax-reporting)
+Lumara can reconcile sales and purchases, organise supporting tax invoices and flag differences between the ledger and VAT records. The starting tax reporting package is for straightforward non-PKP companies. If your business is a PKP, confirm which VAT calculations and filings can be included in a separate quote. [Lumara tax reporting and compliance services](https://lumara.id/services#tax-reporting)
 
 ## Frequently asked questions
 
@@ -95,8 +103,8 @@ Send the sales and purchase ledgers, commercial invoices, VAT tax invoices, and 
 
 ## Discuss your VAT obligations with Lumara
 
-Reliable VAT reporting starts with confirming your company’s PKP status and tracing sales and purchases to the relevant records. For the wider compliance schedule, see our [guide to monthly tax reporting in Indonesia](/blog/tax-and-reporting/monthly-tax-reporting-indonesia) and our [tax-ready records checklist](/blog/tax-and-reporting/tax-ready).
+For the wider compliance schedule, see our [guide to monthly tax reporting in Indonesia](/blog/tax-and-reporting/monthly-tax-reporting-indonesia) and our [tax-ready records checklist](/blog/tax-and-reporting/tax-ready).
 
-If you would like help organising your company’s VAT records or reporting, message Lumara on WhatsApp at **+62 851 90983196**. [Contact Lumara](https://lumara.id/contact)
+For a quote, tell us your PKP status, approximate monthly sales and purchase invoice counts and how many periods need review. Leave invoices and tax identifiers out of the first message. [Contact Lumara](https://lumara.id/contact) or message **+62 851 90983196** on WhatsApp.
 
 *General information only. Seek advice on your company’s circumstances before applying a tax treatment.*

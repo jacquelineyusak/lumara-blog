@@ -1,17 +1,17 @@
 ---
-title: "The compliance checklist that keeps moving with you"
-excerpt: "Compliance is easier to maintain when it is treated as an ongoing rhythm instead of an annual emergency."
+title: "How to keep a company compliance register in Bali"
+excerpt: "Download an Excel compliance register and follow a second-location example. Record who will check each change, when to follow up and what proves completion."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-07-19"
 author:
   name: "Jacqueline Yusak"
   picture: "/assets/blog/jacqueline.jpg"
-updated: "2026-11-09"
+updated: "2026-12-29"
 ---
 
-A company compliance register is a working list of obligations, documents, changes and follow-up tasks. For a business in Bali, it should connect each item to the actual company and activities rather than repeat a generic checklist with no owner.
+A company compliance register tracks what needs review, who owns the next action and where to find proof of completion. For a Bali business with several locations, give each site its own entries. Keep internal review dates separate from filing deadlines confirmed for that company.
 
-Start with the company’s current documents and existing reporting position. Ask the relevant provider to confirm what applies, then record the basis for that conclusion.
+[Download the Excel compliance register](/blog/worksheets/company-compliance-register.xlsx) and replace the two example rows with your own. Start with the documents the company holds today and ask the relevant adviser to confirm which obligations apply.
 
 ## Keep six fields for every item
 
@@ -26,11 +26,24 @@ Start with the company’s current documents and existing reporting position. As
 
 Keep a separate status for an item awaiting professional review. “Not yet confirmed” is more useful than an unsupported green tick. At the [mid-year review](/blog/compliance/pt-pma-mid-year-review-bali), ask which decisions are still waiting on those answers.
 
-## Review changes as they happen
+## Example of a Bali café opening a second location
 
-Add a review whenever the business changes an activity, location, staffing arrangement, ownership or administrative contact. These are prompts to assess the records and obligations, not a claim that every change triggers the same filing.
+Suppose a café operator is reviewing a proposed second site in Sanur. The current records cover a café in Ubud. The director wants advice before committing to the premises. The team records two separate tasks.
 
-For example, opening another operating location should trigger a check of what the company already holds, what the planned activity requires and who will confirm the next steps. Record that review before assuming an existing document covers the new situation.
+| Register field | Location review | Document request |
+| --- | --- | --- |
+| Item and context | Proposed Sanur café | Sanur premises |
+| Current position | Awaiting advice on the planned activity | Draft lease received, floor plan missing |
+| Next action | Compare the proposed use and address with the company’s current records | Ask the landlord for the floor plan |
+| Owner | Director | Operations manager |
+| Date and source | 12 January, internal meeting agreed by the director | 8 January, follow-up agreed with the landlord |
+| Completion evidence | Written advice and a list of any further steps | Dated floor plan saved in the site folder |
+
+When the floor plan arrives, the manager can close the document request. Keep the location review open until the director has the written advice. If the advice calls for a filing, add a new row with its own verified due date and source. Both January dates above are illustrative internal targets.
+
+## Which changes need a review?
+
+Check the register when the business changes activity, location, staffing, ownership or administrative contact. Record what changed and who will check whether it affects the company’s obligations.
 
 When you change accountants, record [who still has access to the company in Coretax](/blog/tax-and-reporting/coretax-access-handover-indonesia). If a tax adviser’s appointment ends, keep the evidence with the review and name the person handling any open correspondence.
 
@@ -46,6 +59,6 @@ Maintain a version history for significant changes. Keep the final approved docu
 
 Choose a regular internal review suitable for the business. Check open items, upcoming dates and changes since the previous review. Close completed tasks only when their evidence is saved, and give unresolved tasks a specific next action. At year-end, ask a second person to [retrieve a complete transaction from the backup](/blog/compliance/year-end-company-records-indonesia).
 
-For company activity and licensing guidance, use the relevant current material in the [official OSS guide directory](https://oss.go.id/id/panduan). This register is an organizational tool; the company’s exact legal obligations require confirmation for its circumstances.
+For company activity and licensing guidance, use the relevant current material in the [official OSS guide directory](https://oss.go.id/id/panduan). Confirm the requirements for your company and activities before entering a filing deadline.
 
-Lumara provides [business compliance and LKPM support](https://lumara.id/services#compliance). If reporting is the next priority, start with the [LKPM preparation checklist](/blog/compliance/lkpm-notes).
+For [business compliance and LKPM support](https://lumara.id/services#compliance), [tell Lumara which activity or location changed](https://lumara.id/contact), the last period reviewed and the question you need answered. A short summary is enough for an initial enquiry. For investment reporting, start with the [LKPM preparation checklist](/blog/compliance/lkpm-notes).

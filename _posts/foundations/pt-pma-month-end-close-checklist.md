@@ -1,16 +1,28 @@
 ---
 title: "PT PMA month-end close checklist for Bali businesses"
-excerpt: "A month-end checklist for foreign-owned companies in Bali, covering bank reconciliation, shareholder funding, tax evidence, LKPM and director review."
+excerpt: "Assign each PT PMA close task, check shareholder and foreign currency balances, and reconcile a two-site invoice for the next LKPM review."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-12-05"
+updated: "2026-12-29"
 author:
   name: "Jacqueline Yusak"
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-During its first month of trading, a foreign-owned company in Bali might receive a customer deposit, a transfer from a shareholder and a refund from a supplier. Each appears as money coming in. To close the month, the finance team needs to know what each payment relates to, which company it belongs to and how it affects the ledger. Months later, a director should be able to answer those questions without digging through a chat history.
+To close the books for a PT PMA in Bali, reconcile every account, check invoices and deposits around month-end, and explain shareholder and foreign currency balances. Match payroll and tax records to the ledger. Update the investment schedule by project, then give directors the reports and a list of decisions still needed.
 
-This checklist is for the team closing the books of a PT PMA, an Indonesian limited liability company with foreign investment. It covers the operating records, shareholder funding and cross-border balances that often need attention before the numbers go to directors, tax advisers or the overseas parent. If you are setting up the company's reporting for the first time, start with the [guide to PT PMA accounting and reporting in Bali](/blog/foundations/pt-pma-accounting-services-bali).
+## What should the director receive at month-end?
+
+A PT PMA is an Indonesian limited liability company with foreign investment. Use this checklist to agree who does each job. A small team may combine roles. If you’re outsourcing part of the close, check the [scope of PT PMA accounting and reporting in Bali](/blog/foundations/pt-pma-accounting-services-bali) before assigning it.
+
+| Suggested owner | Record to deliver | What to check |
+| --- | --- | --- |
+| Bookkeeper | Bank, cash and payment reconciliations | Each outstanding payment has a reference, value and follow-up date |
+| Operations lead | Open invoices, deposits and deliveries | Goods or services received before the cut-off appear in the review, even if billed later |
+| Finance lead | Shareholder and overseas balances | Each movement has an approval or agreement and the original currency amount |
+| Payroll and tax preparers | Payroll summary and return status by period | Payments and filings have separate evidence or a named next step |
+| Project lead | Investment schedule for LKPM, Indonesia’s investment activity report | New amounts tie to the ledger for each activity and location |
+| Reviewer | Trial balance, profit and loss statement, balance sheet and open questions | Each unresolved item shows the amount at risk, the person responsible and the decision needed |
 
 ## Set the cut-off and assign each handover
 
@@ -66,9 +78,11 @@ Where a customer has withheld tax and issued a slip, match the slip to the affec
 
 ## Prepare the records that will support LKPM
 
-Keep a monthly schedule for investment costs, project locations and other data needed for the company's investment activity reporting. A PT PMA preparing an LKPM, or *Laporan Kegiatan Penanaman Modal*, uses the Online Single Submission system, known as OSS. The monthly ledger provides a source for the project schedule. Reconcile the reportable items to the relevant activity and location before drafting the separate filing. Ask the site lead for the workforce and operating details the form requires. [Investment Ministry and BKPM Regulation 5/2025, Articles 285–286](https://peraturan.bpk.go.id/Details/332573/permeninvesbkpm-no-5-tahun-2025)
+Update the project schedule monthly. A PT PMA subject to LKPM reporting files its *Laporan Kegiatan Penanaman Modal* quarterly through the Online Single Submission system (OSS). Reconcile each reportable activity and location separately. Ask the site lead for the workforce and operating details the form requires. [Investment Ministry and BKPM Regulation 5/2025, Articles 285–286](https://peraturan.bpk.go.id/Details/332573/permeninvesbkpm-no-5-tahun-2025) · [Regulation 7/2026, amended Article 286](https://jdih-storage.bkpm.go.id/jdih/jdih/2026Permeninveshil007-.pdf#page=61)
 
-Consider a company fitting out a workshop in one location and opening a showroom in another. Operations pays one invoice for work at both sites. Ask the vendor for a breakdown or document the basis for splitting it, then link the amounts to the underlying contract and ledger. Flag amounts whose reporting treatment needs confirmation. At the next quarter-end, the person preparing LKPM can see which project each amount relates to, what was captured in earlier submissions and whether the relevant OSS entries need review. Once the company files, retain the submission evidence with the approved schedule. [LKPM preparation checklist](/blog/compliance/lkpm-notes)
+Suppose one IDR 48,000,000 fit-out invoice covers a workshop and a showroom. The supplier confirms IDR 30,000,000 relates to the workshop and IDR 18,000,000 to the showroom. In the [LKPM project worksheet (Excel)](/blog/worksheets/lkpm-project-reconciliation.xlsx), put each site’s share in **Added this period** for review. Keep the same invoice reference in **Evidence or next action** on both rows and check that the two amounts add up to the invoice total.
+
+If the supplier later receives two instalments of IDR 24,000,000, match them to the original invoice. Adding the instalments as new costs would double the schedule to IDR 96,000,000. Have the preparer check which amounts belong in the report and what appeared in earlier submissions. Keep the submission evidence with the reviewed figures. [LKPM preparation checklist](/blog/compliance/lkpm-notes)
 
 When you [reconcile three monthly closes for LKPM](/blog/compliance/lkpm-quarterly-reconciliation-bali), check whether any supplier payments relate to purchases already included in the previous quarter.
 
@@ -82,4 +96,4 @@ Give the reviewer a short summary of unusual movements and decisions. At the [di
 
 If anything significant is still open, identify its effect on the statements, the decision needed and who owns it. The reviewer can then decide whether the month needs to stay open, whether a clearly supported adjustment can be made, or whether a documented issue can carry forward. Save the approved version and keep later changes traceable. If a correction affects a tax return or an OSS report already submitted, tell the person responsible for that filing so they can review which action is required. At the next close, use the approved ending balances as the starting point and revisit every carried-forward item.
 
-If your PT PMA has [fallen behind on bookkeeping](/blog/foundations/catch-up-bookkeeping-bali), start with the last period you can reconcile and identify the first account that stopped tying out. Bring that month, the list of payment channels and a short set of open questions to the person helping with the clean-up. That gives them enough information to agree what to recover first and what a sustainable monthly handover should include. [Lumara’s bookkeeping and monthly closing scope](https://lumara.id/services#bookkeeping) · [Accounting support for a PT PMA in Bali](https://lumara.id/pt-pma-accounting-bali)
+If your PT PMA has [fallen behind on bookkeeping](/blog/foundations/catch-up-bookkeeping-bali), start with the last period you can reconcile and identify the first account that stopped tying out. To [discuss the first close with Lumara](https://lumara.id/contact), include that month, your payment channels and one balance that needs investigating. A summary is enough to start. [Lumara’s bookkeeping and monthly closing scope](https://lumara.id/services#bookkeeping) · [Accounting support for a PT PMA in Bali](https://lumara.id/pt-pma-accounting-bali)

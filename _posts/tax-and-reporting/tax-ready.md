@@ -1,34 +1,34 @@
 ---
-title: "What tax-ready records look like in practice"
-excerpt: "Tax-ready does not mean perfect. It means the records are organized, supported, and clear enough to review with confidence."
+title: "Monthly tax records checklist for businesses in Indonesia"
+excerpt: "Check what to send your accountant each month in Indonesia. Use a Bali supplier invoice example to record part-payments, missing credits and who will follow up."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-07-28"
 author:
   name: "Jacqueline Yusak"
   picture: "/assets/blog/jacqueline.jpg"
-updated: "2026-11-09"
+updated: "2026-12-29"
 ---
 
-Tax-ready records give the person preparing a report a clear trail from a transaction to its supporting documents. A useful handover identifies the date, amount, counterparty, business purpose, payment status and any unresolved question. It also makes clear which period the records cover.
+For monthly tax reporting in Indonesia, give your accountant the sales and purchase records, bank and cash reconciliations, relevant payroll schedules, tax invoices, withholding slips and previous filing evidence. Include a short list of missing documents, unusual payments and changes in the business. Identify the company and month on every handover.
 
-Being organized does not by itself determine the tax treatment of a transaction. The preparer still needs to confirm how the rules apply to the company and the facts.
+Tax-ready records let a preparer trace each transaction to its source and see what still needs a decision. The preparer can then [check which monthly taxes apply](/blog/tax-and-reporting/monthly-tax-reporting-indonesia) to the company and its transactions.
 
-## Assemble a monthly handover pack
+## What should I send my accountant each month?
 
 Start with a complete list of accounts and sources used by the business. A bank statement alone may not explain cash payments, unpaid invoices or the context of a transfer.
 
-- **Sales:** invoices, credit notes, sales summaries and records of payment.
-- **Purchases:** supplier invoices, receipts and explanations for unclear items. For input VAT, [match the tax invoice to the purchase](/blog/tax-and-reporting/input-vat-invoice-checks-indonesia) and flag any replacement.
-- **Bank and cash:** complete period statements, cash records and reconciliation notes.
-- **People:** the relevant payroll or payment schedules, with access restricted to those who need them.
-- **Prior reporting:** working balances, earlier submissions and unresolved questions that affect the current handover.
-- **Changes:** new accounts, unusual transactions, corrections and changes in business activity. If another shop holds your goods, include a [stock count by location and owner](/blog/foundations/year-end-stocktake-bali).
+- **Sales.** Include invoices, credit notes, sales summaries and payment records. For a villa, add the [breakdown of bookings and fees behind each payout](/blog/foundations/villa-bookkeeping-bali).
+- **Purchases.** Include supplier invoices, receipts and contracts explaining services or unusual payments. For input VAT, [match the tax invoice to the purchase](/blog/tax-and-reporting/input-vat-invoice-checks-indonesia) and flag any replacement.
+- **Bank and cash.** Send complete period statements, cash records and reconciliation notes for each account.
+- **Payroll.** Provide the relevant pay schedules and details of changes in the month. Restrict access to those who need them.
+- **Tax records.** Include withholding slips, payment receipts and earlier filings that affect this month. Identify any figures carried forward and any outstanding questions.
+- **Changes.** Flag new accounts, unusual transactions, corrections and changes in business activity. If another shop holds your goods, include a [stock count by location and owner](/blog/foundations/year-end-stocktake-bali).
 
 The [monthly handover checklist](https://lumara.id/checklist/monthly-accountant) gives you a starting point. Agree the exact list with the preparer. Different services and company circumstances require different inputs.
 
 ## Make each transaction traceable
 
-A simple transaction register can use these fields:
+Use one row per transaction in your register. Include the following fields.
 
 | Field | Example of useful information |
 | --- | --- |
@@ -43,18 +43,22 @@ Before you [reimburse a director for a company expense](/blog/foundations/pt-pma
 
 For an unexplained transfer, retain the original entry and request the missing context. Do not label it as a business expense simply to clear it from a working list.
 
-## Reconcile and record exceptions
+## How do I hand over a part-paid supplier invoice?
 
-Check that statement balances, cash records and the ledger can be reconciled. Flag duplicates, missing documents and items from other periods. If the business and preparer agree an adjustment, keep the explanation and approval alongside it.
+Suppose a Bali restaurant receives a supplier invoice for IDR 8,000,000. It pays IDR 5,000,000 in November and returns damaged goods worth IDR 600,000. The supplier has yet to confirm the credit. The bookkeeper matches the payment to the invoice and sends the following note.
 
-The [Bali restaurant bookkeeping guide](/blog/foundations/restaurant-bookkeeping-bali) shows how to match a shift’s sales to cash, card and delivery payments.
+> **November purchases, invoice S-27.** IDR 3,000,000 remains against the invoice before any credit. The delivery team saved the return note. The purchasing manager will request the IDR 600,000 credit note by 3 December and confirm the balance with the supplier.
 
-The handover is easier to use when it includes a short cover note: the period, the accounts included, what has been reconciled, what is missing and who is following up. This reduces repeated questions and makes the remaining work visible.
+If the supplier accepts the full credit, the remaining balance will be IDR 2,400,000. Link the credit note to S-27 and check which period it affects. For the sales side of the same close, the [Bali restaurant bookkeeping guide](/blog/foundations/restaurant-bookkeeping-bali) shows how to match a shift’s sales to cash, card and delivery payments.
+
+Add a short cover note listing the period, accounts included, reconciliations completed and open questions. Give each exception an owner and follow-up date. Check for duplicate entries and documents from other periods. Keep the explanation and approval for any adjustment.
 
 ## Agree secure access
 
-Send employee information, identity documents and account access through the secure process agreed with the provider. Do not put passwords in a transaction spreadsheet or upload sensitive files to a public inquiry form. Check [DJP’s explanation of Coretax roles](https://pajak.go.id/id/coretaxpedia/dua-jenis-role) before deciding who can prepare documents and who can sign them.
+Agree a secure way to transfer any necessary employee records or identity documents. Grant account access using the appropriate roles. Do not put passwords in a transaction spreadsheet or upload sensitive files to a public enquiry form. Check [DJP’s explanation of Coretax roles](https://pajak.go.id/id/coretaxpedia/dua-jenis-role) before deciding who can prepare documents and who can sign them.
 
 When the preparer changes, [test the incoming team’s Coretax access](/blog/tax-and-reporting/coretax-access-handover-indonesia) against the documents they will actually prepare. A bookkeeper who only reconciles invoices may need just the records you share.
 
-Lumara’s [bookkeeping service](https://lumara.id/services#bookkeeping) helps organize and reconcile the underlying records. [Tax reporting](https://lumara.id/services#tax-reporting) is a separate agreed scope. Use the [working calendar template](/blog/tax-and-reporting/tax-calendar) to connect document handover with review and submission tasks.
+## Agree the monthly handover with Lumara
+
+[Contact Lumara](https://lumara.id/contact) with a description of your business, the number of accounts and the last month reconciled. Say whether you need [bookkeeping](https://lumara.id/services#bookkeeping), [tax reporting](https://lumara.id/services#tax-reporting) or both. Agree the filings separately and use the [working calendar template](/blog/tax-and-reporting/tax-calendar) to set the first handover date. Keep supporting files for the agreed transfer process.

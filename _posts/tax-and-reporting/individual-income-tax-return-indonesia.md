@@ -3,7 +3,7 @@ title: "Individual income tax returns in Indonesia for employees and business ow
 excerpt: "Find out who files an individual income tax return in Indonesia, when it is due, and how to prepare income, asset, debt and tax records for Coretax DJP."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-11-23"
-updated: "2026-11-23"
+updated: "2026-12-29"
 author:
   name: "Jacqueline Yusak"
   picture: "/assets/blog/jacqueline.jpg"
@@ -19,9 +19,9 @@ editorial:
   sourcesChecked: "2026-11-23"
 ---
 
-Your employer has issued your annual withholding slip. You also earned consulting fees and hold investments overseas. Before you open Coretax, work out which income belongs in your Indonesian return and gather the records that support it.
+If your employer has already withheld Indonesian income tax (PPh 21), you may still need to file an individual return. Check your tax residence, income from all sources and eligibility for a filing exemption. If you direct a company in Bali, check your personal position separately from the company’s filing. [DJP Regulation PER-3/PJ/2026, Article 20](https://pajak.go.id/id/peraturan/XD3LOZQlkm-per-3-pj-2026)
 
-Indonesia’s individual annual income tax return is the *Surat Pemberitahuan Tahunan Pajak Penghasilan Orang Pribadi*, usually shortened to *SPT Tahunan PPh Orang Pribadi*. It reports your income and tax payments for the year, along with the assets and liabilities the return requires. If you own or direct a foreign-investment company (PT PMA), the company’s annual return covers its own income and tax position. Review your personal salary, fees, distributions and shareholding separately from the company’s accounts. [DJP reporting regulation PER-11/PJ/2025, Articles 80–81 and 83–84](https://static.pajak.go.id/sites/default/files/lampiran/PER-11_PJ_2025_0.pdf) · [DJP amendment PER-12/PJ/2026](https://pajak.go.id/id/peraturan/yNdK4DJlB8-per-12-pj-2026) · [Corporate income tax returns in Indonesia](/blog/tax-and-reporting/corporate-income-tax-return-indonesia)
+Indonesia’s individual annual income tax return is the *Surat Pemberitahuan Tahunan Pajak Penghasilan Orang Pribadi*, usually shortened to *SPT Tahunan PPh Orang Pribadi*. It reports your income and tax payments for the year, along with the assets and liabilities the return requires. For an owner or director of a foreign-investment company (PT PMA), the records to review can include salary, fees, distributions and shareholdings. [DJP reporting regulation PER-11/PJ/2025, Articles 80–81 and 83–84](https://static.pajak.go.id/sites/default/files/lampiran/PER-11_PJ_2025_0.pdf) · [DJP amendment PER-12/PJ/2026](https://pajak.go.id/id/peraturan/yNdK4DJlB8-per-12-pj-2026) · [Corporate income tax returns in Indonesia](/blog/tax-and-reporting/corporate-income-tax-return-indonesia)
 
 ## Who needs to file an Indonesian individual tax return?
 
@@ -48,11 +48,15 @@ The ordinary deadline is three months after the end of the tax year. For the cal
 
 Use the previous return as a starting point for the [asset and debt lists](https://www.pajak.go.id/media/panduan-lengkap-spt-tahunan-orang-pribadi-karyawan-v24082026-861eeb5f#page=22). Compare it with this year’s purchases, disposals and loan balances. Include the income disclosures the form requires, including applicable final-tax income and income excluded from tax. DJP’s filing guidance describes the different reporting categories. [DJP guidance on annual return income categories](https://www.pajak.go.id/coretaxpedia/penghasilan-dalam-pelaporan-spt-tahunan-pph) · [DJP’s guide to pre-filled employment income and withholding records](https://www.pajak.go.id/media/panduan-lengkap-spt-tahunan-orang-pribadi-karyawan-v24082026-861eeb5f#page=9)
 
-## Illustrative example of a PT PMA director preparing a personal return
+## How should a PT PMA director check transfers from the company?
 
-A director moves to Bali, receives a salary from an Indonesian PT PMA and earns interest on savings overseas. The director gathers their travel and move dates, employer withholding slip and year-end bank statements. They check when Indonesian tax residence started and ask an adviser how to treat the interest and any foreign tax paid. The company’s finance team supplies the payroll records and reconciles a documented shareholder loan separately in the company’s books.
+Suppose a director who is also a shareholder moves to Bali and receives two transfers from the company in December. The bank statement shows the same payer for both. The director also earns interest on overseas savings.
 
-If you need to check a salary or director payment against the company’s accounts, Lumara can discuss the business records that support it. [Lumara bookkeeping services](https://lumara.id/services#bookkeeping)
+- **Regular payroll transfer.** Match it to the payslip. Compare the payroll figures for the months worked with the employer’s annual withholding certificate (BPA1). The bank deposit shows take-home pay, which can differ from the income on the certificate.
+- **Second transfer of IDR 3,200,000.** Finance describes it as a repayment of a shareholder loan. Check the loan agreement, the original amount advanced and the company’s repayment schedule. Ask finance to identify any interest separately and agree the outstanding balance at year end.
+- **Overseas savings.** Keep bank statements showing the interest, any foreign tax paid and the closing balance. Give your personal adviser the dates you moved and travelled so they can assess residence and the treatment of the interest.
+
+If the second transfer has no supporting schedule, ask the company to reconcile it before deciding how to report it. Lumara can discuss the [company bookkeeping records](https://lumara.id/services#bookkeeping) behind a payment. Take questions about the personal tax treatment to a qualified adviser.
 
 ## How to file in Coretax and confirm receipt
 
@@ -84,7 +88,7 @@ An employee with no business or independent professional activity may qualify. S
 
 ### Does tax paid abroad automatically reduce my Indonesian tax?
 
-Foreign tax may qualify for an Indonesian tax credit subject to the rules for the income and jurisdiction. Keep the income statement and proof of the foreign tax, and ask your adviser to check the amount that may be credited and any effect of the relevant treaty. [Indonesian Income Tax Law, Article 24](https://static.pajak.go.id/sites/default/files/2023-05/SDSN_2023_3.0.pdf.pdf) · [Ministry of Finance Regulation 192/PMK.03/2018, Articles 6 and 8](https://jdih.kemenkeu.go.id/api/download/c3a1e914-b4c4-4cd2-84c0-bc3414336e2a/192~PMK.03~2018Per.pdf#page=7)
+Foreign tax may qualify for an Indonesian tax credit subject to the rules for the income and jurisdiction. Keep the income statement and proof of the foreign tax, and ask your adviser to check the amount that may be credited and any effect of the relevant treaty. [Indonesian Income Tax Law, Article 24](https://static.pajak.go.id/sites/default/files/2023-05/SDSN_2023_3.0.pdf.pdf) · [Ministry of Finance Regulation 192/PMK.03/2018, Articles 6 and 8](https://jdih.kemenkeu.go.id/dok/192-pmk-03-2018)
 
 ### What happens if I moved to or from Indonesia partway through the year?
 
@@ -98,4 +102,4 @@ Check that the return appears under filed returns and save the electronic filing
 
 ## Get your company’s year-end records in order
 
-If your personal return relies on payroll or shareholder records from your Indonesian company, call **+62 851 90983196** to discuss bookkeeping and company tax reporting support. See how the individual filing, the company return and employer withholding fit together. [Contact Lumara](https://lumara.id/contact) · [Annual tax reporting guide](/blog/tax-and-reporting/annual-tax-reporting-indonesia)
+For help with company records, describe the tax year, the type of payment and which schedule is missing. Keep payslips, bank statements and personal tax numbers out of your first enquiry. [Contact Lumara](https://lumara.id/contact) or call **+62 851 90983196** to discuss the company’s bookkeeping and tax reporting. See the [annual tax reporting guide](/blog/tax-and-reporting/annual-tax-reporting-indonesia) for the wider payroll and filing timetable.

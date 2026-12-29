@@ -50,11 +50,13 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
               </ul>
             </section>
           )}
-          <section className="category-stories" aria-label={`All ${category.title.toLowerCase()} notes`}>
-            <div className="story-grid">
-              {otherPosts.map((post, index) => <BlogCard key={post.routePath} post={post} eager={index === 0 && featured.length === 0} />)}
-            </div>
-          </section>
+          {otherPosts.length > 0 && (
+            <section className="category-stories" aria-label={`All ${category.title.toLowerCase()} notes`}>
+              <div className="story-grid">
+                {otherPosts.map((post, index) => <BlogCard key={post.routePath} post={post} eager={index === 0 && featured.length === 0} />)}
+              </div>
+            </section>
+          )}
         </PageContainer>
       </main>
       <SiteFooter />

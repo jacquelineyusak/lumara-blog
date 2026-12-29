@@ -1,9 +1,9 @@
 ---
 title: "PPh 23 in Indonesia: Withholding tax on supplier payments"
-excerpt: "Learn which Indonesian supplier payments may trigger PPh 23, how to check a service contract, and what to withhold, pay and report as a business."
+excerpt: "Check PPh 23 before paying an Indonesian supplier. See how a purchase invoice for pool chemicals changes the withholding and the amount a villa operator pays."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-11-23"
-updated: "2026-11-23"
+updated: "2026-12-29"
 author:
   name: "Jacqueline Yusak"
   picture: "/assets/blog/jacqueline.jpg"
@@ -18,7 +18,7 @@ editorial:
   sourcesChecked: "2026-11-23"
 ---
 
-A supplier sends your Indonesian company an invoice marked “monthly services”. Before finance schedules the payment, someone needs to work out what the supplier did and whether the company should withhold part of the payment. *Pajak Penghasilan Pasal 23* (PPh 23) is Indonesia's Article 23 income tax withholding on certain domestic payments. This guide helps owners and finance teams, including those at foreign-investment companies (PT PMAs), make that decision and document it. [Indonesian Income Tax Law, Article 23](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=231)
+A Bali villa management company receives a bill for pool maintenance and chemicals. Should it withhold income tax on both charges? *Pajak Penghasilan Pasal 23* (PPh 23) is Indonesia’s withholding tax on certain domestic payments. For a covered service, the supplier’s purchase records can change the amount subject to withholding. [Indonesian Income Tax Law, Article 23](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=231) · [PMK 141/2015, Article 1](https://www.pajak.go.id/id/peraturan/6GlVzBJloV-pmk-141-pmk-03-2015)
 
 ## When PPh 23 applies to supplier payments
 
@@ -33,9 +33,18 @@ Start by identifying the supplier's status and what each invoice line covers. An
 3. **Confirm the withholding basis.** Apply the rules for the transaction you identified. For other services covered by PMK 141/2015, the gross basis excludes VAT. Certain other exclusions depend on the service type and supporting documents. Where an invoice includes materials or third-party costs, check the evidence before excluding an amount. [PMK 141/2015, Article 1](https://www.pajak.go.id/id/peraturan/6GlVzBJloV-pmk-141-pmk-03-2015)
 4. **Record the withholding and give the supplier the evidence.** When withholding applies, reconcile the gross supplier amount, the amount paid to the supplier and the withholding payable to the tax authority. Prepare and provide the supplier with the applicable withholding certificate (*bukti potong*). [DJP reporting rules PER-11/PJ/2025, Articles 14–17](https://static.pajak.go.id/sites/default/files/lampiran/PER-11_PJ_2025_0.pdf) · [DJP amendment PER-12/PJ/2026](https://pajak.go.id/id/peraturan/yNdK4DJlB8-per-12-pj-2026)
 
-## Illustrative example of a villa management invoice
+## Does PPh 23 apply to the chemicals on a pool maintenance bill?
 
-A Bali villa management PT PMA receives a monthly “pool service” invoice from an Indonesian company. The attached agreement describes routine pool maintenance, and the invoice includes a separate line for chemicals. Pool maintenance is on the list of services that can attract PPh 23. The finance team checks the supplier's status and any applicable exemption documentation, then reviews whether the chemicals are part of the service charge or a material cost supported by purchase evidence under the rules. It keeps the contract and supplier documents with its calculation and withholding record. [PMK 141/2015, Article 1](https://www.pajak.go.id/id/peraturan/6GlVzBJloV-pmk-141-pmk-03-2015) · [DJP reporting rules PER-11/PJ/2025, Articles 15 and 21](https://static.pajak.go.id/sites/default/files/lampiran/PER-11_PJ_2025_0.pdf)
+Pool maintenance is a listed service under PMK 141/2015. A separate line for chemicals on the supplier’s bill is only the starting point. Ask for the purchase invoice and match the materials and amount to the pool work. Where the materials qualify for exclusion, the purchase invoice supports leaving them out of the withholding calculation. [PMK 141/2015, Article 1(3)–(6)](https://www.pajak.go.id/id/peraturan/6GlVzBJloV-pmk-141-pmk-03-2015)
+
+Suppose an Indonesian supplier charges the villa management company IDR 4,000,000 for maintenance and IDR 1,000,000 for chemicals. Assume the ordinary 2% PPh 23 rate applies, the supplier has a valid tax number, no exemption applies and the bill has no VAT or other charges. [PMK 141/2015, Article 1(1)–(5)](https://www.pajak.go.id/id/peraturan/6GlVzBJloV-pmk-141-pmk-03-2015)
+
+| Evidence for the chemicals | Amount subject to PPh 23 | Tax withheld | Transfer to supplier |
+| --- | ---: | ---: | ---: |
+| Purchase invoice supports the full exclusion | IDR 4,000,000 | IDR 80,000 | IDR 4,920,000 |
+| No qualifying purchase evidence | IDR 5,000,000 | IDR 100,000 | IDR 4,900,000 |
+
+In either case, the supplier transfer plus PPh 23 withheld should match the IDR 5,000,000 invoice. File the calculation with the bill and any purchase evidence. Give the supplier the withholding certificate so it can match the difference to its own records. [DJP reporting rules PER-11/PJ/2025, Articles 15 and 21](https://static.pajak.go.id/sites/default/files/lampiran/PER-11_PJ_2025_0.pdf)
 
 If recurring supplier invoices are hard to classify, Lumara can help your team bring together the contracts, invoices and tax records as part of an agreed engagement. [Lumara bookkeeping services](https://lumara.id/services#bookkeeping)
 
@@ -84,7 +93,7 @@ Check all taxes covered by the unified return, including situations where a cert
 
 ## Set up a supplier withholding review
 
-Start with a recent supplier ledger and the agreements behind your regular service fees. PPh 23 depends on the nature of the payment and the parties involved. To discuss how to organise reviews, payment evidence and monthly reporting, call Lumara on +62 851 90983196 or [contact the team](https://lumara.id/contact).
+To discuss a supplier review, call Lumara on +62 851 90983196 or [contact the team](https://lumara.id/contact). Describe the services you buy, how many similar bills arrive each month and whether the next payment is pending or already made. You can leave supplier names and documents out of the enquiry.
 
 Find related obligations in the guide to [monthly tax reporting in Indonesia](/blog/tax-and-reporting/monthly-tax-reporting-indonesia).
 

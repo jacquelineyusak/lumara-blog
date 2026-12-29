@@ -1,47 +1,47 @@
 ---
-title: "Build a tax calendar you can actually use"
-excerpt: "A tax calendar is most useful when it connects each deadline to the documents, decisions, and people needed to meet it."
+title: "How to build a tax calendar for an Indonesian company"
+excerpt: "Use a tax calendar template to track Indonesian payment and filing dates, assign approvals and check Coretax evidence when a return shows tax due."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-08-04"
 author:
   name: "Jacqueline Yusak"
   picture: "/assets/blog/jacqueline.jpg"
-updated: "2026-11-09"
+updated: "2026-12-29"
 ---
 
-A useful tax calendar records both the verified filing or payment date and the internal work needed before it. Start by confirming which obligations apply to the company, then work backwards to document collection, reconciliation, review and approval.
+Build an Indonesian company tax calendar with one row for each obligation and period. Record the verified payment and filing dates, work backwards to document collection and approval, and give each step an owner. Keep separate fields for payment evidence and proof of filing, even when Coretax handles both together.
 
-This guide provides an operational calendar template. It does not give a single statutory schedule for all Indonesian companies: the applicable tax types, period, company status and current rules need to be checked first.
+For example, a director may have a bank receipt for a tax deposit while the team still needs to use that balance to pay and file a return. The calendar should show who checks the return’s status. [DJP guidance on filing dates for returns with a balance due](https://www.pajak.go.id/id/coretaxpedia/tanggal-pelaporan-spt)
 
 ## Build a register of applicable obligations
 
-Ask the person responsible for tax reporting to identify each obligation that applies to the company. Give each one its own row, even when several happen in the same month. Keep payment and filing milestones separate so that one is not mistaken for completion of the other.
+Use the [monthly tax reporting guide](/blog/tax-and-reporting/monthly-tax-reporting-indonesia) to identify which transactions and registrations to review. Ask your preparer to confirm which payments and returns apply to the company. Add [annual filing and payroll tasks](/blog/tax-and-reporting/annual-tax-reporting-indonesia) for the relevant year-end.
 
-Use these columns in a spreadsheet or shared task list:
+Copy these fields into a spreadsheet or shared task list.
 
 | Column | What to record |
 | --- | --- |
 | Obligation and period | The exact report or payment, and the period it relates to |
 | Applicability | Why it applies to this business and who confirmed it |
-| Official due date | The verified date for this obligation and period |
+| Payment due and filing due | Record the two verified dates in separate fields. Mark a field as inapplicable if confirmed by the preparer. |
 | Source and checked date | The official guidance used and when it was checked |
 | Documents ready by | Your internal collection deadline |
 | Review and approval | The responsible people and internal review dates |
-| Payment and submission status | Separate progress fields and references |
+| Payment and submission status | Track each status separately, with a reference, owner and next action. |
 | Evidence | A link to the final working file and acknowledgement |
 
 Start with [DJP’s table of monthly payment and filing deadlines](https://pajak.go.id/id/coretaxpedia/batas-waktu-pelaporan-pembayaran). Check the rules for your specific obligation and period before adding a date to the calendar.
 
 ## Work backwards from the verified date
 
-Here is an example of an **internal workflow**, expressed relative to the verified deadline. These intervals are planning choices, not statutory dates:
+These are suggested **internal targets**. Apply them to each verified deadline, allowing enough time for the earliest step.
 
-1. **Ten working days before:** collect the source records and list missing information.
-2. **Seven working days before:** reconcile the working figures and resolve questions with the business.
-3. **Five working days before:** prepare the draft for review.
-4. **Three working days before:** obtain the required approval and confirm the next action.
-5. **Before the verified deadline:** complete the agreed payment or filing and retain the evidence.
-6. **After submission:** check the acknowledgement and record any follow-up required.
+1. **Ten working days before the deadline**, collect the source records and list missing information.
+2. **Seven working days before**, reconcile the working figures and resolve questions with the business.
+3. **Five working days before**, prepare the draft for review.
+4. **Three working days before**, obtain the required approval and confirm the next action.
+5. **Before the verified deadline**, complete the agreed payment or filing and retain the evidence.
+6. **After submission**, check the acknowledgement and record any follow-up required.
 
 Choose earlier internal dates where the business has complex transactions, several approvers or a history of missing documents. If the verified official date changes, move the dependent tasks too.
 
@@ -53,8 +53,17 @@ A calendar needs more than a yearly refresh. When the company changes its activi
 
 Keep a visible exceptions list for unresolved items. A row marked “waiting for information” should name the missing document, the person responsible and the next follow-up date.
 
-## Make completion visible
+## Does paying through Coretax mean the return has been filed?
 
-Do not close a task simply because the preparer has finished the draft. Store approval, payment and submission evidence where the next person can find it, and distinguish completed tasks from those awaiting acknowledgement or correction.
+For a Coretax return showing a balance due, the filing date depends on how you settle it. Suppose a Bali company’s director sees a bank debit and asks whether to close the calendar entry. Check which of these two payment methods the team used.
 
-Lumara’s [tax reporting service](https://lumara.id/services#tax-reporting) starts with an agreed scope and filing types. If records are still being assembled, use the [tax-ready records checklist](/blog/tax-and-reporting/tax-ready) before setting the first working calendar.
+| How the company pays | What determines the filing date | Who checks the evidence in this example |
+| --- | --- | --- |
+| Billing code generated by *Bayar dan Lapor* (Pay and File) for that return | The date the company pays that code | Finance matches the paid code to the return. The preparer checks the filed status and saves the receipt. |
+| Existing tax deposit with sufficient funds | The date the company uses *Bayar dan Lapor* with the deposit | Finance confirms the available balance. The authorised filer applies it to the return and saves the filing receipt. |
+
+If the director only topped up the deposit, leave the filing check open. Ask the authorised filer to confirm the status for the correct company and period before taking further action. [DJP guidance on the two payment methods](https://pajak.go.id/id/coretaxpedia/cara-membayar-spt-kurang-bayar) · [DJP explanation of the filing date](https://www.pajak.go.id/id/coretaxpedia/tanggal-pelaporan-spt)
+
+## Set the first handover date
+
+If records are still being assembled, use the [tax-ready records checklist](/blog/tax-and-reporting/tax-ready). To discuss [tax reporting support](https://lumara.id/services#tax-reporting), tell Lumara which period is open, the next verified deadline and who currently approves payments and filings. [Contact Lumara](https://lumara.id/contact) with a brief description and keep tax records and login details out of the enquiry.

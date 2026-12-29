@@ -53,6 +53,7 @@ export default function HomePage() {
               Set up a <Link href="/foundations/monthly-rhythm">monthly bookkeeping routine</Link>,{" "}
               <Link href="/foundations/choosing-accounting-services-bali">compare accountants in Bali</Link> or check
               what a <Link href="/tax-and-reporting/corporate-income-tax-return-indonesia">corporate tax return</Link> quote covers.
+              {" "}Download the <Link href="/posts#worksheets">Excel worksheets</Link> for villa payouts, LKPM, accounting quotes and compliance.
             </p>
           </div>
           <CategoryNav categories={categories} />

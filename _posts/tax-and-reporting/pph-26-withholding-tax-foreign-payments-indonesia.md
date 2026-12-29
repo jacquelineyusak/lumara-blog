@@ -43,6 +43,19 @@ Review the transaction before the first relevant payment event. Under Article 26
 
 Indonesia calls its double tax agreements *Persetujuan Penghindaran Pajak Berganda* (P3B). An applicable treaty can reduce Indonesian withholding or limit Indonesia’s right to tax particular income. Check the treaty article for the income type and whether the recipient meets the conditions, including beneficial ownership where relevant. The Ministry of Finance generally requires the overseas recipient to provide a completed Form DGT for the relevant period. A qualifying certificate of residence can replace official certification of the form in the ordinary Form DGT procedure. The payer checks the evidence and applies domestic rules where the treaty requirements are unmet. [DJP treaty texts and instruments](https://pajak.go.id/id/pajak-internasional/tax-treaty) · [Ministry of Finance Regulation PMK 112/2025, Articles 2 and 8–10](https://jdih.kemenkeu.go.id/api/download/8830a44a-12f5-4717-84c0-fed0e6239bdf/2025pmkeuangan112.pdf)
 
+## What PPh 26 records should a PT PMA keep for an overseas payment?
+
+Keep one file per payment linking the agreement and invoice to the recipient’s tax status, the withholding decision, the supplier transfer and the tax filing. Use the invoice reference throughout so a reviewer can follow a fee from approval to the monthly return.
+
+| Stage | What to keep |
+| --- | --- |
+| Before the first payment event | Signed contract, itemised invoice, evidence of the work or rights supplied, dates, recipient details and tax residence. |
+| When deciding the tax treatment | A calculation for each component, the reason for its classification, any treaty article relied on and supporting documents for the period. |
+| When paying the supplier | Gross fee, tax withheld, net transfer and bank reference. Explain any difference between the approved amount and the bank debit. |
+| After reporting | Withholding certificate (*bukti potong*), evidence of tax paid where due, the filed return and its acknowledgement. |
+
+For an ordinary treaty claim, keep the completed Form DGT and any certificate of residence used in place of official certification. When you submit the form through the taxpayer portal, pass the receipt to the overseas supplier. For a later payment within the covered period, the supplier can present that receipt. Check the form in the portal against the new transaction and keep the receipt with the records supporting your decision. [PMK 112/2025, Articles 10–11 and 16](https://jdih.kemenkeu.go.id/api/download/8830a44a-12f5-4717-84c0-fed0e6239bdf/2025pmkeuangan112.pdf)
+
 ## Illustrative example of a Bali company hiring an overseas consultant
 
 A PT PMA hires an overseas consulting firm to set up a revenue management system for its hotel. The invoice bundles remote implementation and a software licence. The finance manager could send the supplier this request.
@@ -101,4 +114,4 @@ Yes, for income covered by the treaty reporting rule. The Indonesian payer still
 
 Review PPh 26 before a covered payment falls due so your company has time to gather the documents and confirm the treatment. For related obligations, see the [guide to monthly tax reporting in Indonesia](/blog/tax-and-reporting/monthly-tax-reporting-indonesia) and the [PPh 23 guide to domestic supplier payments](/blog/tax-and-reporting/pph-23-withholding-tax-indonesia).
 
-If your Indonesian company is preparing to pay a foreign supplier or shareholder, call **+62 851 90983196** to discuss the transaction and the support your team needs. [Contact Lumara](https://lumara.id/contact)
+To discuss an overseas payment, call **+62 851 90983196** or [contact Lumara](https://lumara.id/contact). Mention the recipient’s country of tax residence if known, what the fee covers, when it falls due and whether anyone has already paid it. A short description is enough for the first conversation. Keep the contract and tax forms for a secure handover.

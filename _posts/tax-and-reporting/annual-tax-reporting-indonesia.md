@@ -4,7 +4,7 @@ excerpt: "Plan annual tax reporting in Indonesia with a guide to corporate and i
 coverImage: "/assets/blog/annual-tax-guide.webp"
 coverImageAlt: "Ordinary annual tax timeline for a 31 December tax year-end: BPA1 within one month of the final payroll period, individual returns by 31 March, corporate returns by 30 April."
 date: "2026-11-23"
-updated: "2026-11-23"
+updated: "2026-12-29"
 author:
   name: "Jacqueline Yusak"
   picture: "/assets/blog/jacqueline.jpg"
@@ -19,9 +19,9 @@ editorial:
   sourcesChecked: "2026-11-23"
 ---
 
-If you direct an Indonesian company and draw a salary from it, year-end can put several tax tasks on your desk. The company needs its annual income tax figures. The payroll team needs to reconcile what it withheld and give eligible employees their certificates. You may also have a personal return to prepare.
+If you draw a salary from your Indonesian company, plan for three separate year-end tasks. The employer reconciles payroll withholding. You check whether you need a personal return, and the company prepares its corporate return. For a 31 December year-end, the ordinary annual filing deadlines are **31 March for individuals** and **30 April for companies** the following year. [DJP Regulation PER-3/PJ/2026, Article 4](https://pajak.go.id/id/peraturan/XD3LOZQlkm-per-3-pj-2026)
 
-Indonesia calls its annual tax return the *Surat Pemberitahuan Tahunan*, or *SPT Tahunan*. This guide explains annual tax reporting in Indonesia for business owners, directors and finance teams, including those at foreign-investment companies (PT PMA). Start by identifying who is responsible for each step and which tax period it covers.
+Indonesia calls its annual tax return the *Surat Pemberitahuan Tahunan*, or *SPT Tahunan*. A director’s salary at a foreign-investment company (PT PMA) can appear in both company and personal records. Start by identifying who needs each document.
 
 ## Which year-end tasks apply to you?
 
@@ -44,15 +44,21 @@ Use the [annual tax return checklist](https://lumara.id/checklist/annual-tax-ret
 
 If the company’s audit will run past the filing deadline, check [what the company needs for a corporate tax return extension](/blog/tax-and-reporting/corporate-tax-return-extension-indonesia) while there’s still time to prepare the figures.
 
-## Illustrative example of a PT PMA director on payroll
+## Which records go to the director and which stay with the company?
 
-A Bali services company closes its books on 31 December. Its finance manager reconciles the company's accounts, tax instalments and credits before preparing the corporate return. The payroll lead checks the final-period withholding and gives eligible permanent employees their BPA1 certificates. The director collects their own certificate, records of other income and the information needed for their personal return. The company's payments and the director's personal withholding go into different tax reconciliations.
+Suppose a Bali services company closes its books on 31 December. Its director is a permanent employee. The finance manager finds three records labelled “income tax” in the year-end folder.
 
-If your team has year-end schedules spread across several systems, Lumara can help organise the company records and discuss what belongs in the bookkeeping and payroll handover. [Lumara bookkeeping services](https://lumara.id/services#bookkeeping)
+| Record in this example | Who checks it | Where it belongs |
+| --- | --- | --- |
+| Director’s BPA1 withholding certificate | Payroll checks the director’s pay, withholding and employment period | Payroll keeps its record and gives the director a copy for their personal return |
+| Company’s December payroll tax payment receipt | Payroll matches it to the employer’s withholding records and monthly return | Employer’s payroll file, with the filing acknowledgement |
+| Validated company income tax instalment (PPh 25) | Finance checks the taxpayer, tax year and amount | Company’s income tax credit schedule for review |
+
+If the director finds only the company’s payroll payment receipt, they should ask payroll for their BPA1. The receipt can cover several employees. The certificate shows the director’s own figures. [DJP employee guide to checking withholding](https://www.pajak.go.id/media/panduan-lengkap-spt-tahunan-orang-pribadi-karyawan-v24082026-861eeb5f#page=9)
 
 ## Plan the handover with Lumara
 
-Start with your company's tax year-end, the last month reconciled, your payroll records and the tax payments already made. Lumara can help prepare and reconcile the supporting company records. Ask which payroll or annual tax work can be included in the agreed scope. Call **+62 851 90983196** to discuss your business. [Lumara tax reporting services](https://lumara.id/services#tax-reporting) · [Contact Lumara](https://lumara.id/contact)
+Tell us your company’s tax year-end, last month reconciled and whether payroll has issued the employee certificates. Lumara can help organise and reconcile the company records. Confirm payroll work, annual return preparation and submission separately. Leave employee details and tax documents out of the first enquiry. [Lumara bookkeeping services](https://lumara.id/services#bookkeeping) · [Lumara tax reporting services](https://lumara.id/services#tax-reporting) · [Contact Lumara](https://lumara.id/contact) · **+62 851 90983196**
 
 Use the [monthly tax reporting guide](/blog/tax-and-reporting/monthly-tax-reporting-indonesia) to set up the recordkeeping that feeds the year-end process.
 

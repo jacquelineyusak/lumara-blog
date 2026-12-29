@@ -1,5 +1,6 @@
 import { getAllPosts, getCategories, siteUrl, type Post } from "@/lib/blog";
 import { authorProfile } from "@/lib/site-url";
+import { worksheets } from "@/lib/worksheets";
 
 export function GET() {
   const base = siteUrl();
@@ -27,6 +28,10 @@ export function GET() {
     "",
     "## Articles",
     ...posts.filter((post) => !featuredRoutes.has(post.routePath)).map(articleLink),
+    "",
+    "## Excel worksheets",
+    ...worksheets.map(({ title, guide, file, action }) =>
+      `- [${title}](${base}/worksheets/${file}) — [${action}](${base}${guide})`),
     "",
     "## Feeds",
     `- [Sitemap](${base}/sitemap.xml)`,

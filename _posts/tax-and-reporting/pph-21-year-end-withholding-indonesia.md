@@ -1,9 +1,9 @@
 ---
 title: "Year-end PPh 21 in Indonesia: Payroll reconciliation and BPA1"
-excerpt: "Learn how employers in Indonesia reconcile year-end PPh 21, handle payroll differences and issue the BPA1 withholding certificate in Coretax DJP."
+excerpt: "Reconcile PPh 21 for December or an earlier departure. See when an Indonesian employer should withhold a balance, refund an employee and issue BPA1."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-11-23"
-updated: "2026-11-23"
+updated: "2026-12-29"
 author:
   name: "Jacqueline Yusak"
   picture: "/assets/blog/jacqueline.jpg"
@@ -18,9 +18,9 @@ editorial:
   sourcesChecked: "2026-11-23"
 ---
 
-Your December payroll is ready, and the team has already withheld income tax each month. Now it needs to check what the company withheld for each permanent employee against the amount due for the year, settle any difference and issue the employee's withholding certificate.
+One hotel employee left in September. Another stayed through December and received a bonus. When should each receive a BPA1 withholding certificate?
 
-This guide is for private-sector employers in Indonesia, including foreign-investment companies (PT PMAs), closing *Pajak Penghasilan Pasal 21* (PPh 21) payroll withholding for permanent employees covered by the resident rules. The same final-period process can come up before December when an employee leaves. [Ministry of Finance regulation PMK 168/2023, Article 15 and Annex I](https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf)
+Indonesian private-sector employers, including foreign-investment companies (PT PMAs), reconcile *Pajak Penghasilan Pasal 21* (PPh 21) for each resident permanent employee in their final payroll period. Compare the tax due for that employment with earlier withholding, settle any difference and give the employee their BPA1 within one month after the final tax period ends. [Ministry of Finance regulation PMK 168/2023, Article 15 and Annex I](https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf) · [Article 7 of PER-11/PJ/2025 as amended by PER-12/PJ/2026](https://pajak.go.id/id/peraturan/yNdK4DJlB8-per-12-pj-2026)
 
 ## When to reconcile PPh 21 and issue BPA1
 
@@ -40,9 +40,16 @@ If the employee's earlier deductions fall short, account for the balance in thei
 2. **Reconcile the year's pay and tax.** Bring together salary, overtime, bonuses, the religious holiday allowance (*Tunjangan Hari Raya*, or THR) and any taxable benefits. Check the [withholding on any bonus paid before the final period](/blog/tax-and-reporting/pph-21-bonus-indonesia) against that month’s payslip. Compare the employee-level payroll register to the ledger, earlier period filings and payment evidence. Follow up on missing or inconsistent records before using any amounts that Coretax fills in. [PMK 168/2023, Articles 5, 7 and 20](https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf) · [DJP's Coretax guide to preparing A1](https://static.pajak.go.id/sites/default/files/2025-12/Pembuatan%20Bukti%20Pemotongan%20PPh%20Pasal%2021-Tahunan%20A1%20%20%281%29.pdf)
 3. **Prepare, check and issue the certificate.** Use the eBupot module in Coretax DJP to prepare the final-period BPA1. Check the employee's identity, employment period, income and withholding against the approved calculation before signing. If an earlier payroll filing is wrong, check which certificate or return needs a correction. [DJP rules PER-11/PJ/2025, Articles 6–12](https://static.pajak.go.id/sites/default/files/lampiran/PER-11_PJ_2025_0.pdf) · [DJP amendment PER-12/PJ/2026](https://pajak.go.id/id/peraturan/yNdK4DJlB8-per-12-pj-2026)
 
-## Illustrative example of a Bali employer closing payroll
+## How much should the employer withhold or refund?
 
-A hotel management PT PMA has a front desk employee who works through December and a reservations employee who left in September. In September, finance checks the departing employee's pay and earlier withholding, completes the final-period calculation and adds the BPA1 handover to the offboarding list. In December, it performs the same checks for the front desk employee, including a performance bonus paid near year-end. For both employees, finance retains the calculation and certificate with the relevant month's payroll records.
+Suppose a Bali hotel has calculated the PPh 21 due for each employee’s time with the company. These illustrative figures include the December bonus in the front desk employee’s calculation. Neither employee received government-borne PPh 21.
+
+| Employee and final period | PPh 21 due for the employment | Already withheld | Final payroll action |
+| --- | ---: | ---: | --- |
+| Reservations, September | IDR 4,500,000 | IDR 4,800,000 through August | Refund IDR 300,000 |
+| Front desk, December | IDR 6,600,000 | IDR 6,100,000 through November | Withhold IDR 500,000 |
+
+For the September departure, the payroll lead checks the refund against the bank transfer and records when the departing employee received the BPA1. In December, the lead checks that the extra IDR 500,000 appears on the payslip and that the BPA1 shows IDR 6,600,000 in total withholding. Keep each calculation and handover date with that employee’s records. [PMK 168/2023, Articles 15 and 21](https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf)
 
 If your payroll register and Coretax records show different totals, Lumara can help trace the discrepancy before you close the final period. [Lumara bookkeeping services](https://lumara.id/services#bookkeeping)
 
@@ -89,7 +96,7 @@ The payroll refund settles excess withholding from that employer. The employee w
 
 ## Get help closing your year-end payroll
 
-Start with the year-to-date payroll register, prior-period returns and a list of employees who left during the year. Lumara can help reconcile the records and, depending on the agreed scope, assist with the final-period calculation, reporting and withholding documentation. Call +62 851 90983196 or use the contact page to discuss your payroll. [Lumara tax reporting services](https://lumara.id/services#tax-reporting) · [Contact Lumara](https://lumara.id/contact)
+If you need help with [year-end payroll and tax reporting](https://lumara.id/services#tax-reporting), call +62 851 90983196 or [contact Lumara](https://lumara.id/contact). Give the number of permanent employees, how many left during the year and which periods still have missing certificates or unexplained balances. A count by month is enough to discuss the work.
 
 For earlier payroll periods, see the [monthly PPh 21 guide](/blog/tax-and-reporting/pph-21-employee-income-tax-indonesia). The [annual tax reporting overview](/blog/tax-and-reporting/annual-tax-reporting-indonesia) sets out the tasks for the company and its employees. See the [individual income tax return guide](/blog/tax-and-reporting/individual-income-tax-return-indonesia) for the employee's side of the process.
 

@@ -1,0 +1,24 @@
+# Improving the remaining 21 published guides
+
+29 December 2026, Bali time
+
+The [first release](ai-citation-improvements-2026-12-29.md) covered six articles. This second review covers the remaining 21 public guides. The [original 30 observations](ai-citations-2026-12-29.csv) remain the baseline. ChatGPT Search linked to Lumara on both branded questions and on none of the eight unbranded questions.
+
+## What readers can now do
+
+| Question or task | Evidence that informed the edit | Changes to the published guides |
+| --- | --- | --- |
+| Compare accounting quotes or change providers, questions 1–4 | [Everyday Finance](https://www.everydayfinance.id/pricing) explains transaction limits. [Bantuqifu](https://www.bantuqifu.com/en/insights/change-accounting-firm-handover-indonesia.html) separates company access, bookkeeping and tax records. | Two guides give buyers a café brief, a [quote workbook](../public/worksheets/accounting-quote-comparison.xlsx), a PT PMA handover example and checks for unfinished filings and access. |
+| Check hotel and restaurant receipts or close a PT PMA, related to questions 5 and 8 | [USMAN Tax](https://www.usmantax.co.id/en/ota-reconciliation-for-hotels-and-villas/) covers batch matching. [Booking.com](https://developers.booking.com/connectivity/docs/payments-by-booking-onboarding-api/understanding-payouts) explains gross and net transfers. | Three guides trace hotel charges into the payout, a December café sale into a January bank credit and one fit-out invoice into two LKPM project rows. |
+| Prepare for a return or compare annual filing quotes, questions 3 and 6 | ChatGPT cited [KawanPajak](https://www.kawanpajak.com/lapor-spt) and [Jakarta Legal ID](https://jakartalegalid.com/tax-compliance-indonesia/) across these two questions. The pages identify specific deliverables and records. | Six guides cover annual handover, the corporate quote and receipt, a director’s personal records, a VAT invoice naming another buyer, payment and filing dates, and an unresolved supplier credit. |
+| Review payroll and supplier withholding, related to question 7 | ChatGPT cited [DJP](https://www.pajak.go.id/id/wajib-pajak/instansi/pelaporan/bukti-potong-pajak). Google also used [MAM Solutions](https://mamsolutions.net/insights/pph-26-payments-abroad-from-indonesia/) and [USMAN Tax](https://www.usmantax.co.id/en/pph-26-withholding-tax/). | Six PPh guides show how to check a bonus, a payroll adjustment, maintenance expenses, a payment for an earlier tax period, a non-resident supplier file and a property lease. The PPh 26 example cited by Perplexity remains available. |
+| Organise first-month records and manage changes | Additional editorial comparisons included [3E Accounting](https://www.3ecpa.co.id/blog/outsourced-accounting-onboarding-in-indonesia-first-month-checklist/) on record sources and [Bali Accounting](https://bali-villa-accounting-service.com/blog/pt-pma-accounting-requirements-compliance-records-2026) on owner payments and exceptions. | Four introductory guides show a deposit paid by the owner, an invoice paid across two months, a balanced account with a missing invoice and a second café site in the [compliance register](../public/worksheets/company-compliance-register.xlsx). |
+
+The citation log identifies publishers observed for the original questions. Reviewing a publisher’s other pages helps identify useful formats. It cannot establish why a system selected a source or whether it would cite the same domain for a new question.
+
+## Checks and measurement
+
+- Existing URLs and publication dates stay in place. The 52 scheduled articles are unchanged. Each newly edited article has a topic-specific enquiry link. Official source review dates remain separate from article update dates.
+- The [guide index](https://lumara.id/blog/posts#worksheets) and [text index](https://lumara.id/blog/llms.txt) pair four Excel downloads with worked examples. Six published articles link to villa bookkeeping and seven link to LKPM preparation, counting each referring article once.
+- At the sample prices the café pays IDR 17.1 million or 17.4 million over three months. Both totals reach IDR 22.3 million at four months. Tests also covered twelve months, a missing price, zero additional fees and a fractional month. The register flags missing dates and keeps evidence separate from the review target.
+- After the updated text is indexed, repeat the original prompts using the [same measurement plan](ai-citation-improvements-2026-12-29.md#measure-after-publication). For questions 3, 4, 6 and 7 track the linked guide as well as the publisher. Keep new prompts for hotels, restaurants and first-month record keeping in a separate series. Compare qualified enquiries for equal periods, keeping downloads, contact clicks and genuine enquiries separate.

@@ -1,16 +1,18 @@
 ---
 title: "How Bali hotels reconcile revenue from night audit to month-end"
-excerpt: "A hotel accounting guide for Bali operators. Tie room, restaurant and spa revenue to guest folios, track group deposits, and build a reliable monthly close."
+seoTitle: "Bali Hotel Revenue Reconciliation and OTA Payouts"
+excerpt: "Trace room charges, restaurant bills and deposits through the night audit. Check gross and net OTA payouts against the bank before closing the month."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-12-26"
+updated: "2026-12-29"
 author:
   name: "Jacqueline Yusak"
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-The restaurant closes its till at 11 pm. At the front desk, a couple asks to put dinner on their room just before the hotel changes its business date. The next morning, the restaurant report and the guest folio both show the charge. The guest will pay when they check out, and the card provider may settle two days later. By month-end, the hotel needs to explain which department earned the revenue, when it was earned, and where the money is.
+To reconcile a Bali hotel’s revenue, match each department’s daily sales to payments and charges transferred to guest accounts. Check the unpaid balances at night audit. At month-end, match card and online travel agency (OTA) settlements to the bank and list what guests, companies and platforms still owe.
 
-This is a hotel accounting workflow for boutique hotels, resorts and guesthouses in Bali. It starts with the nightly close and follows the data into the monthly accounts. A guesthouse with a single front desk can use it with a reservation export and a spreadsheet. A resort with several outlets can give the same checks to different teams. In both cases, the aim is to show how the daily activity produces the numbers an owner uses to make decisions.
+A guest puts dinner on their room just before the restaurant closes. The restaurant report and the guest account both show the charge. The hotel has made one sale. At checkout, the front desk collects the money, and the card provider may settle it two days later. Use the dinner check number to find the guest charge, then follow the checkout payment through the card batch to the bank.
 
 ## Close the hotel’s business date
 
@@ -34,7 +36,7 @@ Use a similar map for packages. A room sold with a meal, treatment and transfer 
 
 Review tax and service charge codes on their own lines. Indonesia’s national framework covers accommodation and supporting facilities at hotels, resorts and guesthouses under *jasa perhotelan* for **PBJT**, the tax on certain goods and services. It includes hotel meeting room rental in this category and treats food and beverage as a separate category. A hotel that leases premises to a business to operate its own outlet should flag that agreement for review. Article 53 excludes letting premises to be operated as a business from the hotel-services category. [Indonesia’s Law No. 1 of 2022, Articles 50–53](https://www.peraturan.go.id/files/uu1-2022bt.pdf)
 
-Check the rules in the property’s regency or city and confirm how they apply to the services you supply. For each component of a package or banquet, keep the invoice line or package breakdown, the supplying legal entity, the amount and any separately tracked tax or service charge. Keep later credits and the reason for them with the original invoice. Give the preparer the contract and invoice together so they can check the package as sold. [Badung Regulation 7/2023](https://jdih.badungkab.go.id/produk-hukum/peraturan-perundang-undangan/peraturan-daerah/peraturan-daerah-kabupaten-badung-nomor-7-tahun-2023-tentang-pajak-daerah-dan-retribusi-daerah) · [Badung amendment 8/2025](https://jdih.badungkab.go.id/index.php/produk-hukum/peraturan-perundang-undangan/peraturan-daerah/peraturan-daerah-kabupaten-badung-nomor-8-tahun-2025-tentang-perubahan-atas-peraturan-daerah-nomor-7-tahun-2023-tentang-pajak-daerah-dan-retribusi-daerah) · [Gianyar Regulation 7/2023](https://jdih.gianyarkab.go.id/produk/produk-hukum/detail/VlI0T1dMZEVWYkhLZ3hucjVnU1pXdz09)
+Check the rules in the property’s regency or city and confirm how they apply to the services you supply. For each component of a package or banquet, keep the invoice line or package breakdown, the supplying legal entity, the amount and any separately tracked tax or service charge. Keep later credits and the reason for them with the original invoice. Give the preparer the contract and invoice together so they can check the package as sold. [Badung Regulation 7/2023](https://jdih.badungkab.go.id/produk-hukum/peraturan-perundang-undangan/peraturan-daerah/peraturan-daerah-kabupaten-badung-nomor-7-tahun-2023-tentang-pajak-daerah-dan-retribusi-daerah) · [Badung amendment 8/2025](https://jdih.badungkab.go.id/index.php/produk-hukum/peraturan-perundang-undangan/peraturan-daerah/peraturan-daerah-kabupaten-badung-nomor-8-tahun-2025-tentang-perubahan-atas-peraturan-daerah-nomor-7-tahun-2023-tentang-pajak-daerah-dan-retribusi-daerah) · [Gianyar Regulation 7/2023](https://aset5.gianyarkab.go.id/jdih_gianyar/2025/9/11/2023pd5104007.pdf)
 
 When [reviewing room and restaurant charges](/blog/tax-and-reporting/pbjt-ppn-bali-villa-restaurant), check which business invoiced the guest for each item. If your hotel runs a restaurant in Badung or Denpasar, use the [local tax checklist for Bali restaurants](https://lumara.id/checklist/bali-local-tax) to review the outlet’s food and drink sales.
 
@@ -49,6 +51,21 @@ A guest folio can also be closed to a company or travel agent account for later 
 Use the guest ledger to check how the open balance moved overnight. On another business date, assume it opens at IDR 12,000,000 and charges add IDR 7,400,000. The hotel posts IDR 4,200,000 in payments, transfers IDR 1,000,000 to a company account and applies IDR 2,000,000 from advance deposits. The guest ledger should close at IDR 12,200,000. Trace each payment to its tender, match the company transfer to the receivables schedule and check that the applied advance reduced the deposit balance. If the closing total matches, review those other schedules anyway. A company invoice posted to the wrong payer can balance in total and still be difficult to collect. [Oracle’s hotel trial balance report guide](https://docs.oracle.com/en/industries/hospitality/opera-cloud/26.2/ocsuh/c_reports_trial_balance_report_trial_balance.htm)
 
 Look at the booking terms before deciding whether the guest, agent or platform owes the hotel. When a platform collects the guest payment, check the expected remittance or the virtual card amount against the reservation and folio. If the hotel collects, tie the guest payment to the actual tender and track any commission invoice according to the arrangement. Use the reference on the folio to [trace a QRIS payment to the bank deposit](/blog/foundations/qris-settlement-reconciliation-bali). Group settlements and adjustments can cover more than one guest. Keep a list of unsettled amounts by booking and counterparty and assign each one an expected settlement date. A payout discrepancy should stay on that list until an explanation and supporting record are available. [Booking.com’s payment and payout details](https://developers.booking.com/connectivity/docs/payments-api/managing-payment-and-payout-details)
+
+## How do you reconcile a gross or net OTA payout?
+
+Check the settlement terms for the reservation before deducting any commission. [Booking.com’s guide to payouts](https://developers.booking.com/connectivity/docs/payments-by-booking-onboarding-api/understanding-payouts) explains that a bank transfer can be gross or net. With a gross transfer, the hotel pays the invoice separately. With a net transfer, Booking.com deducts commission and payment fees from the payout.
+
+Suppose the platform collects IDR 4,000,000 for a stay and the statement shows IDR 600,000 in charges. This illustration assumes no other adjustments.
+
+| What finance checks | Gross transfer | Net transfer |
+| --- | ---: | ---: |
+| Amount collected for the stay | IDR 4,000,000 | IDR 4,000,000 |
+| Charges deducted from this transfer | IDR 0 | IDR 600,000 |
+| Expected bank credit | IDR 4,000,000 | IDR 3,400,000 |
+| Charges still to pay separately | IDR 600,000 | IDR 0 |
+
+Keep the invoice with the settlement even if the platform already deducted the fee. Mark the deduction against that invoice so the team can see it has been settled. If a transfer covers several stays, list each reservation number, folio and expected credit under the same payout reference. Match their sum to the bank once.
 
 The [villa bookkeeping example](/blog/foundations/villa-bookkeeping-bali) shows how a partial refund and a platform fee change the amount that reaches the bank. If a deduction appears later, [trace the refund to the booking that changed](/blog/foundations/villa-booking-cancellations-bali).
 
@@ -72,4 +89,4 @@ Reconcile five balances before review. Tie cash and card collections to deposits
 
 Have the reviewer pick a busy business date and trace one room sale and one outlet charge from the source to the ledger. Choose at least one item that crossed into the next month, such as an advance that is still held or an invoice collected after cutoff. The reviewer should be able to follow what happened without asking the shift team to reconstruct it. Preserve the final pack with both the reports and the evidence for adjustments so that next month’s opening balances are easy to check. [Lumara’s guide to a repeatable monthly close](/blog/foundations/monthly-rhythm)
 
-If you’re reviewing your hotel’s bookkeeping setup, bring one day’s close, the related folios and outlet reports, and the open balances from the latest month. Those records make it possible to agree how to reconcile the systems and what each team needs to supply. [Lumara’s bookkeeping and reporting scope](https://lumara.id/services#bookkeeping)
+To [request a hotel bookkeeping quote](https://lumara.id/contact), tell Lumara your room count, outlets, reservation system, booking channels and approximate monthly checkouts. Describe one balance your team struggles to clear. Keep guest details out of the enquiry. [Lumara’s bookkeeping and reporting scope](https://lumara.id/services#bookkeeping)

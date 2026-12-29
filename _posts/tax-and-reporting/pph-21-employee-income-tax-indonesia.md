@@ -1,9 +1,9 @@
 ---
 title: "PPh 21 in Indonesia: Employee income tax for employers"
-excerpt: "Understand PPh 21 in Indonesia, from salary and bonus withholding to monthly filings and final-period checks for employers and foreign-owned businesses."
+excerpt: "Check PPh 21 on salary, overtime and bonuses in Indonesia. Follow a Bali villa team’s pay from approvals to bank transfers and the monthly return."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-11-23"
-updated: "2026-11-23"
+updated: "2026-12-29"
 author:
   name: "Jacqueline Yusak"
   picture: "/assets/blog/jacqueline.jpg"
@@ -18,7 +18,7 @@ editorial:
   sourcesChecked: "2026-11-23"
 ---
 
-Your Bali business has hired its first employees. You know what each person should receive on payday, but what does the company need to calculate, pay and report? In Indonesia, *Pajak Penghasilan Pasal 21* (PPh 21) is the income tax employers withhold on salary and other qualifying payments to individuals. This guide walks Indonesian employers, including foreign-investment companies (PT PMAs), through the records and payroll checks behind that obligation. [Ministry of Finance regulation PMK 168/2023, Articles 2–6](https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf)
+A villa manager pays a bonus before payday. How do you include it in payroll without paying it twice? In Indonesia, *Pajak Penghasilan Pasal 21* (PPh 21) is the income tax employers withhold on salary and other qualifying payments to resident individuals. [Ministry of Finance regulation PMK 168/2023, Articles 2–6](https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf)
 
 ## When PPh 21 applies to an Indonesian employer
 
@@ -36,9 +36,18 @@ If you’re setting up payroll, use the [first payday checklist for Bali employe
 
 For ordinary permanent-employee payroll, the employer generally uses the monthly effective rate (*Tarif Efektif Rata-Rata*, or TER) on gross income for periods before the final tax period. In the final period, the employer recalculates withholding under the ordinary progressive rules for the year or relevant part of it and accounts for earlier withholding. December is the usual final period. If an employee leaves earlier, their departure month is the final period for that employment. [Government Regulation PP 58/2023](https://jdih.kemenkeu.go.id/dok/pp-58-tahun-2023/overview) · [PMK 168/2023, Articles 13, 15 and 21](https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf) · [Ministry of Finance regulation PMK 81/2024 as amended, Article 171](https://jdih.kemenkeu.go.id/dok/pmk-81-tahun-2024)
 
-## Illustrative example of a villa operator's payroll
+## How do you reconcile a bonus paid before payday?
 
-A Bali villa management PT PMA employs permanent Indonesian housekeeping staff. In a busy month it pays their regular wages, overtime and a performance bonus. The finance team collects the approved overtime and bonus records, checks each person's details, and adds the pay items to the payroll calculation for the relevant period. It then matches the gross payroll and withholding to the ledger and the net pay to the bank transfers.
+Suppose a foreign-investment company (PT PMA) managing villas in Bali approves the following pay for a permanent housekeeping supervisor. The manager has already transferred the full bonus from the company account.
+
+| Pay item | Amount | Record to check |
+| --- | ---: | --- |
+| Salary | IDR 8,000,000 | Current salary agreement |
+| Overtime | IDR 500,000 | Approved hours and overtime calculation |
+| Performance bonus | IDR 1,000,000 | Bonus approval and separate bank transfer |
+| **Gross pay** | **IDR 9,500,000** | Payroll register for the month |
+
+Include the bonus once in gross pay. After calculating PPh 21 and other deductions, subtract the IDR 1,000,000 already transferred from the month’s **net pay** to find the balance to send on payday. The two transfers together should equal the net amount on the payslip. Keep both references with the payroll register. [PMK 168/2023, Articles 5 and 15](https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf)
 
 When a staff member leaves mid-year, the finance team brings that person's earlier payroll records into the final-period calculation and prepares their withholding certificate. For a 2026 payroll, an eligible tourism employer may also need to check whether the temporary government-borne PPh 21 incentive applies to particular employees. Eligibility and reporting have their own rules. [PMK 168/2023, Articles 15 and 20–21](https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf) · [Ministry of Finance regulation on the 2026 incentive, PMK 105/2025](https://jdih.kemenkeu.go.id/dok/pmk-105-tahun-2025)
 
@@ -87,9 +96,9 @@ Yes, a month with covered payments can still require the PPh 21/26 return when t
 
 A bonus paid to a permanent employee generally forms part of gross income for the relevant tax period. In a month using the effective-rate method, the higher gross pay may move the employee into a different withholding band. Keep the bonus approval with the payroll records so the finance team can explain [why withholding rose in the bonus month](/blog/tax-and-reporting/pph-21-bonus-indonesia). [PMK 168/2023, Articles 5 and 15](https://jdih.kemenkeu.go.id/api/download/e60a82e0-b218-40f5-9d18-b924aa1e11ce/2023pmkeuangan168.pdf) · [Government Regulation PP 58/2023](https://jdih.kemenkeu.go.id/dok/pp-58-tahun-2023/overview)
 
-## Get your payroll and tax records working together
+## Discuss your next pay run with Lumara
 
-Start your review with an employee list, a recent payroll register and evidence of tax payments and filings. The right process depends on who you pay and what they receive. To discuss payroll-related bookkeeping and recurring tax reporting, call Lumara on +62 851 90983196 or [contact the team](https://lumara.id/contact).
+For help matching payroll to the books, call Lumara on +62 851 90983196 or [contact the team](https://lumara.id/contact). Tell us how many people you pay, which month you last reconciled and whether any bonuses, allowances or other payments went out separately. Leave employee names and payslips out of your first message.
 
 See how payroll fits into the rest of your [monthly tax reporting in Indonesia](/blog/tax-and-reporting/monthly-tax-reporting-indonesia).
 

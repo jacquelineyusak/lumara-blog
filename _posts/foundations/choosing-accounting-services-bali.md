@@ -1,6 +1,7 @@
 ---
-title: "How to choose accounting services in Bali"
-excerpt: "Compare accounting providers in Bali with a scope worksheet, two worked examples and questions about reporting, system access and responsibilities."
+title: "How to compare accounting quotes in Bali"
+seoTitle: "Choosing Accounting Services in Bali and Comparing Quotes"
+excerpt: "Compare two Bali accounting quotes using the same workload. Check monthly fees, cleanup costs, tax filing responsibilities and the work left for your team."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-12-12"
 updated: "2026-12-29"
@@ -9,9 +10,9 @@ author:
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-To compare accounting services in Bali, give each provider the same summary of a typical month and a busy month. Ask for separate prices for recurring work and any backlog, a sample monthly report and a list of tasks your team will still handle.
+To choose an accounting firm in Bali, ask each provider to price the same ordinary month, peak month and backlog. Check which accounts they reconcile, which returns they file and what your staff will still need to do. Compare the total cost over the period you expect to use the service.
 
-Try one question from your own business. When a delivery app deposits less than a café’s sales report shows, who investigates the difference? One provider might reconcile the payment. Another might expect your staff to explain it first. For an Indonesian company with foreign investment (PT PMA), the question might be who will show directors overseas how an English-language report ties to the local books.
+In the café example below, one provider charges IDR 300,000 less per month but asks for IDR 1,200,000 more to clear old settlement differences. The quotes cost the same after four months. The second example looks at a [PT PMA](/blog/foundations/pt-pma-accounting-services-bali), an Indonesian company with foreign investment. Its director has to decide whether to pay for full bookkeeping or just a review of the finance assistant’s work.
 
 ## Ask for the output from each service
 
@@ -43,7 +44,13 @@ Company compliance can cover tracking renewal dates, collecting documents or pre
 
 Use a recent ordinary month and a busy month to describe your business. List the legal entities and locations, payment sources, approximate transaction counts, employee headcount, reports needed and known gaps in the records. Mention a planned opening, new sales channel or change in headcount if it would affect the first few months. At the quotation stage, totals and a redacted example are usually enough to explain the workload.
 
-Send each provider the same worksheet. Ask them to fill in the service they propose, their assumptions and any fee for the work. Give each row an owner on your side wherever an input or approval is needed. Once the offers come back, review any row left blank before you compare totals.
+[Download the Excel accounting quote comparison](/blog/worksheets/accounting-quote-comparison.xlsx). Replace the two sample quotes and change the number of months to see how one-off fees affect the total. Enter zero for work already included in the base fee. Leave an unknown price blank until the provider confirms it.
+
+Here is a brief a café owner could send with the worksheet.
+
+> We run one café in Bali with two bank accounts and one delivery app. We have about 120 bank entries and 700 till orders in a normal month, rising to 180 entries and 1,200 orders in December. Delivery orders already appear in the till. Please show which figures count towards your fee, who checks payout differences and what a busy month costs. Quote separately for three months of unmatched payouts.
+
+Ask each provider to mark every task as included, quoted separately or handled by your team. Follow up on blank rows before comparing totals.
 
 | Work to compare | Describe your business | Ask the provider to specify |
 | --- | --- | --- |
@@ -75,7 +82,9 @@ The café owner asks both providers to price the same work. These fictional quot
 | First three months including cleanup | IDR 17,100,000 | IDR 17,400,000 |
 | First four months including cleanup | IDR 22,300,000 | IDR 22,300,000 |
 
-Provider A costs the café IDR 300,000 less over the first three months. The totals match after four months. At unchanged volumes and fees, the café saves IDR 300,000 with B for each additional month.
+Provider A costs the café IDR 300,000 less over the first three months. To find when the totals match, divide the extra cleanup fee by the monthly saving. Here, IDR 1,200,000 divided by IDR 300,000 gives four months.
+
+At unchanged fees, twelve months plus cleanup would cost IDR 63,900,000 with A and IDR 61,500,000 with B. That gives the owner a useful limit when checking exclusions. If B alone charges more than IDR 2,400,000 in extra fees across the year, A becomes cheaper.
 
 Before deciding, the owner should check that both quotes cover the same outstanding settlements, specify how the owner will sign off the cleanup and explain any extra costs for seasonal volume, taxes or software. For a published example of transaction limits and separate fees, see [Lumara’s bookkeeping costs](/blog/foundations/bookkeeping-costs-bali).
 
@@ -99,7 +108,7 @@ Ask for the names or roles of the person who prepares the records, the reviewer 
 
 If you can speak to a reference, ask about an assignment similar to yours and get permission before requesting an introduction. A business that needs monthly reconciliations across several sales channels should ask how the provider handled missing reports and whether its team could explain a large difference. Where the provider keeps client work confidential, an anonymised walkthrough can still show who investigated the discrepancy, when they escalated it and what record they returned.
 
-If you intend to appoint a proxy to act for the company on specific Indonesian tax matters, ask for the individual’s name, the basis on which they can act, and the exact activities and periods covered. The rules require a special power of attorney for the specified tax matters and set eligibility requirements. If you engage a tax consultant for a foreign-investment company such as a PT PMA, ask to see their class C licence. Check the named consultant’s status in the Ministry of Finance’s public lookup using their name or licence decision number. Keep a record of whom you appointed and what the appointment covers. [Ministry of Finance rules on tax proxies, Articles 7–8](https://jdih.kemenkeu.go.id/dok/pmk-44-tahun-2026) · [Tax consultant licensing rules, Articles 3–4](https://www.pajak.go.id/id/peraturan/konsultan-pajak-dan-pihak-lain-yang-bertindak-sebagai-kuasa-wajib-pajak) · [Ministry of Finance tax consultant lookup](https://find-profkeu.kemenkeu.go.id/Kp/PeriksaKp)
+If you intend to appoint a proxy to act for the company on specific Indonesian tax matters, ask for the individual’s name, the basis on which they can act, and the exact activities and periods covered. The rules require a special power of attorney for the specified tax matters and set eligibility requirements. If you engage a tax consultant for a foreign-investment company such as a PT PMA, ask to see their class C licence. Check the named consultant’s status in the Ministry of Finance’s public lookup using their name or licence decision number. Keep a record of whom you appointed and what the appointment covers. [Ministry of Finance rules on tax proxies, Articles 7–8](https://jdih.kemenkeu.go.id/dok/pmk-44-tahun-2026) · [Tax consultant licensing rules, Articles 3–4](https://jdih.kemenkeu.go.id/dok/pmk-55-tahun-2026) · [Ministry of Finance tax consultant lookup](https://find-profkeu.kemenkeu.go.id/Kp/PeriksaKp)
 
 Agree the system access separately from the scope of any appointment. Indonesia’s tax authority, DJP, provides instructions for granting and removing drafter and signer roles in Coretax. Confirm which person needs each role and who in the company will manage access. For bookkeeping, ask whether the provider can work from a read-only feed or secure exports. Keep payment approval with named people in your business, and agree how to withdraw access and retrieve your records when the engagement ends. [DJP guide to assigning and revoking Coretax roles](https://www.pajak.go.id/coretaxpedia/beri-cabut-role)
 
@@ -111,4 +120,4 @@ Use the first reporting cycle to check that the written scope works with the bus
 
 Before the next month begins, go back to the decisions that made you seek help. Check whether you can use the reports to plan payments, discuss margins with your managers or answer questions from directors. Where the information is missing, trace the gap to the records, the scope or the delivery timetable. Then make a written change that your team and the provider can follow on every subsequent close.
 
-Lumara offers bookkeeping, monthly tax reporting and company compliance support to PT PMA and local businesses in Bali. Employee administration can be discussed as part of a tailored scope. If you are preparing a brief, start with the accounts and sales channels you use, a typical and a busy month, and the outputs you expect. Check the published inclusions, then ask which services and periods your quote covers. [Lumara’s services and scope](https://lumara.id/services)
+Lumara offers bookkeeping, monthly tax reporting and company compliance support to PT PMA and local businesses in Bali. Employee administration can be discussed as part of a tailored scope. Review [Lumara’s services and scope](https://lumara.id/services), then [request a quote for your business](https://lumara.id/contact). Include your accounts and sales channels, typical and peak volumes, the months you need covered and the reports you expect. Leave bank details and customer names out of your brief.
