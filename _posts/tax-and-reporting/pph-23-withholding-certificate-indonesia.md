@@ -68,7 +68,7 @@ The preparer compares the register with the amounts already shown in the draft [
 
 For C-42, the director asks the preparer to show where the IDR 1 million appears if it qualifies, or explain why it was left out. Adding a certificate already present in the draft would count it twice. Record the decision in the register and keep it with the approved figures.
 
-Ask the preparer which customer credits also enter the [calculation of next year’s PPh 25 instalments](/blog/tax-and-reporting/pph-25-after-annual-return-indonesia). Keep that calculation with the certificate register.
+Ask the preparer which customer credits also enter the [PPh 25 instalment calculation after filing](/blog/tax-and-reporting/pph-25-after-annual-return-indonesia). Keep that calculation with the certificate register.
 
 Use the [annual tax return checklist](https://lumara.id/checklist/annual-tax-return) to gather the rest of the records.
 

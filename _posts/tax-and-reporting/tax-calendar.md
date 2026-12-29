@@ -45,6 +45,8 @@ Here is an example of an **internal workflow**, expressed relative to the verifi
 
 Choose earlier internal dates where the business has complex transactions, several approvers or a history of missing documents. If the verified official date changes, move the dependent tasks too.
 
+For a [corporate tax return extension](/blog/tax-and-reporting/corporate-tax-return-extension-indonesia), keep the original deadline visible. Give the notice, the tax office’s decision and the final return separate rows so the team knows which receipt to look for.
+
 ## Review the calendar when the business changes
 
 A calendar needs more than a yearly refresh. When the company changes its activities, staffing, registration status or reporting arrangements, ask whether its obligations and working process need review. Record the conclusion, the source and the person who confirmed it.

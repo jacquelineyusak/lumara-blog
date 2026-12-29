@@ -1,8 +1,8 @@
 # Lumara Notes • What to write next
 
-**29 December 2026 · Internal editorial plan · January to March 2027**
+**29 December 2026 · Internal editorial plan · January to April 2027**
 
-**All 13 Saturdays from 2 January through 27 March 2027 are scheduled.** The next open Saturday is 3 April. The January quote comparison addresses a specific gap in the existing corporate filing guide. It shows how two providers can price different amounts of work for the same company. In the latest 28 days, the blog homepage received 14 of the domain’s 16 impressions for that service query. The other two impressions went to the local-business page. Neither page earned a click. [Search Console query and landing pages](https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Alumara.id&breakdown=page&metrics=CLICKS%2CIMPRESSIONS%2CCTR%2CPOSITION&num_of_days=28&compare_date=PREV&query=!annual%20corporate%20tax%20return%20service%20bali)
+**All 17 Saturdays from 2 January through 24 April 2027 are scheduled.** The next open Saturday is 1 May. The January quote comparison addresses a specific gap in the existing corporate filing guide. It shows how two providers can price different amounts of work for the same company. In the latest 28 days, the blog homepage received 14 of the domain’s 16 impressions for that service query. The other two impressions went to the local-business page. Neither page earned a click. [Search Console query and landing pages](https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Alumara.id&breakdown=page&metrics=CLICKS%2CIMPRESSIONS%2CCTR%2CPOSITION&num_of_days=28&compare_date=PREV&query=!annual%20corporate%20tax%20return%20service%20bali)
 
 **Deployment update, 29 December.** All [28 redirects](blog-url-checks-2026-12-29.md) passed in production and Google started validating the 404 fixes. All 32 sitemap URLs returned 200 with matching canonicals. The 27 articles now have 84 links to one another, every article receives at least one, and 11 links reach all seven main-site checklists. The blog home and tax archive now point directly to the corporate return guide. The [corporate return guide](https://lumara.id/blog/tax-and-reporting/corporate-income-tax-return-indonesia) explains quote scope, [PPh 26](https://lumara.id/blog/tax-and-reporting/pph-26-withholding-tax-foreign-payments-indonesia) has a supplier request and the [LKPM guide](https://lumara.id/blog/compliance/lkpm-notes) compares two projects.
 
@@ -38,6 +38,23 @@ Check the public URL, sitemap and three referring articles for each post after p
 Five production builds simulated the release dates. The blog grows from 35 to 40 articles. Each release begins at midnight Bali time and cached pages pick up changes as they refresh. Recheck the official sources before relying on the tax or investment examples. The [external citation review](djp-links-2026-12-29.md) is complete. All 66 affected references across 15 guides were verified on the live blog.
 
 After publication, check each canonical and three referring pages. Review the first 28 days of Search Console data on or after 27 March, then 3, 10, 17 and 24 April respectively. Allow for processing time. Compare clicks and queries with those of the related guides and review relevant enquiries where available.
+
+## April 2027
+
+The earlier search data points to two needs among Bali businesses, annual company returns and monthly bookkeeping. It does not measure demand for these four specific queries. The first two guides give calendar-year companies time to review their accounts and any filing delay. The QRIS worksheet helps shop managers check March receipts. The final guide connects the filed return with the next monthly payment.
+
+| Saturday and guide | Decision for the reader | Earlier guides linking in |
+| --- | --- | --- |
+| [3 April · Fiscal reconciliation](../_posts/tax-and-reporting/fiscal-reconciliation-indonesia.md) | Should the director sign off if profit agrees but two adjustments are missing? Check the fine and depreciation separately. | Company return, year-end accounts, corporate return quotes |
+| [10 April · Filing extension](../_posts/tax-and-reporting/corporate-tax-return-extension-indonesia.md) | What does the exporter need to pay while its financial audit is unfinished? Match the deposit, receipt, decision and final balance. | Company return, annual reporting, tax calendar, catch-up bookkeeping |
+| [17 April · QRIS reconciliation](../_posts/foundations/qris-settlement-reconciliation-bali.md) | Can the till and deposit agree while a sale is missing? Trace two payouts across month-end. | Monthly bookkeeping routine, restaurant bookkeeping, hotel revenue |
+| [24 April · PPh 25 after filing](../_posts/tax-and-reporting/pph-25-after-annual-return-indonesia.md) | Which payment request changes after filing? Compare the annual balance with the new instalment and match each bank date to a tax period. | PPh 25 instalments, monthly reporting, PPh 23 certificates |
+
+The first two posts use the [annual return checklist](https://lumara.id/checklist/annual-tax-return). The last two use the [monthly handover checklist](https://lumara.id/checklist/monthly-accountant). The instalment example links back to both April tax guides. Thirteen links from earlier guides and two within April passed simulated releases. All four appear in the 24 April sitemap, feed and text indexes.
+
+Official sources checked on 29 December 2026. Recheck any changes to the tax rules or Coretax process before relying on an example. After each release, confirm the article and incoming links on the live site. Review the first 28 days of search performance on or after 1, 8, 15 and 22 May respectively, allowing for processing time.
+
+## Earlier search checks
 
 **Google follow-up.** [Choosing an accountant](https://lumara.id/blog/foundations/choosing-accounting-services-bali), [restaurant bookkeeping](https://lumara.id/blog/foundations/restaurant-bookkeeping-bali) and [hotel reconciliation](https://lumara.id/blog/foundations/hotel-revenue-reconciliation-bali) were still unknown to Google at reinspection. On 29 December, Search Console confirmed one request per canonical URL and added each to the priority crawl queue. Indexing is pending. Check those three pages and the [404 validation report](https://search.google.com/search-console/index/drilldown?resource_id=sc-domain%3Alumara.id&item_key=CAMYDSAC) again on 5 January. Avoid duplicate requests. Review the dated year-end checklist link when the main site rolls over to the next year.
 

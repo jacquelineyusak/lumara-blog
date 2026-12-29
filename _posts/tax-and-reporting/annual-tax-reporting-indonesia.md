@@ -42,6 +42,8 @@ Use the [annual tax return checklist](https://lumara.id/checklist/annual-tax-ret
 3. **Prepare the payroll handover.** Reconcile employment income and withholding with payroll records. Confirm the employee's identity and final period, then prepare the applicable certificate and check the employer's periodic filing. [Monthly PPh 21 guide](/blog/tax-and-reporting/pph-21-employee-income-tax-indonesia)
 4. **Check submission and save evidence.** Confirm who signs and files each annual return. When filing electronically, save the *Bukti Penerimaan Elektronik* (BPE), the electronic receipt, with the submitted return and relevant payment evidence. [DJP guidance on the electronic receipt for an annual return](https://www.pajak.go.id/id/coretaxpedia/bukti-penerimaan-elektronik-bpe-spt-tahunan) · [PER-3/PJ/2026, Articles 13–14](https://pajak.go.id/id/peraturan/XD3LOZQlkm-per-3-pj-2026)
 
+If the company’s audit will run past the filing deadline, check [what the company needs for a corporate tax return extension](/blog/tax-and-reporting/corporate-tax-return-extension-indonesia) while there’s still time to prepare the figures.
+
 ## Illustrative example of a PT PMA director on payroll
 
 A Bali services company closes its books on 31 December. Its finance manager reconciles the company's accounts, tax instalments and credits before preparing the corporate return. The payroll lead checks the final-period withholding and gives eligible permanent employees their BPA1 certificates. The director collects their own certificate, records of other income and the information needed for their personal return. The company's payments and the director's personal withholding go into different tax reconciliations.

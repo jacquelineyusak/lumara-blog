@@ -21,7 +21,7 @@ For a small business, consistency matters more than an elaborate process. Choose
 4. **Review the open items.** Check unpaid customer invoices, supplier balances, unusual transactions and missing information. Give each follow-up an owner.
 5. **Save the close pack.** Store the final working files, reconciliation notes and a short summary of what changed. Make clear which items are complete and which remain open.
 
-The records you match depend on how customers pay. A café can [trace a delivery payout back to individual orders](/blog/foundations/restaurant-bookkeeping-bali). A hotel can [check a restaurant bill charged to a guest’s room](/blog/foundations/hotel-revenue-reconciliation-bali) to make sure the sale appears only once. At a yoga studio, [match prepaid class packs to attendance records](/blog/foundations/wellness-bookkeeping-bali) to count unused visits.
+The records you match depend on how customers pay. A café can [trace a delivery payout back to individual orders](/blog/foundations/restaurant-bookkeeping-bali). At a shop, [check which shifts a QRIS deposit covers](/blog/foundations/qris-settlement-reconciliation-bali). A hotel can [check a restaurant bill charged to a guest’s room](/blog/foundations/hotel-revenue-reconciliation-bali) to make sure the sale appears only once. At a yoga studio, [match prepaid class packs to attendance records](/blog/foundations/wellness-bookkeeping-bali) to count unused visits.
 
 ## Use a one-page close summary
 

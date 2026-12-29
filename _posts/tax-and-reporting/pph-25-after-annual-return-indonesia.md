@@ -11,17 +11,17 @@ editorial:
   sourcesChecked: "2026-12-29"
 ---
 
-A Bali consultancy files its annual company tax return in April. The director approved a PPh 25 income tax instalment earlier that month. Does the bookkeeper need to revisit that payment?
+A Bali design agency files its annual company tax return in April. The director approved a PPh 25 income tax instalment earlier that month. Does the bookkeeper need to revisit that payment?
 
-**Check the tax period on the receipt.** Under Indonesia’s ordinary rules, the new monthly amount applies from the month the company files its return on time. For an April filing, that means the April instalment, normally paid in May. The transfer this director approved in early April covered March. [Indonesian Income Tax Law, Article 25(1)–(2)](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=236)
+**Check the tax period on the receipt.** Under Indonesia’s ordinary rules, the new amount applies from the month of an on-time filing. For an April filing, that means the April instalment, normally paid in May. The director’s first April transfer covered March. [Indonesian Income Tax Law, Article 25(1)–(2)](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=236)
 
 ## Which month gets the new amount?
 
-Consider a fictional consultancy that operates through a PT PMA, an Indonesian company with foreign investment. It has a full calendar year of regular income. Its adviser has confirmed the standard instalment calculation applies, with no losses carried forward or special adjustments.
+The agency in this fictional example operates through a PT PMA, an Indonesian company with foreign investment. It has a full calendar year of regular income. Its adviser has confirmed the standard instalment calculation applies, with no losses carried forward or special adjustments.
 
 The company files its 2026 [corporate income tax return](/blog/tax-and-reporting/corporate-income-tax-return-indonesia) on 23 April 2027. Its December 2026 instalment was IDR 8 million. That amount carries through January, February and March 2027, the months before filing. The new calculation gives IDR 10 million for April.
 
-Here is how the director checks the bank payments. The dates are the company’s chosen payment dates.
+The finance team chose these payment dates. The director checks each one against the tax period on the request.
 
 | Payment date | Tax and period | Amount | What the director checks |
 | --- | --- | ---: | --- |
@@ -37,7 +37,7 @@ The ordinary PPh 25 payment deadline is the 15th of the following month. If the 
 
 PPh 29 is the income tax still owed for the year just closed. The company has already deducted that year’s [PPh 25 instalments](/blog/tax-and-reporting/pph-25-corporate-income-tax-instalments-indonesia) when working out the balance. Those payments settled part of last year’s bill. Deducting them again when setting the new instalment would understate the amount due.
 
-Start both calculations with the tax due on the 2026 return. The preparer has already checked the [reconciliation of accounting profit to taxable profit](/blog/tax-and-reporting/fiscal-reconciliation-indonesia). In this example, the only other credits are [PPh 23 amounts withheld by customers](/blog/tax-and-reporting/pph-23-withholding-certificate-indonesia). The preparer has checked the certificates and confirmed that all IDR 12 million qualifies in both calculations.
+Start both calculations with the tax due on the 2026 return. After the [fiscal reconciliation](/blog/tax-and-reporting/fiscal-reconciliation-indonesia), the company’s tax before credits comes to IDR 132 million. Apart from instalments, its only credits are [PPh 23 amounts withheld by customers](/blog/tax-and-reporting/pph-23-withholding-certificate-indonesia). The preparer has checked the certificates and confirmed that all IDR 12 million qualifies in both calculations.
 
 | Calculation | 2026 annual balance | New monthly instalment |
 | --- | ---: | ---: |
@@ -47,7 +47,7 @@ Start both calculations with the tax due on the 2026 return. The preparer has al
 | Amount left | IDR 24 million | IDR 120 million |
 | **Payment** | **IDR 24 million once** | **IDR 120 million ÷ 12 = IDR 10 million per month** |
 
-Dividing the IDR 24 million shortfall by 12 would give IDR 2 million. The first payment using that figure would be **IDR 8 million short**. Even leaving the old IDR 8 million standing instruction in place would leave a gap of IDR 2 million.
+Dividing the IDR 24 million shortfall by 12 would give IDR 2 million. The first payment using that figure would be **IDR 8 million short**. Reusing the previous IDR 8 million payment request would leave a gap of IDR 2 million.
 
 The [annual credit and payment rules in Articles 28–29](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=247) explain the first column. [Article 226 of Regulation 81/2024](https://jdih.kemenkeu.go.id/api/download/637047be-3dba-4347-aba1-98fa7fd5ab3f/2024pmkeuangan081.pdf#page=177) sets out the ordinary instalment calculation and exclusions.
 

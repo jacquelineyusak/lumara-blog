@@ -68,6 +68,8 @@ The director opens the original December handover. It lists the IDR 7,500,000 of
 
 Keep the original file and send a dated revision with the changed lines highlighted. Ask the preparer which figures they used, whether anything has already been filed and what further action they recommend. Record the reply and assign any follow-up. A revised spreadsheet alone leaves the status of the filing unresolved.
 
+If the backlog could delay the year-end accounts, ask the preparer [whether the company can extend its tax return deadline](/blog/tax-and-reporting/corporate-tax-return-extension-indonesia) while the buyer is still chasing missing invoices.
+
 ## Keep a recovery tracker until someone checks the work
 
 Copy these columns into a shared file. The status below shows where the team stands before the tax preparer replies.
