@@ -43,7 +43,7 @@ The offers and fees below are fictional. Both providers quote for one company, o
 | Sign and submit | Studio’s authorised signer files with A’s written instructions | Studio’s authorised signer files with B’s help after approval |
 | Keep the evidence | A sends the filed copy. Studio saves the receipt and payment records | B sends the filed copy and checks the studio has saved the receipt and payment records |
 
-When a quote includes *reconciliation*, ask which figures the provider will reconcile. Matching the studio’s bank payments to the printer’s invoice and the January order is bookkeeping work. Explaining how the company’s accounting profit relates to its taxable income is a separate task. The [corporate income tax return guide](/blog/tax-and-reporting/corporate-income-tax-return-indonesia) walks through that calculation and the filing process.
+When a quote includes *reconciliation*, ask which figures the provider will reconcile. Matching the studio’s bank payments to the printer’s invoice and the January order is bookkeeping work. Explaining [how the company’s accounting profit relates to its taxable income](/blog/tax-and-reporting/fiscal-reconciliation-indonesia) is a separate task. The [corporate income tax return guide](/blog/tax-and-reporting/corporate-income-tax-return-indonesia) walks through that calculation and the filing process.
 
 ## Find the price at which the decision changes
 

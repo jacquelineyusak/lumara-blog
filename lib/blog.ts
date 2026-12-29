@@ -102,7 +102,8 @@ function readPost(filePath: string, category: Category | null): Post | null {
   if (!author || typeof author.name !== "string" || typeof author.picture !== "string") return null;
   const coverImage = publicAsset(optionalText(data.coverImage) ?? defaultCoverImage);
   const editorial = data.editorial as Record<string, unknown> | undefined;
-  const updated = dateOnly(data.updated);
+  const revision = dateOnly(data.updated);
+  const updated = revision && revision > data.date ? revision : null;
   const sourcesChecked = dateOnly(editorial?.sourcesChecked);
   const categorySlug = category?.slug ?? null;
   return {

@@ -28,7 +28,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
 
   return (
     <>
-      <Header />
+      <Header currentPath={category.routePath} />
       <main id="main-content">
         <PageContainer>
           <header className="page-heading">

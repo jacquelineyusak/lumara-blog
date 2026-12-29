@@ -59,6 +59,8 @@ If several of these situations apply to your company, Lumara can help you agree 
 3. **Assign the work.** Agree who prepares the calculations, who authorises payments, who files the returns and who follows up on missing records. Track deadlines by obligation and period. [Monthly tax calendar template](/blog/tax-and-reporting/tax-calendar)
 4. **Save the evidence together.** Keep the relevant invoices, contracts, calculations, withholding certificates, payment confirmations and filing receipts with the period they support. [Tax-ready records checklist](/blog/tax-and-reporting/tax-ready)
 
+Once the annual return is filed, [check the next PPh 25 payment request](/blog/tax-and-reporting/pph-25-after-annual-return-indonesia) against the new calculation and its first tax period.
+
 Use the records you reconcile each month to plan the company return and final-period payroll. If you also need to file a personal return, check its timing separately. [Annual tax reporting in Indonesia](/blog/tax-and-reporting/annual-tax-reporting-indonesia)
 
 ## Discuss your monthly tax responsibilities with Lumara

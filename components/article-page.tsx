@@ -4,7 +4,7 @@ import { ArrowLeft } from "lucide-react";
 import { Header, PageContainer, SiteFooter } from "@/components/blog-ui";
 import { getCategories, markdownToHtml, type Post } from "@/lib/blog";
 import { articleSchema } from "@/lib/metadata";
-import { authorUrl } from "@/lib/site-url";
+import { authorProfile } from "@/lib/site-url";
 
 export async function ArticlePage({ post }: { post: Post }) {
   const html = await markdownToHtml(post.content);
@@ -20,14 +20,16 @@ export async function ArticlePage({ post }: { post: Post }) {
               <h1>{post.title}</h1>
               <p className="article-header__dek">{post.excerpt}</p>
               <div className="article-meta">
-                <Image src={post.author.picture} alt="" width={34} height={34} />
-                <span>By <a href={authorUrl}>{post.author.name}</a></span>
-                <span aria-hidden="true">·</span>
+                <span className="article-byline">
+                  <Image src={post.author.picture} alt="" width={34} height={34} />
+                  <span>By <a href={authorProfile.url}>{post.author.name}</a>, {authorProfile.jobTitle} at Lumara</span>
+                </span>
+                <span className="article-byline-separator" aria-hidden="true">·</span>
                 <time dateTime={post.date}>{post.formattedDate}</time>
                 <span aria-hidden="true">·</span>
                 <span>{post.readingTime} min read</span>
               </div>
-              {post.updated && post.updated !== post.date && <p className="article-updated">Updated <time dateTime={post.updated}>{post.formattedUpdated}</time></p>}
+              {post.updated && <p className="article-updated">Updated <time dateTime={post.updated}>{post.formattedUpdated}</time></p>}
               {post.sourcesChecked && <p className="article-updated">Official sources checked <time dateTime={post.sourcesChecked}>{post.formattedSourcesChecked}</time></p>}
             </header>
             <Image

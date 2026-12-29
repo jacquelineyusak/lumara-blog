@@ -1,14 +1,17 @@
 ---
 title: "PT PMA accounting services in Bali"
-excerpt: "A practical guide for foreign-owned companies in Indonesia. Learn how bookkeeping, Coretax, LKPM and payroll fit together, and where Lumara can help."
+excerpt: "Compare monthly bookkeeping and tax reporting for a PT PMA in Bali. See starting fees, a sample handover and how to scope payroll and LKPM reports separately."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-11-21"
+updated: "2026-12-29"
 author:
   name: "Jacqueline Yusak"
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-A foreign-owned company in Bali can have reporting work before it makes its first sale. A founder pays for the fit-out, the company [signs a commercial lease](https://lumara.id/checklist/bali-commercial-lease), or the first employee joins. Each event creates records the company may need for a different purpose. The fit-out can feed into the books and an investment report. The lease can trigger withholding tax. Hiring can bring payroll, employee tax and social security obligations.
+For a PT PMA in Bali, start with the monthly handover. Ask your accountant for a reconciled ledger, unpaid supplier balances and a list of decisions for the directors. [Lumara’s bookkeeping fee](https://lumara.id/services#bookkeeping) covers the monthly close. Tax filings are quoted separately, so name each return and agree who will sign and submit it.
+
+A foreign-owned company can have reporting work before it makes its first sale. A founder pays for the fit-out, the company [signs a commercial lease](https://lumara.id/checklist/bali-commercial-lease), or the first employee joins. Each event creates records the company may need for a different purpose. The fit-out can feed into the books and an investment report. The lease can trigger withholding tax. Hiring can bring payroll, employee tax and social security obligations.
 
 In Indonesia, a PT PMA is an Indonesian limited liability company with foreign investment. Its bookkeeping, tax and corporate obligations belong to the Indonesian entity. A shareholder’s personal tax position depends on their own facts, including where they live, what they earn and how they receive it. For founders managing a company from abroad or living and working in Bali, it helps to establish both positions early. [Investment Law No. 25 of 2007, Article 5](https://peraturan.bpk.go.id/Download/29494/UU%20Nomor%2025%20Tahun%202007.pdf)
 
@@ -88,61 +91,67 @@ Indonesia’s personal tax residency tests look at whether a person lives in Ind
 
 Indonesian residents generally account for worldwide income. A limited rule allows qualifying foreign specialists and researchers approved by DJP to be taxed on Indonesian-source income for their first four tax years of Indonesian residency, subject to conditions. Pay for work performed in Indonesia can still count as Indonesian-source even if it goes into an overseas account. A residence review should cover travel dates, when Indonesian living or work arrangements began, who paid the income, and any foreign tax paid. For calendar-year individual taxpayers required to file, the ordinary annual deadline is 31 March of the following year. [Income Tax Law, Article 4(1a)–(1c)](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=152) · [Ministry of Finance Regulation 81/2024, Articles 442–447](https://jdih.kemenkeu.go.id/api/download/637047be-3dba-4347-aba1-98fa7fd5ab3f/2024pmkeuangan081.pdf#page=303) · [General Tax Provisions Law, Article 3(3)(b)](https://static.pajak.go.id/sites/default/files/2023-05/SDSN%202023%207.1_0.pdf#page=18)
 
-## How Lumara can help
+## Which accounting services can a PT PMA arrange with Lumara?
 
 Lumara works with PT PMAs in Bali on bookkeeping, monthly tax reporting and company compliance. You can start with one service or combine them with registration, payroll or employee administration. At the outset, we agree which records you’ll provide, what we’ll prepare, which returns are in scope, and who reviews, pays and signs. That matters most when a company has an internal team, an overseas accountant or a specialist already handling part of the work. [Lumara’s services and pricing](https://lumara.id/services)
 
-### Accounting services for foreigners in Bali
+### What do we need before our first sale?
 
-If you searched for “PT PMA accounting services Bali” while setting up a business, tell us what has already happened since incorporation. We can start with your opening bank activity, founder-paid invoices, deposits, employee information and any previous submissions. From there, we can set a monthly handover date, agree which accounts and transaction sources the bookkeeping covers, and bring the relevant reporting dates into one calendar.
+Start with the company’s first bank movements, deposits and bills paid by founders. For example, if a director paid the villa contractor before the business opened a bank account, keep the contractor’s invoice with the payment record. Tell us who paid, whether the company has repaid them and which expenses still need a decision. We can then agree which records to collect each month and when to hand them over.
 
 We can explain the Indonesian terms that show up in the work, from PPh and PPN to LKPM and KBLI, and point out what each one means for the documents or decisions you need to provide. If you’re switching providers, the first priority is to recover the latest closed ledger, prior filings and receipts, then agree which month we take over. [Bookkeeping scope](https://lumara.id/services#bookkeeping) · [Accountant handover checklist](/blog/foundations/switching-accountants)
 
-### Working with an accountant for a foreign-owned company
+### Can we keep our overseas accountant?
 
-Searches such as “PT PMA accountant Indonesia” and “accountant for foreign-owned company Indonesia” often start with a practical question. Who will keep the Indonesian ledger up to date while the parent company maintains its own accounts? Lumara can take on agreed local bookkeeping and recurring reporting work, maintain schedules that explain payments between the company and its owners, and prepare reconciled records for your finance team or appointed adviser.
+Yes. Your overseas accountant can continue looking after the parent company’s books while Lumara handles the agreed local work. For example, when a parent company pays a supplier on behalf of the PT PMA, both teams can use the same invoice reference to compare the balance each has recorded. Agree who will investigate any difference.
 
 If your overseas accountant needs a monthly handover, agree the deadline, currencies, files and account detail they need. If you have operations outside Bali, share the project locations and relevant reporting requirements so we can assess the scope before you engage us. [Lumara’s approach to client support](https://lumara.id/about#jacqueline) · [Lumara’s service area and FAQ](https://lumara.id/faq)
 
-### PT PMA bookkeeping services and monthly accounting
+### What will we receive at month-end?
 
-Lumara’s bookkeeping services for PT PMA companies cover daily income and expense recording, organising invoices and receipts, transaction categorisation, bank and cash reconciliation, accounts payable tracking, general ledger maintenance and monthly financial closing. For a business comparing “monthly accounting services Bali,” the useful question is what you’ll have in hand after each close.
+Ask for a sample handover before you sign. A director reviewing the books from abroad might agree on these three items with the bookkeeper.
 
-For example, we can agree on a month-end handover that includes the reconciled ledger, outstanding supplier balances and a short list of items that need an answer from your team. If you use booking platforms, payment gateways or multiple bank accounts, tell us how many sources need reconciliation and how fees and refunds are recorded. If prior months still need work, agree where the clean-up starts and when regular monthly closing begins. [Lumara bookkeeping scope](https://lumara.id/services#bookkeeping) · [Monthly close checklist](/blog/foundations/monthly-rhythm)
+| Monthly record | What the director can check | Who follows up in this example |
+| --- | --- | --- |
+| Reconciled ledger and payout details | Which bookings make up the last bank deposit? | The bookkeeper matches the settlement to the bookings and lists deductions. |
+| Unpaid supplier balances | Does the contractor still need paying? | The director confirms which invoices they paid personally. |
+| Open questions | Which payment still needs an invoice? | The site manager gets a copy and tells the bookkeeper when it arrives. |
 
-### Monthly tax reporting for a PT PMA
+Lumara can record and categorise transactions, reconcile bank and cash balances, track unpaid bills and close the ledger. Agree which accounts, booking platforms and payment gateways the quote covers. If earlier months need work, ask for a separate cleanup estimate. [Lumara bookkeeping scope](https://lumara.id/services#bookkeeping) · [Monthly close checklist](/blog/foundations/monthly-rhythm)
 
-If “monthly tax reporting PT PMA” is what brought you here, share your PKP status, employee count, the returns you file now and any unusual payments coming up. Lumara can scope monthly tax calculations, agreed returns and employee income tax reporting. A practical handover starts with reconciled records and the supporting invoices or payroll data. It ends with an explanation of the amounts due, the deadlines, and a record of what was paid and filed.
+### Which tax returns are covered each month?
 
-When records and filings disagree, trace the mismatch to the period and transaction before preparing a correction. If you’re catching up, send the last filed returns, DJP receipts and any official notices so the immediate periods can be identified. Check upfront whether the quote includes VAT, unusual withholding or corrections to old periods. [Lumara monthly tax reporting](https://lumara.id/services#tax-reporting) · [Tax-ready records checklist](/blog/tax-and-reporting/tax-ready) · [Working tax calendar](/blog/tax-and-reporting/tax-calendar)
+The [monthly tax reporting](/blog/tax-and-reporting/monthly-tax-reporting-indonesia) quote should name the returns it covers. To scope the work, tell Lumara your PKP status, employee count, current returns and any unusual payments coming up. A practical handover starts with reconciled records and the supporting invoices or payroll data. It ends with an explanation of the amounts due, the deadlines, and a record of what was paid and filed.
 
-### Corporate tax filing and your Indonesian company annual tax return
+When records and filings disagree, trace the mismatch to the period and transaction before preparing a correction. If you’re catching up, tell us which periods are open and agree how to share returns, DJP receipts and official notices securely. Check upfront whether the quote includes VAT, unusual withholding or corrections to old periods. [Lumara monthly tax reporting](https://lumara.id/services#tax-reporting) · [Tax-ready records checklist](/blog/tax-and-reporting/tax-ready) · [Working tax calendar](/blog/tax-and-reporting/tax-calendar)
 
-If you’re comparing “corporate tax filing Indonesia” services, ask whether the provider will close the books, prepare tax schedules, complete the Coretax return or handle a combination. Share the financial year-end and last return, and mention audit requirements, foreign transactions or a change in the tax regime early.
+### Does the quote include the annual corporate tax return?
+
+Confirm [annual corporate return preparation and filing](/blog/tax-and-reporting/corporate-income-tax-return-indonesia) separately. Ask which steps the provider will handle, from closing the books to completing the Coretax return. Give the financial year-end and the last period filed, and mention audit requirements, foreign transactions or a change in the tax regime early.
 
 Lumara can help get the company’s records ready for the annual return by closing the agreed periods, reconciling the ledger and organising the invoices, balances and evidence behind it. A useful handover includes the final trial balance, fixed asset schedule, shareholder and related-party balances, and evidence of withholding credits or instalments. Ask us to confirm whether annual return preparation or submission can be included in your quotation, who will review the fiscal adjustments, and who will sign and file. If you have an appointed tax adviser, we can agree on the records they need and when they need them. [Lumara bookkeeping and tax reporting scopes](https://lumara.id/services#tax-reporting)
 
 ### LKPM reporting services in Bali
 
-When you compare “LKPM reporting services Bali,” ask what the provider needs for each project and what happens if OSS requests a revision. Lumara’s LKPM support includes preparation and submission. We can review the NIB, the business activity and location, the stage shown in OSS and the previous reports. We can then organise actual investment spending, reconcile current-period amounts with the earlier reports, and collect the workforce and operational information the report requires.
+Lumara’s LKPM support includes preparation and submission. Ask what the team needs for each project and who will respond if OSS requests a revision. We can review the NIB, the business activity and location, the stage shown in OSS and the previous reports. We can then organise actual investment spending, reconcile current-period amounts with the earlier reports, and collect the workforce and operational information the report requires.
 
 The best time to raise mismatches is before submission. A supplier invoice may cover work at two locations, or a fit-out schedule may include costs already reported in a previous quarter. We can work through the records with your team, agree the figures for approval and help track any OSS follow-up in the agreed scope. [Lumara LKPM support](https://lumara.id/services#compliance) · [LKPM preparation checklist](/blog/compliance/lkpm-notes)
 
 ### Payroll and BPJS services in Bali
 
-If you’re comparing “payroll and BPJS services Bali,” bring your headcount, pay cycle, workplace locations and current BPJS registration status. Tell us whether there are planned hires, departures or foreign assignments. Lumara can tailor a package that covers payroll and employee administration, applicable BPJS and NPWP registration support, BPJS payment administration and employee tax reporting. We can agree how your team approves pay changes, who supplies the data, and who authorises salary, contribution and tax payments.
+To scope payroll and BPJS support, start with your headcount, pay cycle, workplace locations and current BPJS registration status. Tell us whether there are planned hires, departures or foreign assignments. Lumara can tailor a package that covers payroll and employee administration, applicable BPJS and NPWP registration support, BPJS payment administration and employee tax reporting. We can agree how your team approves pay changes, who supplies the data, and who authorises salary, contribution and tax payments.
 
 For a growing team, one employee register and a clear payroll cutoff make it easier to track when a new hire was added, which contributions were processed, and how a departure or year-end adjustment affected the employee’s pay and tax records. [Lumara payroll and registration options](https://lumara.id/services#custom)
 
 ### Foreign investor tax compliance in Indonesia
 
-If “foreign investor tax compliance Indonesia” is your priority, bring the list of payments between the PT PMA and its shareholders, overseas suppliers or other group companies. Lumara can organise the underlying agreements and invoices, reconcile shareholder and intercompany balances, and flag items that need a tax decision before payment or filing. For recurring fees, it helps to keep the contract, allocation basis, evidence of services and previous tax treatment together.
+List payments between the PT PMA and its shareholders, overseas suppliers or other group companies. For each [overseas payment](/blog/tax-and-reporting/pph-26-withholding-tax-foreign-payments-indonesia), identify the recipient and what the company received in return. Lumara can organise the underlying agreements and invoices, reconcile shareholder and intercompany balances, and flag items that need a tax decision before payment or filing. For recurring fees, it helps to keep the contract, allocation basis, evidence of services and previous tax treatment together.
 
 Agree which questions go to your adviser, especially when a payment requires a treaty decision, a transfer-pricing analysis or a formal filing position. Indonesia’s current licensing rules put licensed tax consultant work for PT PMAs within the scope of a Level C licence. Formal representation has its own authorisation rules. Agree who prepares the records, who gives specialist advice and who is authorised to act before work begins. [Ministry of Finance Regulation 55/2026, Articles 3–4](https://jdih.kemenkeu.go.id/dok/pmk-55-tahun-2026) · [Ministry of Finance Regulation 44/2026 on tax representatives](https://peraturan.bpk.go.id/Details/350946/pmk-no-44-tahun-2026)
 
 ### Tax support for expat founders and employees
 
-If you’re looking for a Bali tax consultant for expats or an Indonesian tax accountant for foreigners, tell us whether the question is about your company’s payroll, your personal return or both. On the employer side, Lumara can help prepare the payroll records, employee withholding calculations and reporting evidence covered by the company’s scope. Those documents can also help the adviser who prepares an employee’s or director’s personal return.
+Tell us whether you need help with the company’s payroll, your personal return or both. On the employer side, Lumara can help prepare the payroll records, employee withholding calculations and reporting evidence covered by the company’s scope. Those documents can also help the adviser who prepares an employee’s or director’s personal return.
 
 For a personal residency determination, foreign income, treaty question or personal return, tell us what you need at the consultation so we can clarify the scope. Bring a travel timeline, your dates of residence or employment, and the sources of your income to the adviser reviewing your case. If your Indonesian company pays you, we can help make its records of those payments available to your adviser as agreed. [Lumara’s published tax reporting scope](https://lumara.id/services#tax-reporting)
 
@@ -152,9 +161,9 @@ Lumara can help monitor company documents, review KBLI entries, track regulatory
 
 If you are opening a second location, adding a service or replacing a signatory, tell us early so we can review the records affected by the change. For the annual company report, we can help organise the underlying financial records for your directors and notary. The notary handles the SABH submission. Where a statutory audit applies, agree the document handover with the public accountant early enough for the year-end timetable. [Lumara’s compliance services](https://lumara.id/services#compliance)
 
-## What it costs to get started
+## How much does PT PMA accounting cost in Bali?
 
-These are Lumara’s published starting prices as checked on 21 November 2026. Your quote depends on the number of transactions, bank and payment accounts, employees, tax types, locations and the condition of the existing records.
+Lumara’s [bookkeeping starts at IDR 2,000,000 a month](/blog/foundations/bookkeeping-costs-bali) for up to 100 transactions and two accounts. Tax filings are separate. We checked the [published fees](https://lumara.id/services) on 29 December 2026. Your quote depends on the number of transactions, bank and payment accounts, employees, tax types, locations and the condition of the existing records.
 
 | Service | Published starting price | Scope to confirm |
 | --- | --- | --- |
@@ -165,7 +174,7 @@ These are Lumara’s published starting prices as checked on 21 November 2026. Y
 | BPJS or NPWP registration | IDR 750,000 per registration | Confirm which registrations and workers are included. |
 | Payroll and BPJS payment administration | Payroll is quoted by scope. BPJS payment administration is IDR 100,000 per month. | Confirm the payroll cycle, employee count and how contributions are authorised. |
 
-[See Lumara’s current pricing and service details](https://lumara.id/services)
+To compare quotes, use the [accounting services worksheet](/blog/foundations/choosing-accounting-services-bali) to list recurring fees and one-off work for the same period.
 
 ## What to bring to a first conversation
 
@@ -177,6 +186,6 @@ You can start with a short description of your company, the Bali locations or pr
 - **People.** Headcount by location, pay cycle, hiring plans and the current BPJS registration position.
 - **Outstanding work.** The last LKPM receipt, upcoming renewals, previous-provider handover items and any tax or compliance correspondence you need to address.
 
-If you’ve just incorporated, use the [PT PMA handover checklist](https://lumara.id/checklist/pt-pma-handover) to gather the records for our first conversation. If you already have a team or provider, we can agree on a specific handover or a single service.
+If you’ve just incorporated, use the [PT PMA handover checklist](https://lumara.id/checklist/pt-pma-handover) to organise your files. For the first enquiry, a summary is enough. Keep bank records, tax identifiers and employee details private until you agree on a secure way to share them.
 
 If you’re comparing providers, see [what Lumara’s monthly PT PMA support can cover](https://lumara.id/pt-pma-accounting-bali).

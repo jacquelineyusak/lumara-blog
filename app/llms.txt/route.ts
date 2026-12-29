@@ -1,4 +1,5 @@
 import { getAllPosts, getCategories, siteUrl, type Post } from "@/lib/blog";
+import { authorProfile } from "@/lib/site-url";
 
 export function GET() {
   const base = siteUrl();
@@ -12,11 +13,15 @@ export function GET() {
   const articleLink = (post: Post) => `- [${post.title}](${base}${post.routePath}): ${post.excerpt}`;
   const lines = [
     "# Lumara Notes",
-    "> Practical bookkeeping, tax preparation and compliance guidance for businesses in Bali, published by Lumara (PT Lumara Karya Nusantara).",
+    "",
+    "> Bookkeeping, tax reporting and compliance guides for PT PMAs and local businesses in Bali, Indonesia. Published by Lumara (PT Lumara Karya Nusantara).",
     "",
     "## Business and author",
-    "- [Jacqueline Yusak, Founder & Director](https://lumara.id/about#jacqueline)",
+    `- [${authorProfile.name}, ${authorProfile.jobTitle}](${authorProfile.url})`,
     "- [Services and current starting prices](https://lumara.id/services)",
+    "- [PT PMA accounting in Bali](https://lumara.id/pt-pma-accounting-bali)",
+    "- [Accounting for local businesses in Bali](https://lumara.id/local-business-accounting-bali)",
+    "- [Service scope and billing questions](https://lumara.id/faq)",
     "- [Contact Lumara](https://lumara.id/contact)",
     ...(featured.length ? ["", "## Where to start", ...featured.map(articleLink)] : []),
     "",

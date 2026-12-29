@@ -36,7 +36,7 @@ The amount may be nil. For example, the ordinary rule for a newly registered tax
 
 ## How to manage PPh 25 each month
 
-1. **Confirm the amount for the period.** Keep the prior-year return, tax computation and any notice or adjustment that affects the amount. Review when an updated calculation takes effect.
+1. **Confirm the amount for the period.** Keep the prior-year return, tax computation and any notice or adjustment that affects the amount. After filing, [check which month uses the new PPh 25 amount](/blog/tax-and-reporting/pph-25-after-annual-return-indonesia). The payment date on the bank statement can fall in the following month.
 2. **Pay an instalment when due.** The ordinary deadline is the 15th of the month following the tax period. Where the due date falls on a recognised holiday, the payment rule generally moves it to the next working day.
 3. **Check payment validation.** A validated PPh 25 payment is treated as satisfying the ordinary monthly reporting obligation. A taxpayer whose instalment amount is nil is exempt from that PPh 25 monthly reporting obligation. Specific categories of taxpayer can have their own reporting duties.
 4. **File the evidence with the monthly books.** Match the validated receipt to the company, period and amount in your instalment schedule. Where the receipt has a state revenue transaction number (*Nomor Transaksi Penerimaan Negara*, or NTPN), retain it with the schedule. [PMK 81/2024, Articles 94, 100 and 102 on payment and validation](https://jdih.kemenkeu.go.id/api/download/637047be-3dba-4347-aba1-98fa7fd5ab3f/2024pmkeuangan081.pdf#page=78) · [Articles 171(10)–(11) and 233 on reporting](https://jdih.kemenkeu.go.id/api/download/637047be-3dba-4347-aba1-98fa7fd5ab3f/2024pmkeuangan081.pdf#page=140)

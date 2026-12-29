@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { defaultCoverImage, type Post } from "./blog";
-import { absoluteAssetUrl, authorUrl, siteUrl } from "./site-url";
+import { absoluteAssetUrl, authorProfile, siteUrl } from "./site-url";
 
 export function pageMetadata(title: string, description: string, routePath = ""): Metadata {
   const url = `${siteUrl()}${routePath}`;
@@ -19,13 +19,17 @@ export function postMetadata(post: Post): Metadata {
   const image = absoluteAssetUrl(post.coverImage);
   return {
     ...metadata,
-    authors: [{ name: post.author.name, url: authorUrl }],
+    alternates: {
+      ...metadata.alternates,
+      types: { ...metadata.alternates?.types, "text/markdown": `${siteUrl()}${post.routePath}/markdown` },
+    },
+    authors: [{ name: post.author.name, url: authorProfile.url }],
     openGraph: {
       ...metadata.openGraph,
       type: "article",
       publishedTime: post.date,
       ...(post.updated ? { modifiedTime: post.updated } : {}),
-      authors: [authorUrl],
+      authors: [authorProfile.url],
       images: [{ url: image, width: 1536, height: 1024, ...(post.coverImageAlt ? { alt: post.coverImageAlt } : {}) }],
     },
     twitter: { ...metadata.twitter, images: [image] },
@@ -55,7 +59,14 @@ export function articleSchema(post: Post) {
         ...(post.updated ? { dateModified: post.updated } : {}),
         inLanguage: "en",
         articleSection: post.categoryTitle,
-        author: { "@type": "Person", "@id": authorUrl, name: post.author.name, url: authorUrl, image: absoluteAssetUrl(post.author.picture) },
+        author: {
+          "@type": "Person",
+          "@id": authorProfile.url,
+          name: post.author.name,
+          url: authorProfile.url,
+          jobTitle: authorProfile.jobTitle,
+          image: absoluteAssetUrl(post.author.picture),
+        },
         publisher: { "@type": "Organization", "@id": "https://lumara.id#business", name: "Lumara", legalName: "PT Lumara Karya Nusantara", url: "https://lumara.id", logo: { "@type": "ImageObject", url: "https://lumara.id/brand-icon.svg" } },
       },
       {

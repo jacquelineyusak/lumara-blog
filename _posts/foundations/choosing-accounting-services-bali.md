@@ -3,14 +3,15 @@ title: "How to choose accounting services in Bali"
 excerpt: "Compare accounting providers in Bali with a scope worksheet, two worked examples and questions about reporting, system access and responsibilities."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-12-12"
+updated: "2026-12-29"
 author:
   name: "Jacqueline Yusak"
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-Two accounting quotes can have the same monthly fee and leave your team with very different amounts of work. One provider might match platform settlements to your sales reports and bank deposits. Another might expect your staff to supply an already reconciled spreadsheet. Both can offer monthly bookkeeping. The difference becomes clear when a delivery app deposits less than your sales report shows and someone needs to find out why.
+To compare accounting services in Bali, give each provider the same summary of a typical month and a busy month. Ask for separate prices for recurring work and any backlog, a sample monthly report and a list of tasks your team will still handle.
 
-Start by describing the work your business needs to get done. For a café in Bali, that may mean knowing whether daily sales reached the right bank account and how much is due to suppliers next week. For a foreign-owned Indonesian company, often called a PT PMA, the local finance team might also need to give directors overseas an English-language report and explain how it ties to Indonesian records. You can compare providers more easily when each is pricing the same work and your team knows what it will still need to do.
+Try one question from your own business. When a delivery app deposits less than a café’s sales report shows, who investigates the difference? One provider might reconcile the payment. Another might expect your staff to explain it first. For an Indonesian company with foreign investment (PT PMA), the question might be who will show directors overseas how an English-language report ties to the local books.
 
 ## Ask for the output from each service
 
@@ -62,9 +63,21 @@ Set a deadline for your team to supply complete files. Ask the provider when the
 
 Consider a café with counter sales, takeaway orders from a delivery platform and deposits for group bookings. Its manager already closes the till daily. The owner wants each month’s report to explain card fees, delivery-platform deductions and deposits that will be applied to later events. The café also needs a named tax preparer for the agreed returns. There are three months of earlier settlement differences to clear up before the opening balances are reliable.
 
-In a hypothetical comparison, Provider A quotes IDR 3.1 million per month for covering the till, bank and group deposit schedule. It adds IDR 900,000 to reconcile delivery settlements and IDR 1.2 million for the agreed tax work. Provider B quotes IDR 4.9 million per month for all three groups of work, including the deposit schedule. On the café’s required scope, A is IDR 5.2 million per month and B is IDR 4.9 million. The owner can now compare their inputs, deadlines and checks using the same job. These figures illustrate the comparison and are made up for this example.
+The café owner asks both providers to price the same work. These fictional quotes illustrate how a one-off cleanup fee can change the decision.
 
-The opening cleanup still needs its own price and an end point. If A quotes IDR 1.5 million for the backlog and B quotes IDR 2.7 million, the first three months at the quoted scope come to IDR 17.1 million with A and IDR 17.4 million with B. From month four, B is IDR 300,000 less per month at the same volume. Before deciding, the owner should confirm that both providers define the three months of cleanup the same way, use the same assumptions about seasonal volume, and specify any applicable taxes or software costs on their fees. The numbers only help when the underlying work is comparable.
+| Illustrative café quotes | Provider A | Provider B |
+| --- | --- | --- |
+| Till, bank and group deposit schedule per month | IDR 3,100,000 | IDR 4,900,000 |
+| Delivery settlements per month | IDR 900,000 | Included |
+| Agreed tax work per month | IDR 1,200,000 | Included |
+| **Total per month** | **IDR 5,200,000** | **IDR 4,900,000** |
+| One-off cleanup of three earlier months | IDR 1,500,000 | IDR 2,700,000 |
+| First three months including cleanup | IDR 17,100,000 | IDR 17,400,000 |
+| First four months including cleanup | IDR 22,300,000 | IDR 22,300,000 |
+
+Provider A costs the café IDR 300,000 less over the first three months. The totals match after four months. At unchanged volumes and fees, the café saves IDR 300,000 with B for each additional month.
+
+Before deciding, the owner should check that both quotes cover the same outstanding settlements, specify how the owner will sign off the cleanup and explain any extra costs for seasonal volume, taxes or software. For a published example of transaction limits and separate fees, see [Lumara’s bookkeeping costs](/blog/foundations/bookkeeping-costs-bali).
 
 ### A consultancy can keep bookkeeping in-house
 

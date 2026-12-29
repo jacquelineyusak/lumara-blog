@@ -1,33 +1,38 @@
 ---
 title: "Bookkeeping costs in Bali: what Lumara’s starting price covers"
-excerpt: "Lumara bookkeeping starts from IDR 2,000,000 per month. Understand the transaction and account limits, separate tax fees, and questions to ask when comparing quotes."
+excerpt: "Lumara’s bookkeeping in Bali starts at IDR 2,000,000 per month for up to 100 transactions and two accounts. Tax filings are quoted separately."
 coverImage: "/assets/blog/lumara-editorial.png"
 date: "2026-11-09"
+updated: "2026-12-29"
 author:
   name: "Jacqueline Yusak"
   picture: "/assets/blog/jacqueline.jpg"
 ---
 
-Lumara’s bookkeeping service starts from **IDR 2,000,000 per month** for a scope of **up to 100 transactions and two accounts per month**. Tax filings are quoted separately. These are Lumara’s published starting terms as of 9 November 2026, not a survey of market prices in Bali.
-
-The final quote depends on the company’s workload and the support required. Use the scope alongside the price when deciding whether a service matches your business.
+A café with 80 bank deposits in a month could still exceed the 100 transactions covered by Lumara’s **starting fee of IDR 2,000,000 per month** for up to two accounts. One deposit can represent dozens of orders. Ask which sales, refunds and fees count towards the limit and what a busier month would cost.
 
 ## What the starting bookkeeping scope covers
 
 The published [bookkeeping service](https://lumara.id/services#bookkeeping) includes daily income and expense recording, document organization, transaction categorization, bank and cash reconciliation, accounts-payable tracking, general-ledger maintenance, monthly financial closing and tax-ready records.
 
-Before accepting a quote, agree how the provider counts transactions and accounts, which period the work begins with, and what happens if the workload exceeds the quoted limits. Also confirm the files or reports you will receive and the information your team must supply.
+Confirm which accounts the quote covers, when the work begins and what records you will receive after each close. For a company with foreign investment, see the [sample monthly handover for a PT PMA in Bali](/blog/foundations/pt-pma-accounting-services-bali).
 
-## Keep the separate services visible
+## Does Lumara’s bookkeeping fee cover tax filings?
+
+No. Lumara quotes tax filings separately. You can combine bookkeeping and [monthly tax reporting](/blog/tax-and-reporting/monthly-tax-reporting-indonesia) in one agreement. Ask for the fee, the records you need to provide and the work covered by each service.
+
+For example, a café manager could send the daily sales totals and the delivery app’s settlement report. The bookkeeper could [match the payout to the bank deposit](/blog/foundations/restaurant-bookkeeping-bali) and flag any unexplained deductions. If the quote includes tax reporting, agree who passes the reconciled records to the preparer, which returns they handle and who keeps proof of submission.
+
+## How much does each service cost?
+
+These are [Lumara’s published starting prices](https://lumara.id/services) as of 29 December 2026. The final quote depends on your workload and the services you choose.
 
 | Service | Published starting price | Scope to confirm |
 | --- | --- | --- |
-| Bookkeeping | IDR 2,000,000 per month | Up to 100 transactions and two accounts; tax filings quoted separately |
-| Tax reporting | IDR 1,000,000 per month | Straightforward non-PKP companies with up to three employees; reconciled client records and agreed filing types |
+| Bookkeeping | IDR 2,000,000 per month | Up to 100 transactions and two accounts. Tax filings are quoted separately. |
+| Tax reporting | IDR 1,000,000 per month | Straightforward non-PKP companies with up to three employees. The client supplies reconciled records and agrees the filing types in advance. |
 | Compliance monitoring | IDR 750,000 per month | The company documents and obligations included in monitoring |
-| LKPM support | IDR 900,000 per report | The reporting work and company circumstances covered |
-
-These figures describe different services. Do not assume that a bookkeeping quote includes every tax return, registration or compliance task. Check the current [pricing page](https://lumara.id/services) and obtain a tailored written scope before engaging the service.
+| Investment activity report (LKPM) | IDR 900,000 per report | Preparation and submission for the agreed projects and reporting period |
 
 ## What can change the quote?
 
@@ -47,6 +52,8 @@ Use the [scope worksheet for comparing accounting providers](/blog/foundations/c
 
 ## Prepare for a useful pricing conversation
 
-Share the company type, approximate monthly transactions, number of accounts, employee count and current condition of the records. Mention outstanding filings or earlier periods that need attention. Send sensitive supporting documents only through the agreed secure process.
+Share the company type, approximate monthly transactions, number of accounts, employee count and last month reconciled. Mention outstanding filings or earlier periods that need attention. Send sensitive supporting documents only through the agreed secure process.
+
+For example, “Our café in Bali has three employees and two bank accounts. We usually see 85 bank entries a month, including weekly payouts from a delivery app. Our books are closed through October. Can you price the November backlog, monthly reconciliation and tax filings separately?”
 
 [Contact Lumara](https://lumara.id/contact) to confirm a scope, or use the [monthly close checklist](/blog/foundations/monthly-rhythm) to understand the work behind a recurring bookkeeping service.

@@ -25,7 +25,11 @@ export function siteUrl() {
   return resolveBlogUrl(process.env.NEXT_PUBLIC_SITE_URL);
 }
 
-export const authorUrl = "https://lumara.id/about#jacqueline";
+export const authorProfile = {
+  name: "Jacqueline Yusak",
+  url: "https://lumara.id/about#jacqueline",
+  jobTitle: "Founder & Director",
+};
 
 export function absoluteAssetUrl(asset: string) {
   return new URL(asset, new URL(siteUrl()).origin).href;

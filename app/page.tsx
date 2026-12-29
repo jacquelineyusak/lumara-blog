@@ -16,7 +16,7 @@ export default function HomePage() {
 
   return (
     <>
-      <Header />
+      <Header currentPath="/" />
       <main id="main-content">
         <section className="notes-hero">
           <div className="notes-hero__glow notes-hero__glow--one" aria-hidden="true" />
@@ -26,7 +26,7 @@ export default function HomePage() {
               <p className="eyebrow eyebrow--copper">Lumara / Notes</p>
               <h1>Clear thinking for <em>growing businesses.</em></h1>
               <p className="notes-hero__lead">
-                Practical guidance on bookkeeping, tax reporting, compliance, and the systems that help a business feel lighter.
+                Guides for business owners in Bali on what to record each month, which tax reports to prepare and when to ask an accountant for help.
               </p>
               <div className="notes-hero__meta">
                 <span><BookOpen size={16} aria-hidden="true" /> Field notes from Bali</span>
@@ -79,7 +79,7 @@ export default function HomePage() {
                   <p>Short, practical reads for the work behind the work.</p>
                 </div>
                 <div className="story-grid">
-                  {morePosts.map((post) => <BlogCard key={post.routePath} post={post} />)}
+                  {morePosts.map((post) => <BlogCard key={post.routePath} post={post} heading="h3" />)}
                 </div>
               </section>
             </>

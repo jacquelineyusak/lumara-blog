@@ -30,13 +30,19 @@ for (const filename of outputRoots.flatMap((directory) => htmlFiles(directory)))
   assert.ok(!canonical[1].includes("/blog/blog"), filename);
   const page = new URL(canonical[1]);
   builtPaths.add(page.pathname);
+  assert.equal(html.match(/<h1\b/g)?.length, 1, `Expected one H1: ${filename}`);
+  assert.match(html, /<a\b[^>]*href="\/blog\/llms\.txt"/, `Missing text index link: ${filename}`);
+  const alternates = new Map(Array.from(html.matchAll(/<link rel="alternate" type="([^"]+)" href="([^"]+)"/g),
+    ([, type, href]) => [type, href]));
+  assert.equal(alternates.get("application/rss+xml"), "https://lumara.id/blog/feed.xml", filename);
   for (const [, href] of html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)) {
     const link = new URL(href, page);
     if (link.origin !== page.origin) continue;
     assert.doesNotMatch(link.pathname, /^\/(?:foundations|tax-and-reporting|compliance|posts)(?:\/|$)/,
       `Missing /blog prefix on ${href} in ${page.pathname}`);
-    // Markdown alternates point at route handlers, not generated HTML pages.
-    if (link.pathname.startsWith("/blog/") && !link.pathname.endsWith("/markdown")) {
+    // The text index and Markdown alternates are route handlers, not HTML pages.
+    if (link.pathname === "/blog/llms.txt" || link.pathname.endsWith("/markdown")) continue;
+    if (link.pathname.startsWith("/blog/")) {
       blogLinks.set(link.pathname, page.pathname);
     }
   }
@@ -45,6 +51,7 @@ for (const filename of outputRoots.flatMap((directory) => htmlFiles(directory)))
     assert.ok(!match[1].includes("localhost"), filename);
   }
   if (html.includes('property="og:type" content="article"')) {
+    assert.equal(alternates.get("text/markdown"), `${page.href}/markdown`, filename);
     const json = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
     assert.ok(json, `Missing article schema: ${filename}`);
     const graph = JSON.parse(json[1])["@graph"];
@@ -52,6 +59,13 @@ for (const filename of outputRoots.flatMap((directory) => htmlFiles(directory)))
     assert.equal(article.url, canonical[1], filename);
     assert.equal(article.author.name, "Jacqueline Yusak", filename);
     assert.equal(article.author.url, "https://lumara.id/about#jacqueline", filename);
+    assert.equal(article.author.jobTitle, "Founder & Director", filename);
+    assert.ok(html.includes(`<a href="${article.author.url}">${article.author.name}</a>`), filename);
+    const published = html.match(/<time dateTime="([^"]+)"/i)?.[1];
+    const updated = html.match(/Updated <time dateTime="([^"]+)"/i)?.[1];
+    assert.equal(article.datePublished, published, filename);
+    assert.equal(article.dateModified, updated, filename);
+    if (updated) assert.ok(updated > published, `Invalid update date: ${filename}`);
     assert.equal(article.publisher["@id"], "https://lumara.id#business", filename);
     articles++;
   }
@@ -61,4 +75,4 @@ for (const [target, source] of blogLinks) {
   assert.ok(builtPaths.has(target), `Broken or unpublished blog link from ${source} to ${target}`);
 }
 assert.ok(pages > 0 && articles >= 7, `Expected generated blog archives and articles, found ${pages} pages and ${articles} articles`);
-console.log(`SEO build check passed: ${pages} pages, ${articles} articles, public canonicals and linked author schemas.`);
+console.log(`SEO build check passed: ${pages} pages, ${articles} articles, canonicals, text alternates, bylines and dates.`);
